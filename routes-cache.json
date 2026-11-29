@@ -23524,7 +23524,7 @@
     }
   },
   "DLH401": {
-    "time": 1795834527.255594,
+    "time": 1795921259.0603292,
     "route": {
       "callsign": "DLH401",
       "callsign_icao": "DLH401",
@@ -201334,6 +201334,44 @@
         "longitude": 54.65172,
         "municipality": "Abu Dhabi",
         "name": "Abu Dhabi International Airport"
+      }
+    }
+  },
+  "BOX451": {
+    "time": 1795921259.0603292,
+    "route": {
+      "callsign": "BOX451",
+      "callsign_icao": "BOX451",
+      "callsign_iata": "3S451",
+      "airline": {
+        "name": "AeroLogic",
+        "icao": "BOX",
+        "iata": "3S",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "GERMAN CARGO"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
       }
     }
   }
