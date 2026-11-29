@@ -5371,7 +5371,7 @@
     }
   },
   "VIR156T": {
-    "time": 1795800927.2554257,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "VIR156T",
       "callsign_icao": "VIR156T",
@@ -7264,7 +7264,7 @@
     }
   },
   "SAS806": {
-    "time": 1795882236.1145065,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "SAS806",
       "callsign_icao": "SAS806",
@@ -20035,7 +20035,7 @@
     }
   },
   "EFW6KJ": {
-    "time": 1795878328.9057107,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "EFW6KJ",
       "callsign_icao": "EFW6KJ",
@@ -54604,7 +54604,7 @@
     }
   },
   "BAW613": {
-    "time": 1795801239.533108,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "BAW613",
       "callsign_icao": "BAW613",
@@ -74440,7 +74440,7 @@
     }
   },
   "IBE07HH": {
-    "time": 1795795837.9847205,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "IBE07HH",
       "callsign_icao": "IBE07HH",
@@ -74744,7 +74744,7 @@
     }
   },
   "THY9DR": {
-    "time": 1795798237.3951626,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "THY9DR",
       "callsign_icao": "THY9DR",
@@ -74972,7 +74972,7 @@
     }
   },
   "CFE789": {
-    "time": 1795797056.8300555,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "CFE789",
       "callsign_icao": "CFE789",
@@ -76492,7 +76492,7 @@
     }
   },
   "AFR35SM": {
-    "time": 1795882236.1145065,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "AFR35SM",
       "callsign_icao": "AFR35SM",
@@ -115624,7 +115624,7 @@
     }
   },
   "BAW42BG": {
-    "time": 1795705263.4718328,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "BAW42BG",
       "callsign_icao": "BAW42BG",
@@ -117258,7 +117258,7 @@
     }
   },
   "EZY83MA": {
-    "time": 1795877136.4017906,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "EZY83MA",
       "callsign_icao": "EZY83MA",
@@ -129144,7 +129144,7 @@
     }
   },
   "BAW369": {
-    "time": 1795363531.9438598,
+    "time": 1795968646.383088,
     "route": {
       "callsign": "BAW369",
       "callsign_icao": "BAW369",
@@ -200491,6 +200491,82 @@
         "longitude": -73.7789,
         "municipality": "New York",
         "name": "John F Kennedy International Airport"
+      }
+    }
+  },
+  "CLX98V": {
+    "time": 1795968646.383088,
+    "route": {
+      "callsign": "CLX98V",
+      "callsign_icao": "CLX98V",
+      "callsign_iata": "CV98V",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 607,
+        "iata_code": "DFW",
+        "icao_code": "KDFW",
+        "latitude": 32.8968,
+        "longitude": -97.038,
+        "municipality": "Dallas-Fort Worth",
+        "name": "Dallas Fort Worth International Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
+      }
+    }
+  },
+  "VLG7615": {
+    "time": 1795968646.383088,
+    "route": {
+      "callsign": "VLG7615",
+      "callsign_icao": "VLG7615",
+      "callsign_iata": "VY7615",
+      "airline": {
+        "name": "Vueling Airlines",
+        "icao": "VLG",
+        "iata": "VY",
+        "country": "Spain",
+        "country_iso": "ES",
+        "callsign": "VUELING"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 12,
+        "iata_code": "BCN",
+        "icao_code": "LEBL",
+        "latitude": 41.2971,
+        "longitude": 2.07846,
+        "municipality": "Barcelona",
+        "name": "Josep Tarradellas Barcelona-El Prat Airport"
       }
     }
   }
