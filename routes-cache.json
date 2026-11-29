@@ -2283,7 +2283,7 @@
     }
   },
   "VIR45W": {
-    "time": 1795780864.2574656,
+    "time": 1795952736.920469,
     "route": {
       "callsign": "VIR45W",
       "callsign_icao": "VIR45W",
@@ -21289,7 +21289,7 @@
     }
   },
   "BAW709": {
-    "time": 1795862440.9461248,
+    "time": 1795952736.920469,
     "route": {
       "callsign": "BAW709",
       "callsign_icao": "BAW709",
@@ -37891,7 +37891,7 @@
     }
   },
   "BAW143": {
-    "time": 1795780527.6000855,
+    "time": 1795952736.920469,
     "route": {
       "callsign": "BAW143",
       "callsign_icao": "BAW143",
@@ -37967,7 +37967,7 @@
     }
   },
   "DAL17": {
-    "time": 1795779940.8055217,
+    "time": 1795952736.920469,
     "route": {
       "callsign": "DAL17",
       "callsign_icao": "DAL17",
@@ -69386,7 +69386,7 @@
     }
   },
   "AFR1669": {
-    "time": 1795780527.6000855,
+    "time": 1795952736.920469,
     "route": {
       "callsign": "AFR1669",
       "callsign_icao": "AFR1669",
@@ -120069,44 +120069,6 @@
       }
     }
   },
-  "EIN5MW": {
-    "time": 1795347936.0350606,
-    "route": {
-      "callsign": "EIN5MW",
-      "callsign_icao": "EIN5MW",
-      "callsign_iata": "EI5MW",
-      "airline": {
-        "name": "Aer Lingus",
-        "icao": "EIN",
-        "iata": "EI",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "SHAMROCK"
-      },
-      "origin": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 242,
-        "iata_code": "DUB",
-        "icao_code": "EIDW",
-        "latitude": 53.4213,
-        "longitude": -6.27007,
-        "municipality": "Dublin",
-        "name": "Dublin Airport"
-      },
-      "destination": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 821,
-        "iata_code": "LYS",
-        "icao_code": "LFLL",
-        "latitude": 45.72556,
-        "longitude": 5.08111,
-        "municipality": "Lyon",
-        "name": "Lyon Saint-Exup\u00e9ry Airport"
-      }
-    }
-  },
   "AFR178": {
     "time": 1795867264.4187264,
     "route": {
@@ -149606,7 +149568,7 @@
     }
   },
   "EZY97GJ": {
-    "time": 1795347936.0350606,
+    "time": 1795952736.920469,
     "route": {
       "callsign": "EZY97GJ",
       "callsign_icao": "EZY97GJ",
@@ -149678,44 +149640,6 @@
         "longitude": -77.4558,
         "municipality": "Washington",
         "name": "Washington Dulles International Airport"
-      }
-    }
-  },
-  "SXS8LJ": {
-    "time": 1795347936.0350606,
-    "route": {
-      "callsign": "SXS8LJ",
-      "callsign_icao": "SXS8LJ",
-      "callsign_iata": "XQ8LJ",
-      "airline": {
-        "name": "SunExpress",
-        "icao": "SXS",
-        "iata": "XQ",
-        "country": "Turkey",
-        "country_iso": "TR",
-        "callsign": "SUNEXPRESS"
-      },
-      "origin": {
-        "country_iso_name": "TR",
-        "country_name": "Turkey",
-        "elevation": 177,
-        "iata_code": "AYT",
-        "icao_code": "LTAI",
-        "latitude": 36.8987,
-        "longitude": 30.8005,
-        "municipality": "Antalya",
-        "name": "Antalya International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
       }
     }
   },
@@ -201334,6 +201258,37 @@
         "longitude": 5.22142,
         "municipality": "Marseille",
         "name": "Marseille Provence Airport"
+      }
+    }
+  },
+  "NJE8RJ": {
+    "time": 1795952736.920469,
+    "route": {
+      "callsign": "NJE8RJ",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1674,
+        "iata_code": "BRN",
+        "icao_code": "LSZB",
+        "latitude": 46.9141,
+        "longitude": 7.49715,
+        "municipality": "Bern",
+        "name": "Bern Belp Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 13,
+        "iata_code": "CEQ",
+        "icao_code": "LFMD",
+        "latitude": 43.542,
+        "longitude": 6.95348,
+        "municipality": "Cannes",
+        "name": "Cannes-Mandelieu Airport"
       }
     }
   }
