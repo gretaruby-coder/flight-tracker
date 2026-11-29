@@ -9720,7 +9720,7 @@
     }
   },
   "EIN7EG": {
-    "time": 1795803639.7690892,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "EIN7EG",
       "callsign_icao": "EIN7EG",
@@ -12746,7 +12746,7 @@
     }
   },
   "ACA859": {
-    "time": 1795804835.6382608,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "ACA859",
       "callsign_icao": "ACA859",
@@ -14456,7 +14456,7 @@
     }
   },
   "BAW61": {
-    "time": 1795889437.0920246,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "BAW61",
       "callsign_icao": "BAW61",
@@ -52853,7 +52853,7 @@
     }
   },
   "RYR2975": {
-    "time": 1795780236.350956,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "RYR2975",
       "callsign_icao": "RYR2975",
@@ -77822,7 +77822,7 @@
     }
   },
   "THY6QR": {
-    "time": 1795806935.851852,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "THY6QR",
       "callsign_icao": "THY6QR",
@@ -93975,7 +93975,7 @@
     }
   },
   "EZY81PY": {
-    "time": 1795810536.3327053,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "EZY81PY",
       "callsign_icao": "EZY81PY",
@@ -94203,7 +94203,7 @@
     }
   },
   "EZY83WP": {
-    "time": 1795718736.1165416,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "EZY83WP",
       "callsign_icao": "EZY83WP",
@@ -111230,7 +111230,7 @@
     }
   },
   "WUK69RY": {
-    "time": 1795710039.7195454,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "WUK69RY",
       "callsign_icao": "WUK69RY",
@@ -114149,7 +114149,7 @@
     }
   },
   "EXS22Y": {
-    "time": 1795630836.5071235,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "EXS22Y",
       "callsign_icao": "EXS22Y",
@@ -115776,7 +115776,7 @@
     }
   },
   "EZY39PZ": {
-    "time": 1795815934.9094858,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "EZY39PZ",
       "callsign_icao": "EZY39PZ",
@@ -115852,7 +115852,7 @@
     }
   },
   "EWG5JG": {
-    "time": 1795718129.593014,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "EWG5JG",
       "callsign_icao": "EWG5JG",
@@ -149112,7 +149112,7 @@
     }
   },
   "LTG8517": {
-    "time": 1795374328.264781,
+    "time": 1795976435.8637464,
     "route": {
       "callsign": "LTG8517",
       "callsign_icao": "LTG8517",
@@ -200784,6 +200784,82 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      }
+    }
+  },
+  "NSZ2768": {
+    "time": 1795976435.8637464,
+    "route": {
+      "callsign": "NSZ2768",
+      "callsign_icao": "NSZ2768",
+      "callsign_iata": "D82768",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 179,
+        "iata_code": "HEL",
+        "icao_code": "EFHK",
+        "latitude": 60.3172,
+        "longitude": 24.9633,
+        "municipality": "Helsinki",
+        "name": "Helsinki Vantaa Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "EZY48LA": {
+    "time": 1795976435.8637464,
+    "route": {
+      "callsign": "EZY48LA",
+      "callsign_icao": "EZY48LA",
+      "callsign_iata": "U248LA",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
       },
       "destination": {
         "country_iso_name": "GB",
