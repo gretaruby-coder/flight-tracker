@@ -4497,7 +4497,7 @@
     }
   },
   "BAW771C": {
-    "time": 1795796435.9540484,
+    "time": 1795970126.5063589,
     "route": {
       "callsign": "BAW771C",
       "callsign_icao": "BAW771C",
@@ -7492,7 +7492,7 @@
     }
   },
   "EIN52T": {
-    "time": 1795883451.748748,
+    "time": 1795970126.5063589,
     "route": {
       "callsign": "EIN52T",
       "callsign_icao": "EIN52T",
@@ -36599,7 +36599,7 @@
     }
   },
   "BAW468": {
-    "time": 1795799436.7949932,
+    "time": 1795970126.5063589,
     "route": {
       "callsign": "BAW468",
       "callsign_icao": "BAW468",
@@ -76606,7 +76606,7 @@
     }
   },
   "BAW345": {
-    "time": 1795798237.3951626,
+    "time": 1795970126.5063589,
     "route": {
       "callsign": "BAW345",
       "callsign_icao": "BAW345",
@@ -114073,7 +114073,7 @@
     }
   },
   "CFE11L": {
-    "time": 1795709735.1228504,
+    "time": 1795970126.5063589,
     "route": {
       "callsign": "CFE11L",
       "callsign_icao": "CFE11L",
@@ -115130,7 +115130,7 @@
     }
   },
   "RYR698R": {
-    "time": 1795762857.4000056,
+    "time": 1795970126.5063589,
     "route": {
       "callsign": "RYR698R",
       "callsign_icao": "RYR698R",
@@ -123172,7 +123172,7 @@
     }
   },
   "EZY49DK": {
-    "time": 1795365935.2702014,
+    "time": 1795970126.5063589,
     "route": {
       "callsign": "EZY49DK",
       "callsign_icao": "EZY49DK",
@@ -129258,7 +129258,7 @@
     }
   },
   "BAW4GS": {
-    "time": 1795620335.2590995,
+    "time": 1795970126.5063589,
     "route": {
       "callsign": "BAW4GS",
       "callsign_icao": "BAW4GS",
@@ -200484,6 +200484,75 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "NSZ5711": {
+    "time": 1795970126.5063589,
+    "route": {
+      "callsign": "NSZ5711",
+      "callsign_icao": "NSZ5711",
+      "callsign_iata": "D85711",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 286,
+        "iata_code": "TRF",
+        "icao_code": "ENTO",
+        "latitude": 59.1867,
+        "longitude": 10.2586,
+        "municipality": "Torp",
+        "name": "Sandefjord Airport, Torp"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "GNWFG": {
+    "time": 1795970126.5063589,
+    "route": {
+      "callsign": "GNWFG",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 321,
+        "iata_code": null,
+        "icao_code": "EGSX",
+        "latitude": 51.7217,
+        "longitude": 0.15417,
+        "municipality": "North Weald Bassett",
+        "name": "North Weald Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 321,
+        "iata_code": null,
+        "icao_code": "EGSX",
+        "latitude": 51.7217,
+        "longitude": 0.15417,
+        "municipality": "North Weald Bassett",
+        "name": "North Weald Airport"
       }
     }
   }
