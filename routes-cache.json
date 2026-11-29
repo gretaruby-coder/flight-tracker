@@ -54145,7 +54145,7 @@
     }
   },
   "AFR279": {
-    "time": 1795839337.105008,
+    "time": 1795926039.0664346,
     "route": {
       "callsign": "AFR279",
       "callsign_icao": "AFR279",
@@ -150085,44 +150085,6 @@
       }
     }
   },
-  "NCR833": {
-    "time": 1795321235.8668845,
-    "route": {
-      "callsign": "NCR833",
-      "callsign_icao": "NCR833",
-      "callsign_iata": "N8833",
-      "airline": {
-        "name": "National Air Cargo",
-        "icao": "NCR",
-        "iata": "N8",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 8,
-        "iata_code": "MIA",
-        "icao_code": "KMIA",
-        "latitude": 25.7932,
-        "longitude": -80.2906,
-        "municipality": "Miami",
-        "name": "Miami International Airport"
-      },
-      "destination": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      }
-    }
-  },
   "N41GJ": {
     "time": 1795321848.4358974,
     "route": {
@@ -201448,6 +201410,44 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "CLX14W": {
+    "time": 1795926039.0664346,
+    "route": {
+      "callsign": "CLX14W",
+      "callsign_icao": "CLX14W",
+      "callsign_iata": "CV14W",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
       }
     }
   }
