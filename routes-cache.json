@@ -133227,7 +133227,7 @@
     }
   },
   "CHG562": {
-    "time": 1795313130.849606,
+    "time": 1795917326.1628406,
     "route": {
       "callsign": "CHG562",
       "callsign_icao": "CHG562",
@@ -201267,6 +201267,44 @@
       "callsign": "FDX5303",
       "callsign_icao": "FDX5303",
       "callsign_iata": "FX5303",
+      "airline": {
+        "name": "FedEx Express",
+        "icao": "FDX",
+        "iata": "FX",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "FEDEX"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 341,
+        "iata_code": "MEM",
+        "icao_code": "KMEM",
+        "latitude": 35.0424,
+        "longitude": -89.9767,
+        "municipality": "Memphis",
+        "name": "Memphis International Airport"
+      }
+    }
+  },
+  "FDX6174": {
+    "time": 1795917326.1628406,
+    "route": {
+      "callsign": "FDX6174",
+      "callsign_icao": "FDX6174",
+      "callsign_iata": "FX6174",
       "airline": {
         "name": "FedEx Express",
         "icao": "FDX",
