@@ -16007,7 +16007,7 @@
     }
   },
   "CPA253": {
-    "time": 1795896637.1477628,
+    "time": 1795983637.6878648,
     "route": {
       "callsign": "CPA253",
       "callsign_icao": "CPA253",
@@ -29507,7 +29507,7 @@
     }
   },
   "BAW5GU": {
-    "time": 1795811127.8516767,
+    "time": 1795983637.6878648,
     "route": {
       "callsign": "BAW5GU",
       "callsign_icao": "BAW5GU",
@@ -81204,7 +81204,7 @@
     }
   },
   "EZY32ZN": {
-    "time": 1795815934.9094858,
+    "time": 1795983637.6878648,
     "route": {
       "callsign": "EZY32ZN",
       "callsign_icao": "EZY32ZN",
@@ -97160,7 +97160,7 @@
     }
   },
   "RYR7XU": {
-    "time": 1795809928.5909858,
+    "time": 1795983637.6878648,
     "route": {
       "callsign": "RYR7XU",
       "callsign_icao": "RYR7XU",
@@ -102200,7 +102200,7 @@
     }
   },
   "EJU43LD": {
-    "time": 1795812335.8184834,
+    "time": 1795983637.6878648,
     "route": {
       "callsign": "EJU43LD",
       "callsign_icao": "EJU43LD",
@@ -142245,7 +142245,7 @@
     }
   },
   "RYR65SU": {
-    "time": 1795829450.808448,
+    "time": 1795983637.6878648,
     "route": {
       "callsign": "RYR65SU",
       "callsign_icao": "RYR65SU",
@@ -148618,7 +148618,7 @@
     }
   },
   "AFR86ET": {
-    "time": 1795379127.7183797,
+    "time": 1795983637.6878648,
     "route": {
       "callsign": "AFR86ET",
       "callsign_icao": "AFR86ET",
@@ -148998,7 +148998,7 @@
     }
   },
   "EZY79FZ": {
-    "time": 1795877136.4017906,
+    "time": 1795983637.6878648,
     "route": {
       "callsign": "EZY79FZ",
       "callsign_icao": "EZY79FZ",
@@ -200591,6 +200591,120 @@
         "longitude": -0.71556,
         "municipality": "Bordeaux/M\u00e9rignac",
         "name": "Bordeaux-M\u00e9rignac Airport"
+      }
+    }
+  },
+  "BAW774": {
+    "time": 1795983637.6878648,
+    "route": {
+      "callsign": "BAW774",
+      "callsign_icao": "BAW774",
+      "callsign_iata": "BA774",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
+      }
+    }
+  },
+  "EJU8087": {
+    "time": 1795983637.6878648,
+    "route": {
+      "callsign": "EJU8087",
+      "callsign_icao": "EJU8087",
+      "callsign_iata": "EC8087",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 27,
+        "iata_code": "PMI",
+        "icao_code": "LEPA",
+        "latitude": 39.5517,
+        "longitude": 2.73881,
+        "municipality": "Palma De Mallorca",
+        "name": "Palma de Mallorca Airport"
+      }
+    }
+  },
+  "ELY011": {
+    "time": 1795983637.6878648,
+    "route": {
+      "callsign": "ELY11",
+      "callsign_icao": "ELY11",
+      "callsign_iata": "LY11",
+      "airline": {
+        "name": "El Al Israel Airlines",
+        "icao": "ELY",
+        "iata": "LY",
+        "country": "Israel",
+        "country_iso": "IL",
+        "callsign": "ELAL"
+      },
+      "origin": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
       }
     }
   }
