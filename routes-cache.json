@@ -17717,7 +17717,7 @@
     }
   },
   "CFE36Y": {
-    "time": 1795815327.8649416,
+    "time": 1795987237.0668273,
     "route": {
       "callsign": "CFE36Y",
       "callsign_icao": "CFE36Y",
@@ -18781,7 +18781,7 @@
     }
   },
   "ITY224": {
-    "time": 1795815327.8649416,
+    "time": 1795987237.0668273,
     "route": {
       "callsign": "ITY224",
       "callsign_icao": "ITY224",
@@ -21175,7 +21175,7 @@
     }
   },
   "TAP58Y": {
-    "time": 1795899661.0448794,
+    "time": 1795987237.0668273,
     "route": {
       "callsign": "TAP58Y",
       "callsign_icao": "TAP58Y",
@@ -51675,7 +51675,7 @@
     }
   },
   "EFW8CQ": {
-    "time": 1795720840.7396789,
+    "time": 1795987237.0668273,
     "route": {
       "callsign": "EFW8CQ",
       "callsign_icao": "EFW8CQ",
@@ -81356,7 +81356,7 @@
     }
   },
   "BAW84PW": {
-    "time": 1795808433.316597,
+    "time": 1795987237.0668273,
     "route": {
       "callsign": "BAW84PW",
       "callsign_icao": "BAW84PW",
@@ -113883,7 +113883,7 @@
     }
   },
   "SHT9Y": {
-    "time": 1795640126.358639,
+    "time": 1795987237.0668273,
     "route": {
       "callsign": "SHT9Y",
       "callsign_icao": null,
@@ -200584,6 +200584,82 @@
         "longitude": -3.37229,
         "municipality": "Edinburgh",
         "name": "Edinburgh Airport"
+      }
+    }
+  },
+  "SAS534": {
+    "time": 1795987237.0668273,
+    "route": {
+      "callsign": "SAS534",
+      "callsign_icao": "SAS534",
+      "callsign_iata": "SK534",
+      "airline": {
+        "name": "Scandinavian Airlines System",
+        "icao": "SAS",
+        "iata": "SK",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": "SCANDINAVIAN"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
+      }
+    }
+  },
+  "EZY42DV": {
+    "time": 1795987237.0668273,
+    "route": {
+      "callsign": "EZY42DV",
+      "callsign_icao": "EZY42DV",
+      "callsign_iata": "U242DV",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
       }
     }
   }
