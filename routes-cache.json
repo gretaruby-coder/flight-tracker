@@ -3098,7 +3098,7 @@
     }
   },
   "ASA100": {
-    "time": 1795866637.3447583,
+    "time": 1795953037.5913959,
     "route": {
       "callsign": "ASA100",
       "callsign_icao": "ASA100",
@@ -3737,7 +3737,7 @@
     }
   },
   "BAW305": {
-    "time": 1795779332.4161243,
+    "time": 1795953037.5913959,
     "route": {
       "callsign": "BAW305",
       "callsign_icao": "BAW305",
@@ -41788,7 +41788,7 @@
     }
   },
   "TSC123": {
-    "time": 1795781737.8592076,
+    "time": 1795953037.5913959,
     "route": {
       "callsign": "TSC123",
       "callsign_icao": "TSC123",
@@ -67448,7 +67448,7 @@
     }
   },
   "DLH8CJ": {
-    "time": 1795781128.4981682,
+    "time": 1795953037.5913959,
     "route": {
       "callsign": "DLH8CJ",
       "callsign_icao": "DLH8CJ",
@@ -149681,82 +149681,6 @@
       }
     }
   },
-  "AUA3A": {
-    "time": 1795348236.0048225,
-    "route": {
-      "callsign": "AUA3A",
-      "callsign_icao": "AUA3A",
-      "callsign_iata": "OS3A",
-      "airline": {
-        "name": "Austrian Airlines",
-        "icao": "AUA",
-        "iata": "OS",
-        "country": "Austria",
-        "country_iso": "AT",
-        "callsign": "AUSTRIAN"
-      },
-      "origin": {
-        "country_iso_name": "AT",
-        "country_name": "Austria",
-        "elevation": 600,
-        "iata_code": "VIE",
-        "icao_code": "LOWW",
-        "latitude": 48.1103,
-        "longitude": 16.5697,
-        "municipality": "Vienna",
-        "name": "Vienna International Airport"
-      },
-      "destination": {
-        "country_iso_name": "DK",
-        "country_name": "Denmark",
-        "elevation": 17,
-        "iata_code": "CPH",
-        "icao_code": "EKCH",
-        "latitude": 55.6179,
-        "longitude": 12.656,
-        "municipality": "Copenhagen",
-        "name": "Copenhagen Kastrup Airport"
-      }
-    }
-  },
-  "NSZ5706": {
-    "time": 1795348236.0048225,
-    "route": {
-      "callsign": "NSZ5706",
-      "callsign_icao": "NSZ5706",
-      "callsign_iata": "D85706",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 78,
-        "iata_code": "LPA",
-        "icao_code": "GCLP",
-        "latitude": 27.9319,
-        "longitude": -15.3866,
-        "municipality": "Gran Canaria Island",
-        "name": "Gran Canaria Airport"
-      },
-      "destination": {
-        "country_iso_name": "NO",
-        "country_name": "Norway",
-        "elevation": 681,
-        "iata_code": "OSL",
-        "icao_code": "ENGM",
-        "latitude": 60.1939,
-        "longitude": 11.1004,
-        "municipality": "Oslo",
-        "name": "Oslo Airport, Gardermoen"
-      }
-    }
-  },
   "VIR842P": {
     "time": 1795348526.6050026,
     "route": {
@@ -165742,7 +165666,7 @@
     }
   },
   "VPCMV": {
-    "time": 1795532463.08341,
+    "time": 1795953037.5913959,
     "route": {
       "callsign": "VPCMV",
       "callsign_icao": null,
@@ -201289,6 +201213,44 @@
         "longitude": 6.95348,
         "municipality": "Cannes",
         "name": "Cannes-Mandelieu Airport"
+      }
+    }
+  },
+  "EZY84QU": {
+    "time": 1795953037.5913959,
+    "route": {
+      "callsign": "EZY84QU",
+      "callsign_icao": "EZY84QU",
+      "callsign_iata": "U284QU",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 268,
+        "iata_code": "BFS",
+        "icao_code": "EGAA",
+        "latitude": 54.6575,
+        "longitude": -6.21583,
+        "municipality": "Belfast",
+        "name": "Belfast International Airport"
+      },
+      "destination": {
+        "country_iso_name": "EG",
+        "country_name": "Egypt",
+        "elevation": 143,
+        "iata_code": "SSH",
+        "icao_code": "HESH",
+        "latitude": 27.9773,
+        "longitude": 34.395,
+        "municipality": "Sharm el-Sheikh",
+        "name": "Sharm El Sheikh International Airport"
       }
     }
   }
