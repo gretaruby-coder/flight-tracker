@@ -17451,7 +17451,7 @@
     }
   },
   "ROU2080": {
-    "time": 1795811451.7420628,
+    "time": 1795985441.0740564,
     "route": {
       "callsign": "ROU2080",
       "callsign_icao": "ROU2080",
@@ -18249,7 +18249,7 @@
     }
   },
   "NSZ60X": {
-    "time": 1795725635.659856,
+    "time": 1795985441.0740564,
     "route": {
       "callsign": "NSZ60X",
       "callsign_icao": "NSZ60X",
@@ -21966,7 +21966,7 @@
     }
   },
   "EIN388": {
-    "time": 1795813527.3699346,
+    "time": 1795985441.0740564,
     "route": {
       "callsign": "EIN388",
       "callsign_icao": "EIN388",
@@ -93032,7 +93032,7 @@
     }
   },
   "WUK95NZ": {
-    "time": 1795731334.278534,
+    "time": 1795985441.0740564,
     "route": {
       "callsign": "WUK95NZ",
       "callsign_icao": "WUK95NZ",
@@ -102618,7 +102618,7 @@
     }
   },
   "VLG66UR": {
-    "time": 1795812038.06357,
+    "time": 1795985441.0740564,
     "route": {
       "callsign": "VLG66UR",
       "callsign_icao": "VLG66UR",
@@ -108052,7 +108052,7 @@
     }
   },
   "LHX2483": {
-    "time": 1795897237.7468252,
+    "time": 1795985441.0740564,
     "route": {
       "callsign": "LHX2483",
       "callsign_icao": "LHX2483",
@@ -148541,44 +148541,6 @@
       }
     }
   },
-  "GTI4231": {
-    "time": 1795380636.595929,
-    "route": {
-      "callsign": "GTI4231",
-      "callsign_icao": "GTI4231",
-      "callsign_iata": "5Y4231",
-      "airline": {
-        "name": "Atlas Air",
-        "icao": "GTI",
-        "iata": "5Y",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "GIANT"
-      },
-      "origin": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 215,
-        "iata_code": "TAR",
-        "icao_code": "LIBG",
-        "latitude": 40.5175,
-        "longitude": 17.4032,
-        "municipality": "Grottaglie",
-        "name": "Taranto-Grottaglie \"Marcello Arlotta\" Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 46,
-        "iata_code": "CHS",
-        "icao_code": "KCHS",
-        "latitude": 32.8986,
-        "longitude": -80.0405,
-        "municipality": "Charleston",
-        "name": "Charleston International Airport"
-      }
-    }
-  },
   "BAW837": {
     "time": 1795984250.9635878,
     "route": {
@@ -188658,7 +188620,7 @@
     }
   },
   "RYR6TF": {
-    "time": 1795874468.3426511,
+    "time": 1795985441.0740564,
     "route": {
       "callsign": "RYR6TF",
       "callsign_icao": "RYR6TF",
@@ -200553,6 +200515,75 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "N900YG": {
+    "time": 1795985441.0740564,
+    "route": {
+      "callsign": "N900YG",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 192,
+        "iata_code": "BGR",
+        "icao_code": "KBGR",
+        "latitude": 44.8074,
+        "longitude": -68.8281,
+        "municipality": "Bangor",
+        "name": "Bangor International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 46,
+        "iata_code": "HOU",
+        "icao_code": "KHOU",
+        "latitude": 29.6454,
+        "longitude": -95.2789,
+        "municipality": "Houston",
+        "name": "William P Hobby Airport"
+      }
+    }
+  },
+  "UAL3013": {
+    "time": 1795985441.0740564,
+    "route": {
+      "callsign": "UAL3013",
+      "callsign_icao": "UAL3013",
+      "callsign_iata": "UA3013",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "SFO",
+        "icao_code": "KSFO",
+        "latitude": 37.619,
+        "longitude": -122.375,
+        "municipality": "San Francisco",
+        "name": "San Francisco International Airport"
       }
     }
   }
