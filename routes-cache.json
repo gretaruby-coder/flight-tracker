@@ -16311,7 +16311,7 @@
     }
   },
   "CFE787": {
-    "time": 1795973126.6860542,
+    "time": 1796070329.6674314,
     "route": {
       "callsign": "CFE787",
       "callsign_icao": "CFE787",
@@ -18287,7 +18287,7 @@
     }
   },
   "CPA256": {
-    "time": 1795900536.0441084,
+    "time": 1796070329.6674314,
     "route": {
       "callsign": "CPA256",
       "callsign_icao": "CPA256",
@@ -101478,7 +101478,7 @@
     }
   },
   "CFG1DC": {
-    "time": 1795902636.5870547,
+    "time": 1796070329.6674314,
     "route": {
       "callsign": "CFG1DC",
       "callsign_icao": "CFG1DC",
@@ -128225,7 +128225,7 @@
     }
   },
   "EZS18FC": {
-    "time": 1795794926.6874049,
+    "time": 1796070329.6674314,
     "route": {
       "callsign": "EZS18FC",
       "callsign_icao": "EZS18FC",
@@ -200138,6 +200138,82 @@
         "longitude": -1.32806,
         "municipality": "Nottingham",
         "name": "East Midlands Airport"
+      }
+    }
+  },
+  "FDX5272": {
+    "time": 1796070329.6674314,
+    "route": {
+      "callsign": "FDX5272",
+      "callsign_icao": "FDX5272",
+      "callsign_iata": "FX5272",
+      "airline": {
+        "name": "FedEx Express",
+        "icao": "FDX",
+        "iata": "FX",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "FEDEX"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 341,
+        "iata_code": "MEM",
+        "icao_code": "KMEM",
+        "latitude": 35.0424,
+        "longitude": -89.9767,
+        "municipality": "Memphis",
+        "name": "Memphis International Airport"
+      }
+    }
+  },
+  "NSZ2989": {
+    "time": 1796070329.6674314,
+    "route": {
+      "callsign": "NSZ2989",
+      "callsign_icao": "NSZ2989",
+      "callsign_iata": "D82989",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 250,
+        "iata_code": "AGA",
+        "icao_code": "GMAD",
+        "latitude": 30.32248,
+        "longitude": -9.412,
+        "municipality": "Agadir (Temsia)",
+        "name": "Al Massira Airport"
+      },
+      "destination": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 179,
+        "iata_code": "HEL",
+        "icao_code": "EFHK",
+        "latitude": 60.3172,
+        "longitude": 24.9633,
+        "municipality": "Helsinki",
+        "name": "Helsinki Vantaa Airport"
       }
     }
   }
