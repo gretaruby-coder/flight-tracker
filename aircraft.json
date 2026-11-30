@@ -1,9 +1,83 @@
 {
-  "updated": "2026-11-30T02:01:00.758481+00:00",
+  "updated": "2026-11-30T02:05:29.508151+00:00",
   "center": {
     "lat": 51.4496,
     "lon": -0.4089
   },
   "radius_nm": 27,
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "a3e08d",
+      "type": "adsb_icao",
+      "flight": "UPS208  ",
+      "r": "N349UP",
+      "t": "B763",
+      "desc": "BOEING 767-300",
+      "ownOp": "C C & E I LLC",
+      "year": "2012",
+      "alt_baro": 32025,
+      "alt_geom": 32350,
+      "gs": 428.3,
+      "ias": 288,
+      "tas": 458,
+      "mach": 0.792,
+      "wd": 331,
+      "ws": 44,
+      "oat": -53,
+      "tat": -25,
+      "track": 281.31,
+      "track_rate": -0.03,
+      "roll": -0.7,
+      "mag_heading": 284.41,
+      "true_heading": 285.56,
+      "baro_rate": -64,
+      "geom_rate": -32,
+      "squawk": "4127",
+      "emergency": "none",
+      "category": "A5",
+      "nav_qnh": 1012.8,
+      "nav_altitude_mcp": 32000,
+      "nav_heading": 281.95,
+      "nav_modes": [
+        "vnav",
+        "tcas"
+      ],
+      "lat": 51.659592,
+      "lon": -0.30205,
+      "nic": 8,
+      "rc": 186,
+      "seen_pos": 0.256,
+      "version": 2,
+      "nic_baro": 1,
+      "nac_p": 11,
+      "nac_v": 1,
+      "sil": 3,
+      "sil_type": "perhour",
+      "gva": 2,
+      "sda": 2,
+      "alert": 0,
+      "spi": 0,
+      "mlat": [],
+      "tisb": [],
+      "messages": 224413,
+      "seen": 0.0,
+      "rssi": -14.2,
+      "dst": 13.235,
+      "dir": 17.5,
+      "registered_owner": "United Parcel Service",
+      "registered_owner_operator_flag_code": "UPS",
+      "origin": {
+        "iata": "CGN",
+        "icao": "EDDK",
+        "name": "Cologne Bonn Airport"
+      },
+      "destination": {
+        "iata": "EWR",
+        "icao": "KEWR",
+        "name": "Newark Liberty International Airport"
+      },
+      "airline_name": "United Parcel Service",
+      "airline_iata": "5X"
+    }
+  ]
 }
