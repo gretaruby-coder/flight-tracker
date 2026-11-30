@@ -23448,7 +23448,7 @@
     }
   },
   "FDX92": {
-    "time": 1795756235.1932013,
+    "time": 1796015438.1745737,
     "route": {
       "callsign": "FDX92",
       "callsign_icao": "FDX92",
@@ -154866,7 +154866,7 @@
     }
   },
   "UAL40": {
-    "time": 1795927838.61708,
+    "time": 1796015438.1745737,
     "route": {
       "callsign": "UAL40",
       "callsign_icao": "UAL40",
@@ -200408,6 +200408,82 @@
         "longitude": -74.1687,
         "municipality": "New York",
         "name": "Newark Liberty International Airport"
+      }
+    }
+  },
+  "BAW25GP": {
+    "time": 1796015438.1745737,
+    "route": {
+      "callsign": "BAW25GP",
+      "callsign_icao": "BAW25GP",
+      "callsign_iata": "BA25GP",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "BB",
+        "country_name": "Barbados",
+        "elevation": 169,
+        "iata_code": "BGI",
+        "icao_code": "TBPB",
+        "latitude": 13.0746,
+        "longitude": -59.4925,
+        "municipality": "Bridgetown",
+        "name": "Grantley Adams International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "AFR327": {
+    "time": 1796015438.1745737,
+    "route": {
+      "callsign": "AFR327",
+      "callsign_icao": "AFR327",
+      "callsign_iata": "AF327",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 374,
+        "iata_code": "YOW",
+        "icao_code": "CYOW",
+        "latitude": 45.3225,
+        "longitude": -75.6692,
+        "municipality": "Ottawa",
+        "name": "Ottawa Macdonald-Cartier International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
