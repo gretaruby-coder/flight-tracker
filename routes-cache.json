@@ -1903,7 +1903,7 @@
     }
   },
   "BAW48Q": {
-    "time": 1796038252.3248012,
+    "time": 1796125239.0088387,
     "route": {
       "callsign": "BAW48Q",
       "callsign_icao": "BAW48Q",
@@ -6093,7 +6093,7 @@
     }
   },
   "BAW853S": {
-    "time": 1795953928.8832142,
+    "time": 1796125239.0088387,
     "route": {
       "callsign": "BAW853S",
       "callsign_icao": "BAW853S",
@@ -19503,7 +19503,7 @@
     }
   },
   "BAW778F": {
-    "time": 1795953328.9909558,
+    "time": 1796125239.0088387,
     "route": {
       "callsign": "BAW778F",
       "callsign_icao": "BAW778F",
@@ -37853,7 +37853,7 @@
     }
   },
   "BAW457V": {
-    "time": 1796038528.1412182,
+    "time": 1796125239.0088387,
     "route": {
       "callsign": "BAW457V",
       "callsign_icao": "BAW457V",
@@ -40434,7 +40434,7 @@
     }
   },
   "BAW75X": {
-    "time": 1796037339.0095968,
+    "time": 1796125239.0088387,
     "route": {
       "callsign": "BAW75X",
       "callsign_icao": "BAW75X",
@@ -48960,7 +48960,7 @@
     }
   },
   "UAE72V": {
-    "time": 1795866037.1392438,
+    "time": 1796125239.0088387,
     "route": {
       "callsign": "UAE72V",
       "callsign_icao": "UAE72V",
@@ -91025,7 +91025,7 @@
     }
   },
   "EZY67XD": {
-    "time": 1795866037.1392438,
+    "time": 1796125239.0088387,
     "route": {
       "callsign": "EZY67XD",
       "callsign_icao": "EZY67XD",
@@ -128539,37 +128539,6 @@
         "longitude": 10.43861,
         "municipality": "Enfidha",
         "name": "Enfidha - Hammamet International Airport"
-      }
-    }
-  },
-  "SVW73NT": {
-    "time": 1795520436.4655623,
-    "route": {
-      "callsign": "SVW73NT",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 526,
-        "iata_code": "LTN",
-        "icao_code": "EGGW",
-        "latitude": 51.8747,
-        "longitude": -0.36833,
-        "municipality": "London",
-        "name": "London Luton Airport"
-      },
-      "destination": {
-        "country_iso_name": "DO",
-        "country_name": "Dominican Republic",
-        "elevation": 15,
-        "iata_code": "POP",
-        "icao_code": "MDPP",
-        "latitude": 19.7579,
-        "longitude": -70.57,
-        "municipality": "Puerto Plata",
-        "name": "Gregorio Luperon International Airport"
       }
     }
   },
@@ -175153,7 +175122,7 @@
     }
   },
   "THY12": {
-    "time": 1795866637.3447583,
+    "time": 1796125239.0088387,
     "route": {
       "callsign": "THY12",
       "callsign_icao": "THY12",
@@ -200708,6 +200677,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "SVA123": {
+    "time": 1796125239.0088387,
+    "route": {
+      "callsign": "SVA123",
+      "callsign_icao": "SVA123",
+      "callsign_iata": "SV123",
+      "airline": {
+        "name": "Saudi Arabian Airlines",
+        "icao": "SVA",
+        "iata": "SV",
+        "country": "Saudi Arabia",
+        "country_iso": "SA",
+        "callsign": "SAUDIA"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      }
+    }
+  },
+  "AUA7H": {
+    "time": 1796125239.0088387,
+    "route": {
+      "callsign": "AUA7H",
+      "callsign_icao": "AUA7H",
+      "callsign_iata": "OS7H",
+      "airline": {
+        "name": "Austrian Airlines",
+        "icao": "AUA",
+        "iata": "OS",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "AUSTRIAN"
+      },
+      "origin": {
+        "country_iso_name": "HU",
+        "country_name": "Hungary",
+        "elevation": 495,
+        "iata_code": "BUD",
+        "icao_code": "LHBP",
+        "latitude": 47.42976,
+        "longitude": 19.26109,
+        "municipality": "Budapest",
+        "name": "Budapest Liszt Ferenc International Airport"
+      },
+      "destination": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 600,
+        "iata_code": "VIE",
+        "icao_code": "LOWW",
+        "latitude": 48.1103,
+        "longitude": 16.5697,
+        "municipality": "Vienna",
+        "name": "Vienna International Airport"
       }
     }
   }
