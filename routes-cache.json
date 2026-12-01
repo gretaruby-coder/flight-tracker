@@ -3364,7 +3364,7 @@
     }
   },
   "EIN9AL": {
-    "time": 1795961734.8521209,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "EIN9AL",
       "callsign_icao": "EIN9AL",
@@ -8511,7 +8511,7 @@
     }
   },
   "BAW831": {
-    "time": 1795962036.2324934,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "BAW831",
       "callsign_icao": "BAW831",
@@ -42016,7 +42016,7 @@
     }
   },
   "CFE389": {
-    "time": 1795976140.5042622,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "CFE389",
       "callsign_icao": "CFE389",
@@ -56770,7 +56770,7 @@
     }
   },
   "EZY56CM": {
-    "time": 1795872649.5329416,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "EZY56CM",
       "callsign_icao": "EZY56CM",
@@ -63838,7 +63838,7 @@
     }
   },
   "RYR54NT": {
-    "time": 1796022643.7624326,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "RYR54NT",
       "callsign_icao": "RYR54NT",
@@ -70792,7 +70792,7 @@
     }
   },
   "DLH5U": {
-    "time": 1796047531.59957,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "DLH5U",
       "callsign_icao": "DLH5U",
@@ -81463,7 +81463,7 @@
     }
   },
   "RYR86TH": {
-    "time": 1795995326.138751,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "RYR86TH",
       "callsign_icao": "RYR86TH",
@@ -94690,7 +94690,7 @@
     }
   },
   "RYR4RK": {
-    "time": 1795864537.7672544,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "RYR4RK",
       "callsign_icao": "RYR4RK",
@@ -147136,7 +147136,7 @@
     }
   },
   "TOM640": {
-    "time": 1795529737.178048,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "TOM640",
       "callsign_icao": "TOM640",
@@ -149157,7 +149157,7 @@
     }
   },
   "VJT495": {
-    "time": 1795785926.8445988,
+    "time": 1796134244.5184925,
     "route": {
       "callsign": "VJT495",
       "callsign_icao": null,
@@ -200608,6 +200608,82 @@
         "longitude": 8.57056,
         "municipality": "Frankfurt am Main",
         "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "CLX82W": {
+    "time": 1796134244.5184925,
+    "route": {
+      "callsign": "CLX82W",
+      "callsign_icao": "CLX82W",
+      "callsign_iata": "CV82W",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 152,
+        "iata_code": "ANC",
+        "icao_code": "PANC",
+        "latitude": 61.1744,
+        "longitude": -149.996,
+        "municipality": "Anchorage",
+        "name": "Ted Stevens Anchorage International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "EJU97KB": {
+    "time": 1796134244.5184925,
+    "route": {
+      "callsign": "EJU97KB",
+      "callsign_icao": "EJU97KB",
+      "callsign_iata": "EC97KB",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 821,
+        "iata_code": "LYS",
+        "icao_code": "LFLL",
+        "latitude": 45.72556,
+        "longitude": 5.08111,
+        "municipality": "Lyon",
+        "name": "Lyon Saint-Exup\u00e9ry Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
       }
     }
   }
