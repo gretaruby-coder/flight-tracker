@@ -7264,7 +7264,7 @@
     }
   },
   "BAW15K": {
-    "time": 1796053545.5822656,
+    "time": 1796143238.6214147,
     "route": {
       "callsign": "BAW15K",
       "callsign_icao": "BAW15K",
@@ -9720,7 +9720,7 @@
     }
   },
   "AUR607Y": {
-    "time": 1795971036.217375,
+    "time": 1796143238.6214147,
     "route": {
       "callsign": "AUR607Y",
       "callsign_icao": "AUR607Y",
@@ -31894,7 +31894,7 @@
     }
   },
   "BAW779C": {
-    "time": 1795973449.3405879,
+    "time": 1796143238.6214147,
     "route": {
       "callsign": "BAW779C",
       "callsign_icao": "BAW779C",
@@ -55668,7 +55668,7 @@
     }
   },
   "BAW2044": {
-    "time": 1795885836.441583,
+    "time": 1796143238.6214147,
     "route": {
       "callsign": "BAW2044",
       "callsign_icao": "BAW2044",
@@ -116194,7 +116194,7 @@
     }
   },
   "WUK26PR": {
-    "time": 1795948250.397443,
+    "time": 1796143238.6214147,
     "route": {
       "callsign": "WUK26PR",
       "callsign_icao": "WUK26PR",
@@ -200553,6 +200553,82 @@
         "longitude": 2.44139,
         "municipality": "Paris",
         "name": "Paris-Le Bourget Airport"
+      }
+    }
+  },
+  "VKG211": {
+    "time": 1796143238.6214147,
+    "route": {
+      "callsign": "VKG211",
+      "callsign_icao": "VKG211",
+      "callsign_iata": "211",
+      "airline": {
+        "name": "SunClass Airlines",
+        "icao": "VKG",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": "VIKING"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 247,
+        "iata_code": "BLL",
+        "icao_code": "EKBI",
+        "latitude": 55.7403,
+        "longitude": 9.15178,
+        "municipality": "Billund",
+        "name": "Billund Airport"
+      }
+    }
+  },
+  "NSZ5259": {
+    "time": 1796143238.6214147,
+    "route": {
+      "callsign": "NSZ5259",
+      "callsign_icao": "NSZ5259",
+      "callsign_iata": "D85259",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 1545,
+        "iata_code": "RAK",
+        "icao_code": "GMMX",
+        "latitude": 31.6069,
+        "longitude": -8.0363,
+        "municipality": "Marrakech",
+        "name": "Menara Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 506,
+        "iata_code": "GOT",
+        "icao_code": "ESGG",
+        "latitude": 57.6628,
+        "longitude": 12.2798,
+        "municipality": "Gothenburg",
+        "name": "Gothenburg-Landvetter Airport"
       }
     }
   }
