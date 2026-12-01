@@ -10366,7 +10366,7 @@
     }
   },
   "SAS506": {
-    "time": 1795973449.3405879,
+    "time": 1796145638.016362,
     "route": {
       "callsign": "SAS506",
       "callsign_icao": "SAS506",
@@ -12145,7 +12145,7 @@
     }
   },
   "BAW38DB": {
-    "time": 1795972539.9992146,
+    "time": 1796145638.016362,
     "route": {
       "callsign": "BAW38DB",
       "callsign_icao": "BAW38DB",
@@ -12632,7 +12632,7 @@
     }
   },
   "DAL4": {
-    "time": 1795972238.461633,
+    "time": 1796145638.016362,
     "route": {
       "callsign": "DAL4",
       "callsign_icao": "DAL4",
@@ -75048,7 +75048,7 @@
     }
   },
   "DLH9AX": {
-    "time": 1796058938.5051684,
+    "time": 1796145638.016362,
     "route": {
       "callsign": "DLH9AX",
       "callsign_icao": "DLH9AX",
@@ -75960,7 +75960,7 @@
     }
   },
   "BAW393R": {
-    "time": 1795975260.1018984,
+    "time": 1796145638.016362,
     "route": {
       "callsign": "BAW393R",
       "callsign_icao": "BAW393R",
@@ -87871,7 +87871,7 @@
     }
   },
   "ELY210": {
-    "time": 1796058640.487563,
+    "time": 1796145638.016362,
     "route": {
       "callsign": "ELY210",
       "callsign_icao": "ELY210",
@@ -141140,7 +141140,7 @@
     }
   },
   "ETD47": {
-    "time": 1796058332.075062,
+    "time": 1796145638.016362,
     "route": {
       "callsign": "ETD47",
       "callsign_icao": "ETD47",
@@ -200667,6 +200667,82 @@
         "longitude": -2.27952,
         "municipality": "Manchester",
         "name": "Manchester Airport"
+      }
+    }
+  },
+  "RYR56FX": {
+    "time": 1796145638.016362,
+    "route": {
+      "callsign": "RYR56FX",
+      "callsign_icao": "RYR56FX",
+      "callsign_iata": "FR56FX",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 24,
+        "iata_code": "IBZ",
+        "icao_code": "LEIB",
+        "latitude": 38.8729,
+        "longitude": 1.37312,
+        "municipality": "Ibiza",
+        "name": "Ibiza Airport"
+      }
+    }
+  },
+  "NSZ5TQ": {
+    "time": 1796145638.016362,
+    "route": {
+      "callsign": "NSZ5TQ",
+      "callsign_icao": "NSZ5TQ",
+      "callsign_iata": "D85TQ",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 506,
+        "iata_code": "GOT",
+        "icao_code": "ESGG",
+        "latitude": 57.6628,
+        "longitude": 12.2798,
+        "municipality": "Gothenburg",
+        "name": "Gothenburg-Landvetter Airport"
       }
     }
   }
