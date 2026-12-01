@@ -12556,7 +12556,7 @@
     }
   },
   "VIR23X": {
-    "time": 1796060440.2276382,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "VIR23X",
       "callsign_icao": "VIR23X",
@@ -50207,7 +50207,7 @@
     }
   },
   "TAP1337": {
-    "time": 1796058332.075062,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "TAP1337",
       "callsign_icao": "TAP1337",
@@ -55136,7 +55136,7 @@
     }
   },
   "BAW792F": {
-    "time": 1796057440.7343123,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "BAW792F",
       "callsign_icao": "BAW792F",
@@ -77632,7 +77632,7 @@
     }
   },
   "BAW680": {
-    "time": 1795978237.0698125,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "BAW680",
       "callsign_icao": "BAW680",
@@ -93215,7 +93215,7 @@
     }
   },
   "CJT378": {
-    "time": 1795800927.2554257,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "CJT378",
       "callsign_icao": "CJT378",
@@ -109247,7 +109247,7 @@
     }
   },
   "BAW77NG": {
-    "time": 1795992635.7213905,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "BAW77NG",
       "callsign_icao": "BAW77NG",
@@ -111337,7 +111337,7 @@
     }
   },
   "CFE11L": {
-    "time": 1796057728.239482,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "CFE11L",
       "callsign_icao": "CFE11L",
@@ -130594,37 +130594,6 @@
         "longitude": 8.72811,
         "municipality": "Milan",
         "name": "Malpensa International Airport"
-      }
-    }
-  },
-  "JFA15S": {
-    "time": 1795542335.4402263,
-    "route": {
-      "callsign": "JFA15S",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 622,
-        "iata_code": "BRS",
-        "icao_code": "EGGD",
-        "latitude": 51.3827,
-        "longitude": -2.71909,
-        "municipality": "Bristol",
-        "name": "Bristol Airport"
-      },
-      "destination": {
-        "country_iso_name": "CH",
-        "country_name": "Switzerland",
-        "elevation": 1411,
-        "iata_code": "GVA",
-        "icao_code": "LSGG",
-        "latitude": 46.2381,
-        "longitude": 6.10895,
-        "municipality": "Geneva",
-        "name": "Geneva Cointrin International Airport"
       }
     }
   },
@@ -184949,7 +184918,7 @@
     }
   },
   "AAL141": {
-    "time": 1795974339.3894122,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "AAL141",
       "callsign_icao": "AAL141",
@@ -191933,7 +191902,7 @@
     }
   },
   "EZY636M": {
-    "time": 1796044238.6827242,
+    "time": 1796147138.118488,
     "route": {
       "callsign": "EZY636M",
       "callsign_icao": "EZY636M",
@@ -200705,6 +200674,82 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
+      }
+    }
+  },
+  "RYR67YR": {
+    "time": 1796147138.118488,
+    "route": {
+      "callsign": "RYR67YR",
+      "callsign_icao": "RYR67YR",
+      "callsign_iata": "FR67YR",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 294,
+        "iata_code": "NAP",
+        "icao_code": "LIRN",
+        "latitude": 40.886,
+        "longitude": 14.2908,
+        "municipality": "N\u00e1poli",
+        "name": "Naples International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      }
+    }
+  },
+  "EZY9102": {
+    "time": 1796147138.118488,
+    "route": {
+      "callsign": "EZY9102",
+      "callsign_icao": "EZY9102",
+      "callsign_iata": "U29102",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 85,
+        "iata_code": "FUE",
+        "icao_code": "GCFV",
+        "latitude": 28.4527,
+        "longitude": -13.8638,
+        "municipality": "Fuerteventura Island",
+        "name": "Fuerteventura Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 157,
+        "iata_code": "BER",
+        "icao_code": "EDDB",
+        "latitude": 52.35139,
+        "longitude": 13.49389,
+        "municipality": "Berlin",
+        "name": "Berlin Brandenburg Airport"
       }
     }
   }
