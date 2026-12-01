@@ -51188,7 +51188,7 @@
     }
   },
   "FDX5809": {
-    "time": 1795726235.6140323,
+    "time": 1796162729.7745621,
     "route": {
       "callsign": "FDX5809",
       "callsign_icao": "FDX5809",
@@ -89923,7 +89923,7 @@
     }
   },
   "RYR1PY": {
-    "time": 1795963236.0915802,
+    "time": 1796162729.7745621,
     "route": {
       "callsign": "RYR1PY",
       "callsign_icao": "RYR1PY",
@@ -146907,37 +146907,6 @@
       }
     }
   },
-  "FSF200B": {
-    "time": 1795557928.5653713,
-    "route": {
-      "callsign": "FSF200B",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 46,
-        "iata_code": "SNN",
-        "icao_code": "EINN",
-        "latitude": 52.702,
-        "longitude": -8.92482,
-        "municipality": "Shannon",
-        "name": "Shannon Airport"
-      },
-      "destination": {
-        "country_iso_name": "AT",
-        "country_name": "Austria",
-        "elevation": 980,
-        "iata_code": "LNZ",
-        "icao_code": "LOWL",
-        "latitude": 48.2332,
-        "longitude": 14.1875,
-        "municipality": "Linz",
-        "name": "Linz-H\u00f6rsching Airport / Vogler Air Base"
-      }
-    }
-  },
   "EZY93ZA": {
     "time": 1795558536.0785394,
     "route": {
@@ -200629,6 +200598,44 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "EZY36YD": {
+    "time": 1796162729.7745621,
+    "route": {
+      "callsign": "EZY36YD",
+      "callsign_icao": "EZY36YD",
+      "callsign_iata": "U236YD",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 250,
+        "iata_code": "AGA",
+        "icao_code": "GMAD",
+        "latitude": 30.32248,
+        "longitude": -9.412,
+        "municipality": "Agadir (Temsia)",
+        "name": "Al Massira Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
       }
     }
   }
