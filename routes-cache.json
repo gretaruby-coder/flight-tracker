@@ -200147,5 +200147,43 @@
         "name": "Ted Stevens Anchorage International Airport"
       }
     }
+  },
+  "SIA7339": {
+    "time": 1796100336.6303875,
+    "route": {
+      "callsign": "SIA7339",
+      "callsign_icao": "SIA7339",
+      "callsign_iata": "SQ7339",
+      "airline": {
+        "name": "Singapore Airlines",
+        "icao": "SIA",
+        "iata": "SQ",
+        "country": "Singapore",
+        "country_iso": "SG",
+        "callsign": "SINGAPORE"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 184,
+        "iata_code": "BRU",
+        "icao_code": "EBBR",
+        "latitude": 50.9014,
+        "longitude": 4.48444,
+        "municipality": "Brussels",
+        "name": "Brussels Airport"
+      }
+    }
   }
 }
