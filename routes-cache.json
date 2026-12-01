@@ -46631,7 +46631,7 @@
     }
   },
   "BCS23V": {
-    "time": 1795653047.5280542,
+    "time": 1796084143.099116,
     "route": {
       "callsign": "BCS23V",
       "callsign_icao": "BCS23V",
@@ -200069,6 +200069,44 @@
         "longitude": -6.27007,
         "municipality": "Dublin",
         "name": "Dublin Airport"
+      }
+    }
+  },
+  "ELY010": {
+    "time": 1796084143.099116,
+    "route": {
+      "callsign": "ELY10",
+      "callsign_icao": "ELY10",
+      "callsign_iata": "LY10",
+      "airline": {
+        "name": "El Al Israel Airlines",
+        "icao": "ELY",
+        "iata": "LY",
+        "country": "Israel",
+        "country_iso": "IL",
+        "callsign": "ELAL"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
       }
     }
   }
