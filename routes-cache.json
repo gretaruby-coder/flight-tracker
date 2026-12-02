@@ -936,7 +936,7 @@
     }
   },
   "VIR24M": {
-    "time": 1796056255.7346811,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "VIR24M",
       "callsign_icao": "VIR24M",
@@ -5979,7 +5979,7 @@
     }
   },
   "ITY238": {
-    "time": 1796056255.7346811,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "ITY238",
       "callsign_icao": "ITY238",
@@ -9340,7 +9340,7 @@
     }
   },
   "KLM37X": {
-    "time": 1796056844.6820285,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "KLM37X",
       "callsign_icao": "KLM37X",
@@ -9492,7 +9492,7 @@
     }
   },
   "EIN172": {
-    "time": 1796142656.3448775,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "EIN172",
       "callsign_icao": "EIN172",
@@ -42889,44 +42889,6 @@
       }
     }
   },
-  "NSZ3516": {
-    "time": 1795624253.9153733,
-    "route": {
-      "callsign": "NSZ3516",
-      "callsign_icao": "NSZ3516",
-      "callsign_iata": "D83516",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "DK",
-        "country_name": "Denmark",
-        "elevation": 17,
-        "iata_code": "CPH",
-        "icao_code": "EKCH",
-        "latitude": 55.6179,
-        "longitude": 12.656,
-        "municipality": "Copenhagen",
-        "name": "Copenhagen Kastrup Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      }
-    }
-  },
   "BAW576": {
     "time": 1796153128.33365,
     "route": {
@@ -52663,7 +52625,7 @@
     }
   },
   "KLM93B": {
-    "time": 1796056844.6820285,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "KLM93B",
       "callsign_icao": "KLM93B",
@@ -52853,7 +52815,7 @@
     }
   },
   "RAM806": {
-    "time": 1795883451.748748,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "RAM806",
       "callsign_icao": "RAM806",
@@ -74554,7 +74516,7 @@
     }
   },
   "LHX2510": {
-    "time": 1796057440.7343123,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "LHX2510",
       "callsign_icao": "LHX2510",
@@ -87681,7 +87643,7 @@
     }
   },
   "EIN636": {
-    "time": 1796056844.6820285,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "EIN636",
       "callsign_icao": "EIN636",
@@ -93854,7 +93816,7 @@
     }
   },
   "AEA38MB": {
-    "time": 1796057728.239482,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "AEA38MB",
       "callsign_icao": "AEA38MB",
@@ -107741,7 +107703,7 @@
     }
   },
   "RYR38SC": {
-    "time": 1796134538.7127554,
+    "time": 1796229067.6818423,
     "route": {
       "callsign": "RYR38SC",
       "callsign_icao": "RYR38SC",
@@ -201147,6 +201109,44 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "BCS832": {
+    "time": 1796229067.6818423,
+    "route": {
+      "callsign": "BCS832",
+      "callsign_icao": "BCS832",
+      "callsign_iata": "QY832",
+      "airline": {
+        "name": "European Air Transport",
+        "icao": "BCS",
+        "iata": "QY",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "EUROTRANS"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 465,
+        "iata_code": "LEJ",
+        "icao_code": "EDDP",
+        "latitude": 51.42389,
+        "longitude": 12.23639,
+        "municipality": "Leipzig",
+        "name": "Leipzig/Halle Airport"
+      },
+      "destination": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 184,
+        "iata_code": "BRU",
+        "icao_code": "EBBR",
+        "latitude": 50.9014,
+        "longitude": 4.48444,
+        "municipality": "Brussels",
+        "name": "Brussels Airport"
       }
     }
   }
