@@ -105202,7 +105202,7 @@
     }
   },
   "RYR37SY": {
-    "time": 1796146529.2968447,
+    "time": 1796251835.1292207,
     "route": {
       "callsign": "RYR37SY",
       "callsign_icao": "RYR37SY",
@@ -201641,6 +201641,82 @@
         "longitude": 28.74195,
         "municipality": "Arnavutk\u00f6y, Istanbul",
         "name": "\u0130stanbul Airport"
+      }
+    }
+  },
+  "BA59": {
+    "time": 1796251835.1292207,
+    "route": {
+      "callsign": "BA59",
+      "callsign_icao": "BAW59",
+      "callsign_iata": "BA59",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "ZA",
+        "country_name": "South Africa",
+        "elevation": 151,
+        "iata_code": "CPT",
+        "icao_code": "FACT",
+        "latitude": -33.9648,
+        "longitude": 18.6017,
+        "municipality": "Cape Town",
+        "name": "Cape Town International Airport"
+      }
+    }
+  },
+  "RYR45GY": {
+    "time": 1796251835.1292207,
+    "route": {
+      "callsign": "RYR45GY",
+      "callsign_icao": "RYR45GY",
+      "callsign_iata": "FR45GY",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "PL",
+        "country_name": "Poland",
+        "elevation": 235,
+        "iata_code": "BZG",
+        "icao_code": "EPBY",
+        "latitude": 53.0968,
+        "longitude": 17.9777,
+        "municipality": "Bydgoszcz",
+        "name": "Bydgoszcz Ignacy Jan Paderewski Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
       }
     }
   }
