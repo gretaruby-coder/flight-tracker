@@ -18249,7 +18249,7 @@
     }
   },
   "CPA256": {
-    "time": 1796156737.0047777,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "CPA256",
       "callsign_icao": "CPA256",
@@ -18553,7 +18553,7 @@
     }
   },
   "CFE4459": {
-    "time": 1795979736.6577444,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "CFE4459",
       "callsign_icao": "CFE4459",
@@ -21403,7 +21403,7 @@
     }
   },
   "BAW3XA": {
-    "time": 1796157942.9248533,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "BAW3XA",
       "callsign_icao": "BAW3XA",
@@ -69348,7 +69348,7 @@
     }
   },
   "RUK3EV": {
-    "time": 1796079930.4485433,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "RUK3EV",
       "callsign_icao": "RUK3EV",
@@ -81615,7 +81615,7 @@
     }
   },
   "RYR613B": {
-    "time": 1795986057.506734,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "RYR613B",
       "callsign_icao": "RYR613B",
@@ -82109,7 +82109,7 @@
     }
   },
   "WMT1D": {
-    "time": 1796157640.0045848,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "WMT1D",
       "callsign_icao": "WMT1D",
@@ -100680,7 +100680,7 @@
     }
   },
   "EZY32RG": {
-    "time": 1796072133.3941088,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "EZY32RG",
       "callsign_icao": "EZY32RG",
@@ -100832,7 +100832,7 @@
     }
   },
   "BAW447X": {
-    "time": 1796157640.0045848,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "BAW447X",
       "callsign_icao": "BAW447X",
@@ -111033,7 +111033,7 @@
     }
   },
   "SHT9Y": {
-    "time": 1795987237.0668273,
+    "time": 1796244363.3030071,
     "route": {
       "callsign": "SHT9Y",
       "callsign_icao": null,
@@ -201375,6 +201375,82 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "NCR861": {
+    "time": 1796244363.3030071,
+    "route": {
+      "callsign": "NCR861",
+      "callsign_icao": "NCR861",
+      "callsign_iata": "N8861",
+      "airline": {
+        "name": "National Air Cargo",
+        "icao": "NCR",
+        "iata": "N8",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "JP",
+        "country_name": "Japan",
+        "elevation": 141,
+        "iata_code": "NRT",
+        "icao_code": "RJAA",
+        "latitude": 35.7647,
+        "longitude": 140.386,
+        "municipality": "Tokyo",
+        "name": "Narita International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ID",
+        "country_name": "Indonesia",
+        "elevation": 9,
+        "iata_code": "SUB",
+        "icao_code": "WARR",
+        "latitude": -7.37983,
+        "longitude": 112.787,
+        "municipality": "Surabaya",
+        "name": "Juanda International Airport"
+      }
+    }
+  },
+  "WUK457": {
+    "time": 1796244363.3030071,
+    "route": {
+      "callsign": "WUK457",
+      "callsign_icao": "WUK457",
+      "callsign_iata": "W9457",
+      "airline": {
+        "name": "Wizz Air UK",
+        "icao": "WUK",
+        "iata": "W9",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "AL",
+        "country_name": "Albania",
+        "elevation": 126,
+        "iata_code": "TIA",
+        "icao_code": "LATI",
+        "latitude": 41.4147,
+        "longitude": 19.7206,
+        "municipality": "Tirana",
+        "name": "Tirana International Airport Mother Teresa"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
