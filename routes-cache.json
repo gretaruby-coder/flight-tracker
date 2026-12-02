@@ -76,7 +76,7 @@
     }
   },
   "UAL949": {
-    "time": 1796056844.6820285,
+    "time": 1796221244.7136881,
     "route": {
       "callsign": "UAL949",
       "callsign_icao": "UAL949",
@@ -2908,7 +2908,7 @@
     }
   },
   "EIN52V": {
-    "time": 1796048140.158855,
+    "time": 1796221244.7136881,
     "route": {
       "callsign": "EIN52V",
       "callsign_icao": "EIN52V",
@@ -8017,7 +8017,7 @@
     }
   },
   "BAW71K": {
-    "time": 1795961436.3440576,
+    "time": 1796221244.7136881,
     "route": {
       "callsign": "BAW71K",
       "callsign_icao": "BAW71K",
@@ -59202,7 +59202,7 @@
     }
   },
   "EZY107L": {
-    "time": 1796054464.3132186,
+    "time": 1796221244.7136881,
     "route": {
       "callsign": "EZY107L",
       "callsign_icao": "EZY107L",
@@ -194986,7 +194986,7 @@
     }
   },
   "AEH112": {
-    "time": 1796133933.1627812,
+    "time": 1796221244.7136881,
     "route": {
       "callsign": "AEH112",
       "callsign_icao": "AEH112",
@@ -200874,6 +200874,144 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "GCK18": {
+    "time": 1796221244.7136881,
+    "route": {
+      "callsign": "GCK18",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GR",
+        "country_name": "Greece",
+        "elevation": 405,
+        "iata_code": "JMK",
+        "icao_code": "LGMK",
+        "latitude": 37.4351,
+        "longitude": 25.3481,
+        "municipality": "Mykonos Island",
+        "name": "Mikonos Airport"
+      },
+      "destination": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 1472,
+        "iata_code": "KLU",
+        "icao_code": "LOWK",
+        "latitude": 46.6425,
+        "longitude": 14.3377,
+        "municipality": "Klagenfurt am W\u00f6rthersee",
+        "name": "Klagenfurt Airport"
+      }
+    }
+  },
+  "UEE1": {
+    "time": 1796221244.7136881,
+    "route": {
+      "callsign": "UEE1",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "SI",
+        "country_name": "Slovenia",
+        "elevation": 1273,
+        "iata_code": "LJU",
+        "icao_code": "LJLJ",
+        "latitude": 46.2237,
+        "longitude": 14.4576,
+        "municipality": "Ljubljana",
+        "name": "Ljubljana Jo\u017ee Pu\u010dnik Airport"
+      }
+    }
+  },
+  "THY6038": {
+    "time": 1796221244.7136881,
+    "route": {
+      "callsign": "THY6038",
+      "callsign_icao": "THY6038",
+      "callsign_iata": "TK6038",
+      "airline": {
+        "name": "Turkish Airlines",
+        "icao": "THY",
+        "iata": "TK",
+        "country": "Turkey",
+        "country_iso": "TR",
+        "callsign": "TURKAIR"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 325,
+        "iata_code": "IST",
+        "icao_code": "LTFM",
+        "latitude": 41.2613,
+        "longitude": 28.74195,
+        "municipality": "Arnavutk\u00f6y, Istanbul",
+        "name": "\u0130stanbul Airport"
+      }
+    }
+  },
+  "DLH543": {
+    "time": 1796221244.7136881,
+    "route": {
+      "callsign": "DLH543",
+      "callsign_icao": "DLH543",
+      "callsign_iata": "LH543",
+      "airline": {
+        "name": "Lufthansa",
+        "icao": "DLH",
+        "iata": "LH",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "LUFTHANSA"
+      },
+      "origin": {
+        "country_iso_name": "CO",
+        "country_name": "Colombia",
+        "elevation": 8361,
+        "iata_code": "BOG",
+        "icao_code": "SKBO",
+        "latitude": 4.70159,
+        "longitude": -74.1469,
+        "municipality": "Bogota",
+        "name": "El Dorado International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
       }
     }
   }
