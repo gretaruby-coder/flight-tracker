@@ -1827,7 +1827,7 @@
     }
   },
   "ELY315": {
-    "time": 1796125837.6852174,
+    "time": 1796212237.9067602,
     "route": {
       "callsign": "ELY315",
       "callsign_icao": "ELY315",
@@ -6055,7 +6055,7 @@
     }
   },
   "BAW853S": {
-    "time": 1796125239.0088387,
+    "time": 1796212237.9067602,
     "route": {
       "callsign": "BAW853S",
       "callsign_icao": "BAW853S",
@@ -7713,7 +7713,7 @@
     }
   },
   "BAW578": {
-    "time": 1796039445.4683888,
+    "time": 1796212237.9067602,
     "route": {
       "callsign": "BAW578",
       "callsign_icao": "BAW578",
@@ -66650,7 +66650,7 @@
     }
   },
   "AFR61WT": {
-    "time": 1796039730.2407837,
+    "time": 1796212237.9067602,
     "route": {
       "callsign": "AFR61WT",
       "callsign_icao": "AFR61WT",
@@ -67752,7 +67752,7 @@
     }
   },
   "EZY38JT": {
-    "time": 1796116238.0561538,
+    "time": 1796212237.9067602,
     "route": {
       "callsign": "EZY38JT",
       "callsign_icao": "EZY38JT",
@@ -200743,6 +200743,75 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "PJV650": {
+    "time": 1796212237.9067602,
+    "route": {
+      "callsign": "PJV650",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "JO",
+        "country_name": "Jordan",
+        "elevation": 2555,
+        "iata_code": "ADJ",
+        "icao_code": "OJAM",
+        "latitude": 31.9727,
+        "longitude": 35.9916,
+        "municipality": "Amman",
+        "name": "Amman Civil (Marka International) Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 427,
+        "iata_code": "CIA",
+        "icao_code": "LIRA",
+        "latitude": 41.7994,
+        "longitude": 12.5949,
+        "municipality": "Rome",
+        "name": "Ciampino\u2013G. B. Pastine International Airport"
+      }
+    }
+  },
+  "RYR70SQ": {
+    "time": 1796212237.9067602,
+    "route": {
+      "callsign": "RYR70SQ",
+      "callsign_icao": "RYR70SQ",
+      "callsign_iata": "FR70SQ",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 215,
+        "iata_code": "ABZ",
+        "icao_code": "EGPD",
+        "latitude": 57.2019,
+        "longitude": -2.19778,
+        "municipality": "Aberdeen",
+        "name": "Aberdeen Dyce Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
       }
     }
   }
