@@ -16387,7 +16387,7 @@
     }
   },
   "DAL21": {
-    "time": 1796043046.9830906,
+    "time": 1796215237.7928245,
     "route": {
       "callsign": "DAL21",
       "callsign_icao": "DAL21",
@@ -36143,7 +36143,7 @@
     }
   },
   "BAW2X": {
-    "time": 1796123742.5789976,
+    "time": 1796215237.7928245,
     "route": {
       "callsign": "BAW2X",
       "callsign_icao": "BAW2X",
@@ -90037,7 +90037,7 @@
     }
   },
   "RYR3PG": {
-    "time": 1796079327.727981,
+    "time": 1796215237.7928245,
     "route": {
       "callsign": "RYR3PG",
       "callsign_icao": "RYR3PG",
@@ -126947,7 +126947,7 @@
     }
   },
   "AEE7GK": {
-    "time": 1796128528.6305892,
+    "time": 1796215237.7928245,
     "route": {
       "callsign": "AEE7GK",
       "callsign_icao": "AEE7GK",
@@ -146877,44 +146877,6 @@
         "longitude": 7.21587,
         "municipality": "Nice",
         "name": "Nice-C\u00f4te d'Azur Airport"
-      }
-    }
-  },
-  "FHY589": {
-    "time": 1795610435.7686677,
-    "route": {
-      "callsign": "FHY589",
-      "callsign_icao": "FHY589",
-      "callsign_iata": "XD589",
-      "airline": {
-        "name": "Freebird Airlines",
-        "icao": "FHY",
-        "iata": "XD",
-        "country": "Turkey",
-        "country_iso": "TR",
-        "callsign": "FREE BIRD"
-      },
-      "origin": {
-        "country_iso_name": "TR",
-        "country_name": "Turkey",
-        "elevation": 177,
-        "iata_code": "AYT",
-        "icao_code": "LTAI",
-        "latitude": 36.8987,
-        "longitude": 30.8005,
-        "municipality": "Antalya",
-        "name": "Antalya International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
       }
     }
   },
@@ -200926,6 +200888,82 @@
         "longitude": -73.7408,
         "municipality": "Montr\u00e9al",
         "name": "Montreal / Pierre Elliott Trudeau International Airport"
+      }
+    }
+  },
+  "LCO1503": {
+    "time": 1796215237.7928245,
+    "route": {
+      "callsign": "LCO1503",
+      "callsign_icao": "LCO1503",
+      "callsign_iata": "UC1503",
+      "airline": {
+        "name": "LAN Cargo",
+        "icao": "LCO",
+        "iata": "UC",
+        "country": "Chile",
+        "country_iso": "CL",
+        "callsign": "LAN CARGO"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
+      }
+    }
+  },
+  "EZY982V": {
+    "time": 1796215237.7928245,
+    "route": {
+      "callsign": "EZY982V",
+      "callsign_icao": "EZY982V",
+      "callsign_iata": "U2982V",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 268,
+        "iata_code": "BFS",
+        "icao_code": "EGAA",
+        "latitude": 54.6575,
+        "longitude": -6.21583,
+        "municipality": "Belfast",
+        "name": "Belfast International Airport"
       }
     }
   }
