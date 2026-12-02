@@ -29697,7 +29697,7 @@
     }
   },
   "ELY311": {
-    "time": 1795759262.8123643,
+    "time": 1796201731.1223924,
     "route": {
       "callsign": "ELY311",
       "callsign_icao": "ELY311",
@@ -30951,7 +30951,7 @@
     }
   },
   "KLC980": {
-    "time": 1796030446.8331778,
+    "time": 1796201731.1223924,
     "route": {
       "callsign": "KLC980",
       "callsign_icao": "KLC980",
@@ -32768,7 +32768,7 @@
     }
   },
   "BAW9EW": {
-    "time": 1796027457.020787,
+    "time": 1796201731.1223924,
     "route": {
       "callsign": "BAW9EW",
       "callsign_icao": "BAW9EW",
@@ -63002,7 +63002,7 @@
     }
   },
   "BAW703E": {
-    "time": 1796030446.8331778,
+    "time": 1796201731.1223924,
     "route": {
       "callsign": "BAW703E",
       "callsign_icao": "BAW703E",
@@ -147018,44 +147018,6 @@
       }
     }
   },
-  "EZY3495": {
-    "time": 1795596927.5612347,
-    "route": {
-      "callsign": "EZY3495",
-      "callsign_icao": "EZY3495",
-      "callsign_iata": "U23495",
-      "airline": {
-        "name": "easyJet",
-        "icao": "EZY",
-        "iata": "U2",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "EASY"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 80,
-        "iata_code": "LPL",
-        "icao_code": "EGGP",
-        "latitude": 53.3336,
-        "longitude": -2.84972,
-        "municipality": "Liverpool",
-        "name": "Liverpool John Lennon Airport"
-      },
-      "destination": {
-        "country_iso_name": "DE",
-        "country_name": "Germany",
-        "elevation": 157,
-        "iata_code": "BER",
-        "icao_code": "EDDB",
-        "latitude": 52.35139,
-        "longitude": 13.49389,
-        "municipality": "Berlin",
-        "name": "Berlin Brandenburg Airport"
-      }
-    }
-  },
   "TOM84T": {
     "time": 1796201444.1070557,
     "route": {
@@ -200636,6 +200598,120 @@
         "longitude": -77.9134,
         "municipality": "Montego Bay",
         "name": "Sangster International Airport"
+      }
+    }
+  },
+  "EXS10CW": {
+    "time": 1796201731.1223924,
+    "route": {
+      "callsign": "EXS10CW",
+      "callsign_icao": "EXS10CW",
+      "callsign_iata": "LS10CW",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 642,
+        "iata_code": "RVN",
+        "icao_code": "EFRO",
+        "latitude": 66.5648,
+        "longitude": 25.8304,
+        "municipality": "Rovaniemi",
+        "name": "Rovaniemi Airport"
+      }
+    }
+  },
+  "EJU48CU": {
+    "time": 1796201731.1223924,
+    "route": {
+      "callsign": "EJU48CU",
+      "callsign_icao": "EJU48CU",
+      "callsign_iata": "EC48CU",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "CFG254": {
+    "time": 1796201731.1223924,
+    "route": {
+      "callsign": "CFG254",
+      "callsign_icao": "CFG254",
+      "callsign_iata": "DE254",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "TT",
+        "country_name": "Trinidad and Tobago",
+        "elevation": 38,
+        "iata_code": "TAB",
+        "icao_code": "TTCP",
+        "latitude": 11.1497,
+        "longitude": -60.8322,
+        "municipality": "Scarborough",
+        "name": "Tobago-Crown Point Airport"
+      },
+      "destination": {
+        "country_iso_name": "BB",
+        "country_name": "Barbados",
+        "elevation": 169,
+        "iata_code": "BGI",
+        "icao_code": "TBPB",
+        "latitude": 13.0746,
+        "longitude": -59.4925,
+        "municipality": "Bridgetown",
+        "name": "Grantley Adams International Airport"
       }
     }
   }
