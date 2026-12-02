@@ -34205,7 +34205,7 @@
     }
   },
   "BAW18A": {
-    "time": 1796037642.9115212,
+    "time": 1796207452.796847,
     "route": {
       "callsign": "BAW18A",
       "callsign_icao": "BAW18A",
@@ -35915,7 +35915,7 @@
     }
   },
   "KLM30V": {
-    "time": 1796034658.2642303,
+    "time": 1796207452.796847,
     "route": {
       "callsign": "KLM30V",
       "callsign_icao": "KLM30V",
@@ -36827,7 +36827,7 @@
     }
   },
   "UAL900": {
-    "time": 1796121052.5842059,
+    "time": 1796207452.796847,
     "route": {
       "callsign": "UAL900",
       "callsign_icao": "UAL900",
@@ -37131,7 +37131,7 @@
     }
   },
   "CFE33T": {
-    "time": 1795866037.1392438,
+    "time": 1796207452.796847,
     "route": {
       "callsign": "CFE33T",
       "callsign_icao": "CFE33T",
@@ -64978,7 +64978,7 @@
     }
   },
   "LHX5LK": {
-    "time": 1796120730.221955,
+    "time": 1796207452.796847,
     "route": {
       "callsign": "LHX5LK",
       "callsign_icao": "LHX5LK",
@@ -65510,7 +65510,7 @@
     }
   },
   "PGT75UJ": {
-    "time": 1796036129.7067106,
+    "time": 1796207452.796847,
     "route": {
       "callsign": "PGT75UJ",
       "callsign_icao": "PGT75UJ",
@@ -95260,7 +95260,7 @@
     }
   },
   "SLM993": {
-    "time": 1795721449.7062557,
+    "time": 1796207452.796847,
     "route": {
       "callsign": "SLM993",
       "callsign_icao": "SLM993",
@@ -96856,7 +96856,7 @@
     }
   },
   "EXS45E": {
-    "time": 1796034929.6072938,
+    "time": 1796207452.796847,
     "route": {
       "callsign": "EXS45E",
       "callsign_icao": "EXS45E",
@@ -146739,44 +146739,6 @@
         "longitude": 2.07846,
         "municipality": "Barcelona",
         "name": "Josep Tarradellas Barcelona-El Prat Airport"
-      }
-    }
-  },
-  "NSZ3676": {
-    "time": 1795602330.678534,
-    "route": {
-      "callsign": "NSZ3676",
-      "callsign_icao": "NSZ3676",
-      "callsign_iata": "D83676",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "DK",
-        "country_name": "Denmark",
-        "elevation": 17,
-        "iata_code": "CPH",
-        "icao_code": "EKCH",
-        "latitude": 55.6179,
-        "longitude": 12.656,
-        "municipality": "Copenhagen",
-        "name": "Copenhagen Kastrup Airport"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 209,
-        "iata_code": "TFS",
-        "icao_code": "GCTS",
-        "latitude": 28.0445,
-        "longitude": -16.5725,
-        "municipality": "Tenerife",
-        "name": "Tenerife Sur Airport"
       }
     }
   },
@@ -200291,6 +200253,151 @@
         "longitude": -16.5725,
         "municipality": "Tenerife",
         "name": "Tenerife Sur Airport"
+      }
+    }
+  },
+  "AAL9602": {
+    "time": 1796207452.796847,
+    "route": {
+      "callsign": "AAL9602",
+      "callsign_icao": "AAL9602",
+      "callsign_iata": "AA9602",
+      "airline": {
+        "name": "American Airlines",
+        "icao": "AAL",
+        "iata": "AA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "AMERICAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 722,
+        "iata_code": "AFW",
+        "icao_code": "KAFW",
+        "latitude": 32.9876,
+        "longitude": -97.3188,
+        "municipality": "Fort Worth",
+        "name": "Fort Worth Alliance Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 607,
+        "iata_code": "DFW",
+        "icao_code": "KDFW",
+        "latitude": 32.8968,
+        "longitude": -97.038,
+        "municipality": "Dallas-Fort Worth",
+        "name": "Dallas Fort Worth International Airport"
+      }
+    }
+  },
+  "BAW9159P": {
+    "time": 1796207452.796847,
+    "route": {
+      "callsign": "BAW9159P",
+      "callsign_icao": "BAW9159P",
+      "callsign_iata": "BA9159P",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "CU",
+        "country_name": "Cuba",
+        "elevation": 210,
+        "iata_code": "HAV",
+        "icao_code": "MUHA",
+        "latitude": 22.9892,
+        "longitude": -82.4091,
+        "municipality": "Havana",
+        "name": "Jos\u00e9 Mart\u00ed International Airport"
+      }
+    }
+  },
+  "JFA94U": {
+    "time": 1796207452.796847,
+    "route": {
+      "callsign": "JFA94U",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 312,
+        "iata_code": null,
+        "icao_code": "EDRY",
+        "latitude": 49.30472,
+        "longitude": 8.45139,
+        "municipality": "Speyer",
+        "name": "Speyer Airfield"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 312,
+        "iata_code": null,
+        "icao_code": "EDRY",
+        "latitude": 49.30472,
+        "longitude": 8.45139,
+        "municipality": "Speyer",
+        "name": "Speyer Airfield"
+      }
+    }
+  },
+  "GTR1630": {
+    "time": 1796207452.796847,
+    "route": {
+      "callsign": "GTR1630",
+      "callsign_icao": "GTR1630",
+      "callsign_iata": "1630",
+      "airline": {
+        "name": "Gestar",
+        "icao": "GTR",
+        "iata": null,
+        "country": "Chile",
+        "country_iso": "CL",
+        "callsign": "STAR GESTAR"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 863,
+        "iata_code": "ZAZ",
+        "icao_code": "LEZG",
+        "latitude": 41.6662,
+        "longitude": -1.04155,
+        "municipality": "Zaragoza",
+        "name": "Zaragoza Airport"
+      },
+      "destination": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 325,
+        "iata_code": "IST",
+        "icao_code": "LTFM",
+        "latitude": 41.2613,
+        "longitude": 28.74195,
+        "municipality": "Arnavutk\u00f6y, Istanbul",
+        "name": "\u0130stanbul Airport"
       }
     }
   }
