@@ -1012,7 +1012,7 @@
     }
   },
   "AAL137": {
-    "time": 1796043664.9735644,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "AAL137",
       "callsign_icao": "AAL137",
@@ -40206,7 +40206,7 @@
     }
   },
   "CFE34E": {
-    "time": 1796127931.2014053,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "CFE34E",
       "callsign_icao": "CFE34E",
@@ -40610,7 +40610,7 @@
     }
   },
   "CFE6MW": {
-    "time": 1796044841.0639079,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "CFE6MW",
       "callsign_icao": "CFE6MW",
@@ -67030,7 +67030,7 @@
     }
   },
   "RYR64SH": {
-    "time": 1796071538.0427651,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "RYR64SH",
       "callsign_icao": "RYR64SH",
@@ -67866,7 +67866,7 @@
     }
   },
   "DLH3KV": {
-    "time": 1796042441.1036823,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "DLH3KV",
       "callsign_icao": "DLH3KV",
@@ -74744,7 +74744,7 @@
     }
   },
   "EZY61QM": {
-    "time": 1795969236.7524223,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "EZY61QM",
       "callsign_icao": "EZY61QM",
@@ -92455,7 +92455,7 @@
     }
   },
   "EZY82AM": {
-    "time": 1795885836.441583,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "EZY82AM",
       "callsign_icao": "EZY82AM",
@@ -107513,7 +107513,7 @@
     }
   },
   "WUK94JQ": {
-    "time": 1796041858.4378924,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "WUK94JQ",
       "callsign_icao": "WUK94JQ",
@@ -136052,7 +136052,7 @@
     }
   },
   "DLH460": {
-    "time": 1795782926.8944988,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "DLH460",
       "callsign_icao": "DLH460",
@@ -159711,7 +159711,7 @@
     }
   },
   "EZS21AL": {
-    "time": 1796125837.6852174,
+    "time": 1796214656.7007341,
     "route": {
       "callsign": "EZS21AL",
       "callsign_icao": "EZS21AL",
@@ -200805,6 +200805,120 @@
         "longitude": -87.9048,
         "municipality": "Chicago",
         "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "AFR025": {
+    "time": 1796214656.7007341,
+    "route": {
+      "callsign": "AFR25",
+      "callsign_icao": "AFR25",
+      "callsign_iata": "AF25",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "QTR727": {
+    "time": 1796214656.7007341,
+    "route": {
+      "callsign": "QTR727",
+      "callsign_icao": "QTR727",
+      "callsign_iata": "QR727",
+      "airline": {
+        "name": "Qatar Airways",
+        "icao": "QTR",
+        "iata": "QR",
+        "country": "Qatar",
+        "country_iso": "QA",
+        "callsign": "QATARI"
+      },
+      "origin": {
+        "country_iso_name": "QA",
+        "country_name": "Qatar",
+        "elevation": 13,
+        "iata_code": "DOH",
+        "icao_code": "OTHH",
+        "latitude": 25.27306,
+        "longitude": 51.60806,
+        "municipality": "Doha",
+        "name": "Hamad International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 36,
+        "iata_code": "PHL",
+        "icao_code": "KPHL",
+        "latitude": 39.8719,
+        "longitude": -75.2411,
+        "municipality": "Philadelphia",
+        "name": "Philadelphia International Airport"
+      }
+    }
+  },
+  "BAW2067": {
+    "time": 1796214656.7007341,
+    "route": {
+      "callsign": "BAW2067",
+      "callsign_icao": "BAW2067",
+      "callsign_iata": "BA2067",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "GH",
+        "country_name": "Ghana",
+        "elevation": 205,
+        "iata_code": "ACC",
+        "icao_code": "DGAA",
+        "latitude": 5.60519,
+        "longitude": -0.16679,
+        "municipality": "Accra",
+        "name": "Kotoka International Airport"
       }
     }
   }
