@@ -21023,7 +21023,7 @@
     }
   },
   "MAS1": {
-    "time": 1796161836.2007685,
+    "time": 1796248237.3716383,
     "route": {
       "callsign": "MAS1",
       "callsign_icao": "MAS1",
@@ -81311,7 +81311,7 @@
     }
   },
   "LHX922": {
-    "time": 1796076330.1740608,
+    "time": 1796248237.3716383,
     "route": {
       "callsign": "LHX922",
       "callsign_icao": "LHX922",
@@ -201527,6 +201527,44 @@
         "longitude": 0.235,
         "municipality": "London",
         "name": "London Stansted Airport"
+      }
+    }
+  },
+  "EZY12JA": {
+    "time": 1796248237.3716383,
+    "route": {
+      "callsign": "EZY12JA",
+      "callsign_icao": "EZY12JA",
+      "callsign_iata": "U212JA",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 291,
+        "iata_code": "ORY",
+        "icao_code": "LFPO",
+        "latitude": 48.72333,
+        "longitude": 2.37944,
+        "municipality": "Paris",
+        "name": "Paris-Orly Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
       }
     }
   }
