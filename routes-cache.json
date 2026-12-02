@@ -33559,7 +33559,7 @@
     }
   },
   "BAW825": {
-    "time": 1796118928.363945,
+    "time": 1796205664.483863,
     "route": {
       "callsign": "BAW825",
       "callsign_icao": "BAW825",
@@ -34015,7 +34015,7 @@
     }
   },
   "AAL731": {
-    "time": 1796037041.4418948,
+    "time": 1796205664.483863,
     "route": {
       "callsign": "AAL731",
       "callsign_icao": "AAL731",
@@ -38796,7 +38796,7 @@
     }
   },
   "BAW303": {
-    "time": 1795950637.710252,
+    "time": 1796205664.483863,
     "route": {
       "callsign": "BAW303",
       "callsign_icao": "BAW303",
@@ -54642,7 +54642,7 @@
     }
   },
   "NOZ14X": {
-    "time": 1796118928.363945,
+    "time": 1796205664.483863,
     "route": {
       "callsign": "NOZ14X",
       "callsign_icao": "NOZ14X",
@@ -63572,7 +63572,7 @@
     }
   },
   "EZY53MF": {
-    "time": 1796111136.777045,
+    "time": 1796205664.483863,
     "route": {
       "callsign": "EZY53MF",
       "callsign_icao": "EZY53MF",
@@ -63610,7 +63610,7 @@
     }
   },
   "IBE07MW": {
-    "time": 1796037041.4418948,
+    "time": 1796205664.483863,
     "route": {
       "callsign": "IBE07MW",
       "callsign_icao": "IBE07MW",
@@ -128559,37 +128559,6 @@
       }
     }
   },
-  "VJT716": {
-    "time": 1795600529.9802043,
-    "route": {
-      "callsign": "VJT716",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 62,
-        "iata_code": "SJC",
-        "icao_code": "KSJC",
-        "latitude": 37.3626,
-        "longitude": -121.929,
-        "municipality": "San Jose",
-        "name": "Norman Y. Mineta San Jose International Airport"
-      },
-      "destination": {
-        "country_iso_name": "KR",
-        "country_name": "South Korea",
-        "elevation": 59,
-        "iata_code": "GMP",
-        "icao_code": "RKSS",
-        "latitude": 37.5583,
-        "longitude": 126.791,
-        "municipality": "Seoul",
-        "name": "Gimpo International Airport"
-      }
-    }
-  },
   "VJT861": {
     "time": 1795682129.883816,
     "route": {
@@ -144369,44 +144338,6 @@
         "longitude": 4.46028,
         "municipality": "Antwerp",
         "name": "Antwerp International Airport (Deurne)"
-      }
-    }
-  },
-  "JBU1407": {
-    "time": 1795600529.9802043,
-    "route": {
-      "callsign": "JBU1407",
-      "callsign_icao": "JBU1407",
-      "callsign_iata": "B61407",
-      "airline": {
-        "name": "JetBlue Airways",
-        "icao": "JBU",
-        "iata": "B6",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "JETBLUE"
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 13,
-        "iata_code": "JFK",
-        "icao_code": "KJFK",
-        "latitude": 40.6398,
-        "longitude": -73.7789,
-        "municipality": "New York",
-        "name": "John F Kennedy International Airport"
-      },
-      "destination": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 392,
-        "iata_code": "CDG",
-        "icao_code": "LFPG",
-        "latitude": 49.0128,
-        "longitude": 2.55,
-        "municipality": "Paris",
-        "name": "Charles de Gaulle International Airport"
       }
     }
   },
@@ -200391,6 +200322,44 @@
         "longitude": -1.32,
         "municipality": "Kidlington",
         "name": "Oxford (Kidlington) Airport"
+      }
+    }
+  },
+  "EZY83AR": {
+    "time": 1796205664.483863,
+    "route": {
+      "callsign": "EZY83AR",
+      "callsign_icao": "EZY83AR",
+      "callsign_iata": "U283AR",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
       }
     }
   }
