@@ -16577,7 +16577,7 @@
     }
   },
   "CFE7026": {
-    "time": 1796057143.5027657,
+    "time": 1796223039.3125215,
     "route": {
       "callsign": "CFE7026",
       "callsign_icao": "CFE7026",
@@ -18515,7 +18515,7 @@
     }
   },
   "BAW858V": {
-    "time": 1796053545.5822656,
+    "time": 1796223039.3125215,
     "route": {
       "callsign": "BAW858V",
       "callsign_icao": "BAW858V",
@@ -54718,7 +54718,7 @@
     }
   },
   "BAW68H": {
-    "time": 1795963537.8714478,
+    "time": 1796223039.3125215,
     "route": {
       "callsign": "BAW68H",
       "callsign_icao": "BAW68H",
@@ -63876,7 +63876,7 @@
     }
   },
   "EJU85HN": {
-    "time": 1796051740.0919652,
+    "time": 1796223039.3125215,
     "route": {
       "callsign": "EJU85HN",
       "callsign_icao": "EJU85HN",
@@ -96248,7 +96248,7 @@
     }
   },
   "RYR14FR": {
-    "time": 1796036129.7067106,
+    "time": 1796223039.3125215,
     "route": {
       "callsign": "RYR14FR",
       "callsign_icao": "RYR14FR",
@@ -116308,7 +116308,7 @@
     }
   },
   "ISR116": {
-    "time": 1796050248.330925,
+    "time": 1796223039.3125215,
     "route": {
       "callsign": "ISR116",
       "callsign_icao": "ISR116",
@@ -201057,6 +201057,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "BA698": {
+    "time": 1796223039.3125215,
+    "route": {
+      "callsign": "BA698",
+      "callsign_icao": "BAW698",
+      "callsign_iata": "BA698",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 600,
+        "iata_code": "VIE",
+        "icao_code": "LOWW",
+        "latitude": 48.1103,
+        "longitude": 16.5697,
+        "municipality": "Vienna",
+        "name": "Vienna International Airport"
+      }
+    }
+  },
+  "WUK799": {
+    "time": 1796223039.3125215,
+    "route": {
+      "callsign": "WUK799",
+      "callsign_icao": "WUK799",
+      "callsign_iata": "W9799",
+      "airline": {
+        "name": "Wizz Air UK",
+        "icao": "WUK",
+        "iata": "W9",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
       }
     }
   }
