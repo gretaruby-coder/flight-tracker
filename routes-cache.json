@@ -7751,7 +7751,7 @@
     }
   },
   "IBE07AA": {
-    "time": 1796120730.221955,
+    "time": 1796208037.8539386,
     "route": {
       "callsign": "IBE07AA",
       "callsign_icao": "IBE07AA",
@@ -20035,7 +20035,7 @@
     }
   },
   "BAW727G": {
-    "time": 1796120730.221955,
+    "time": 1796208037.8539386,
     "route": {
       "callsign": "BAW727G",
       "callsign_icao": "BAW727G",
@@ -35231,7 +35231,7 @@
     }
   },
   "SAS38M": {
-    "time": 1796121329.604587,
+    "time": 1796208037.8539386,
     "route": {
       "callsign": "SAS38M",
       "callsign_icao": "SAS38M",
@@ -41256,7 +41256,7 @@
     }
   },
   "DAL2": {
-    "time": 1796035539.9927113,
+    "time": 1796208037.8539386,
     "route": {
       "callsign": "DAL2",
       "callsign_icao": "DAL2",
@@ -48656,7 +48656,7 @@
     }
   },
   "BAW25K": {
-    "time": 1795945836.1338155,
+    "time": 1796208037.8539386,
     "route": {
       "callsign": "BAW25K",
       "callsign_icao": "BAW25K",
@@ -49074,7 +49074,7 @@
     }
   },
   "MAC102": {
-    "time": 1795968936.27245,
+    "time": 1796208037.8539386,
     "route": {
       "callsign": "MAC102",
       "callsign_icao": "MAC102",
@@ -64446,7 +64446,7 @@
     }
   },
   "DLH7LM": {
-    "time": 1796121329.604587,
+    "time": 1796208037.8539386,
     "route": {
       "callsign": "DLH7LM",
       "callsign_icao": "DLH7LM",
@@ -64940,7 +64940,7 @@
     }
   },
   "AAL103": {
-    "time": 1796035539.9927113,
+    "time": 1796208037.8539386,
     "route": {
       "callsign": "AAL103",
       "callsign_icao": "AAL103",
@@ -200398,6 +200398,113 @@
         "longitude": 28.74195,
         "municipality": "Arnavutk\u00f6y, Istanbul",
         "name": "\u0130stanbul Airport"
+      }
+    }
+  },
+  "VJT732": {
+    "time": 1796208037.8539386,
+    "route": {
+      "callsign": "VJT732",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 62,
+        "iata_code": "SJC",
+        "icao_code": "KSJC",
+        "latitude": 37.3626,
+        "longitude": -121.929,
+        "municipality": "San Jose",
+        "name": "Norman Y. Mineta San Jose International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 9,
+        "iata_code": "TEB",
+        "icao_code": "KTEB",
+        "latitude": 40.8501,
+        "longitude": -74.0608,
+        "municipality": "Teterboro",
+        "name": "Teterboro Airport"
+      }
+    }
+  },
+  "DLH444": {
+    "time": 1796208037.8539386,
+    "route": {
+      "callsign": "DLH444",
+      "callsign_icao": "DLH444",
+      "callsign_iata": "LH444",
+      "airline": {
+        "name": "Lufthansa",
+        "icao": "DLH",
+        "iata": "LH",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "LUFTHANSA"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1026,
+        "iata_code": "ATL",
+        "icao_code": "KATL",
+        "latitude": 33.6367,
+        "longitude": -84.4281,
+        "municipality": "Atlanta",
+        "name": "Hartsfield Jackson Atlanta International Airport"
+      }
+    }
+  },
+  "AFR56U": {
+    "time": 1796208037.8539386,
+    "route": {
+      "callsign": "AFR56U",
+      "callsign_icao": "AFR56U",
+      "callsign_iata": "AF56U",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 2181,
+        "iata_code": "LAS",
+        "icao_code": "KLAS",
+        "latitude": 36.0801,
+        "longitude": -115.152,
+        "municipality": "Las Vegas",
+        "name": "McCarran International Airport"
       }
     }
   }
