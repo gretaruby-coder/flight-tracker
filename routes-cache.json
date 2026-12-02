@@ -16463,7 +16463,7 @@
     }
   },
   "SAS49K": {
-    "time": 1796068238.5983295,
+    "time": 1796241331.39464,
     "route": {
       "callsign": "SAS49K",
       "callsign_icao": "SAS49K",
@@ -17717,7 +17717,7 @@
     }
   },
   "BAW910N": {
-    "time": 1796154037.7507067,
+    "time": 1796241331.39464,
     "route": {
       "callsign": "BAW910N",
       "callsign_icao": "BAW910N",
@@ -17869,7 +17869,7 @@
     }
   },
   "TAP57W": {
-    "time": 1796151930.0400882,
+    "time": 1796241331.39464,
     "route": {
       "callsign": "TAP57W",
       "callsign_icao": "TAP57W",
@@ -50884,7 +50884,7 @@
     }
   },
   "CFE88C": {
-    "time": 1796068865.0618181,
+    "time": 1796241331.39464,
     "route": {
       "callsign": "CFE88C",
       "callsign_icao": "CFE88C",
@@ -105392,7 +105392,7 @@
     }
   },
   "EZY98CD": {
-    "time": 1796151328.3817909,
+    "time": 1796241331.39464,
     "route": {
       "callsign": "EZY98CD",
       "callsign_icao": "EZY98CD",
@@ -146611,37 +146611,6 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
-      }
-    }
-  },
-  "VPBXB": {
-    "time": 1795636527.8547068,
-    "route": {
-      "callsign": "VPBXB",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "SG",
-        "country_name": "Singapore",
-        "elevation": 36,
-        "iata_code": "XSP",
-        "icao_code": "WSSL",
-        "latitude": 1.41695,
-        "longitude": 103.868,
-        "municipality": "Seletar",
-        "name": "Seletar Airport"
-      },
-      "destination": {
-        "country_iso_name": "FJ",
-        "country_name": "Fiji",
-        "elevation": 59,
-        "iata_code": "NAN",
-        "icao_code": "NFFN",
-        "latitude": -17.7554,
-        "longitude": 177.44299,
-        "municipality": "Nadi",
-        "name": "Nadi International Airport"
       }
     }
   },
@@ -201330,6 +201299,44 @@
         "longitude": 105.807,
         "municipality": "Soc Son, Hanoi",
         "name": "Noi Bai International Airport"
+      }
+    }
+  },
+  "CHG522": {
+    "time": 1796241331.39464,
+    "route": {
+      "callsign": "CHG522",
+      "callsign_icao": "CHG522",
+      "callsign_iata": "522",
+      "airline": {
+        "name": "AC Challenge Aero",
+        "icao": "CHG",
+        "iata": null,
+        "country": "Ukraine",
+        "country_iso": "UA",
+        "callsign": "SKY CHALLENGER"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 659,
+        "iata_code": "LGG",
+        "icao_code": "EBLG",
+        "latitude": 50.6374,
+        "longitude": 5.44322,
+        "municipality": "Li\u00e8ge",
+        "name": "Li\u00e8ge Airport"
       }
     }
   }
