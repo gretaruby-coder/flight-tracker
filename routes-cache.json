@@ -5865,7 +5865,7 @@
     }
   },
   "BAW5": {
-    "time": 1796042441.1036823,
+    "time": 1796216731.4403267,
     "route": {
       "callsign": "BAW5",
       "callsign_icao": "BAW5",
@@ -68778,7 +68778,7 @@
     }
   },
   "BAW97ED": {
-    "time": 1796124660.7489812,
+    "time": 1796216731.4403267,
     "route": {
       "callsign": "BAW97ED",
       "callsign_icao": "BAW97ED",
@@ -70488,7 +70488,7 @@
     }
   },
   "EZY74LA": {
-    "time": 1796044238.6827242,
+    "time": 1796216731.4403267,
     "route": {
       "callsign": "EZY74LA",
       "callsign_icao": "EZY74LA",
@@ -70716,7 +70716,7 @@
     }
   },
   "BAW98GL": {
-    "time": 1796045129.6138842,
+    "time": 1796216731.4403267,
     "route": {
       "callsign": "BAW98GL",
       "callsign_icao": "BAW98GL",
@@ -96666,7 +96666,7 @@
     }
   },
   "RUK21PK": {
-    "time": 1795850731.0355783,
+    "time": 1796216731.4403267,
     "route": {
       "callsign": "RUK21PK",
       "callsign_icao": "RUK21PK",
@@ -98414,7 +98414,7 @@
     }
   },
   "RYR512G": {
-    "time": 1796042740.6727946,
+    "time": 1796216731.4403267,
     "route": {
       "callsign": "RYR512G",
       "callsign_icao": "RYR512G",
@@ -172125,7 +172125,7 @@
     }
   },
   "BCS6717": {
-    "time": 1795885527.8489125,
+    "time": 1796216731.4403267,
     "route": {
       "callsign": "BCS6717",
       "callsign_icao": "BCS6717",
@@ -172429,7 +172429,7 @@
     }
   },
   "RYR9503": {
-    "time": 1795887641.4658818,
+    "time": 1796216731.4403267,
     "route": {
       "callsign": "RYR9503",
       "callsign_icao": "RYR9503",
@@ -201033,6 +201033,75 @@
         "longitude": -73.7789,
         "municipality": "New York",
         "name": "John F Kennedy International Airport"
+      }
+    }
+  },
+  "PHTXA": {
+    "time": 1796216731.4403267,
+    "route": {
+      "callsign": "PHTXA",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "RJA115": {
+    "time": 1796216731.4403267,
+    "route": {
+      "callsign": "RJA115",
+      "callsign_icao": "RJA115",
+      "callsign_iata": "RJ115",
+      "airline": {
+        "name": "Royal Jordanian",
+        "icao": "RJA",
+        "iata": "RJ",
+        "country": "Jordan",
+        "country_iso": "JO",
+        "callsign": "JORDANIAN"
+      },
+      "origin": {
+        "country_iso_name": "JO",
+        "country_name": "Jordan",
+        "elevation": 2395,
+        "iata_code": "AMM",
+        "icao_code": "OJAI",
+        "latitude": 31.7226,
+        "longitude": 35.9932,
+        "municipality": "Amman",
+        "name": "Queen Alia International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
       }
     }
   }
