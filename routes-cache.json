@@ -29507,7 +29507,7 @@
     }
   },
   "EIN52A": {
-    "time": 1796196652.961145,
+    "time": 1796283637.8162482,
     "route": {
       "callsign": "EIN52A",
       "callsign_icao": "EIN52A",
@@ -30533,7 +30533,7 @@
     }
   },
   "AAL20": {
-    "time": 1796110250.2973206,
+    "time": 1796283637.8162482,
     "route": {
       "callsign": "AAL20",
       "callsign_icao": "AAL20",
@@ -47364,7 +47364,7 @@
     }
   },
   "SWR5P": {
-    "time": 1796196652.961145,
+    "time": 1796283637.8162482,
     "route": {
       "callsign": "SWR5P",
       "callsign_icao": "SWR5P",
@@ -57302,7 +57302,7 @@
     }
   },
   "BAW692": {
-    "time": 1796113239.6737425,
+    "time": 1796283637.8162482,
     "route": {
       "callsign": "BAW692",
       "callsign_icao": "BAW692",
@@ -58062,7 +58062,7 @@
     }
   },
   "AFR71VT": {
-    "time": 1796108129.3398068,
+    "time": 1796283637.8162482,
     "route": {
       "callsign": "AFR71VT",
       "callsign_icao": "AFR71VT",
@@ -60836,7 +60836,7 @@
     }
   },
   "EZY21XM": {
-    "time": 1796196652.961145,
+    "time": 1796283637.8162482,
     "route": {
       "callsign": "EZY21XM",
       "callsign_icao": "EZY21XM",
@@ -83660,7 +83660,7 @@
     }
   },
   "EZY63XV": {
-    "time": 1795946727.315204,
+    "time": 1796283637.8162482,
     "route": {
       "callsign": "EZY63XV",
       "callsign_icao": "EZY63XV",
@@ -121831,7 +121831,7 @@
     }
   },
   "EZY473U": {
-    "time": 1795937127.792863,
+    "time": 1796283637.8162482,
     "route": {
       "callsign": "EZY473U",
       "callsign_icao": "EZY473U",
@@ -201610,6 +201610,75 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "LNX23JG": {
+    "time": 1796283637.8162482,
+    "route": {
+      "callsign": "LNX23JG",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1306,
+        "iata_code": "ACH",
+        "icao_code": "LSZR",
+        "latitude": 47.485,
+        "longitude": 9.56077,
+        "municipality": "Altenrhein",
+        "name": "St Gallen Altenrhein Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 218,
+        "iata_code": "LBG",
+        "icao_code": "LFPB",
+        "latitude": 48.9694,
+        "longitude": 2.44139,
+        "municipality": "Paris",
+        "name": "Paris-Le Bourget Airport"
+      }
+    }
+  },
+  "TRA24J": {
+    "time": 1796283637.8162482,
+    "route": {
+      "callsign": "TRA24J",
+      "callsign_icao": "TRA24J",
+      "callsign_iata": "HV24J",
+      "airline": {
+        "name": "Transavia Holland",
+        "icao": "TRA",
+        "iata": "HV",
+        "country": "Netherlands",
+        "country_iso": "NL",
+        "callsign": "TRANSAVIA"
+      },
+      "origin": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 1411,
+        "iata_code": "SZG",
+        "icao_code": "LOWS",
+        "latitude": 47.7933,
+        "longitude": 13.0043,
+        "municipality": "Salzburg",
+        "name": "Salzburg Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -15,
+        "iata_code": "RTM",
+        "icao_code": "EHRD",
+        "latitude": 51.9569,
+        "longitude": 4.43722,
+        "municipality": "Rotterdam",
+        "name": "Rotterdam The Hague Airport"
       }
     }
   }
