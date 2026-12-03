@@ -3813,7 +3813,7 @@
     }
   },
   "AAL173": {
-    "time": 1796133933.1627812,
+    "time": 1796306733.7393684,
     "route": {
       "callsign": "AAL173",
       "callsign_icao": "AAL173",
@@ -8473,7 +8473,7 @@
     }
   },
   "BAW831": {
-    "time": 1796134244.5184925,
+    "time": 1796306733.7393684,
     "route": {
       "callsign": "BAW831",
       "callsign_icao": "BAW831",
@@ -39245,7 +39245,7 @@
     }
   },
   "SVA121": {
-    "time": 1796219145.6513402,
+    "time": 1796306733.7393684,
     "route": {
       "callsign": "SVA121",
       "callsign_icao": "SVA121",
@@ -53882,7 +53882,7 @@
     }
   },
   "WUK9GF": {
-    "time": 1796050866.1958494,
+    "time": 1796306733.7393684,
     "route": {
       "callsign": "WUK9GF",
       "callsign_icao": "WUK9GF",
@@ -70450,7 +70450,7 @@
     }
   },
   "EZY86KJ": {
-    "time": 1796139939.9708269,
+    "time": 1796306733.7393684,
     "route": {
       "callsign": "EZY86KJ",
       "callsign_icao": "EZY86KJ",
@@ -72426,7 +72426,7 @@
     }
   },
   "RYR4EK": {
-    "time": 1796202637.795101,
+    "time": 1796306733.7393684,
     "route": {
       "callsign": "RYR4EK",
       "callsign_icao": "RYR4EK",
@@ -101933,44 +101933,6 @@
       }
     }
   },
-  "EXS95Y": {
-    "time": 1795701927.5605323,
-    "route": {
-      "callsign": "EXS95Y",
-      "callsign_icao": "EXS95Y",
-      "callsign_iata": "LS95Y",
-      "airline": {
-        "name": "Jet2.com",
-        "icao": "EXS",
-        "iata": "LS",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "CHANNEX"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      },
-      "destination": {
-        "country_iso_name": "MA",
-        "country_name": "Morocco",
-        "elevation": 250,
-        "iata_code": "AGA",
-        "icao_code": "GMAD",
-        "latitude": 30.32248,
-        "longitude": -9.412,
-        "municipality": "Agadir (Temsia)",
-        "name": "Al Massira Airport"
-      }
-    }
-  },
   "EJU47MN": {
     "time": 1796282137.0038779,
     "route": {
@@ -109931,7 +109893,7 @@
     }
   },
   "SWR1HQ": {
-    "time": 1796134538.7127554,
+    "time": 1796306733.7393684,
     "route": {
       "callsign": "SWR1HQ",
       "callsign_icao": "SWR1HQ",
@@ -203040,6 +203002,82 @@
         "longitude": -2.71909,
         "municipality": "Bristol",
         "name": "Bristol Airport"
+      }
+    }
+  },
+  "UAL47": {
+    "time": 1796306733.7393684,
+    "route": {
+      "callsign": "UAL47",
+      "callsign_icao": "UAL47",
+      "callsign_iata": "UA47",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 97,
+        "iata_code": "IAH",
+        "icao_code": "KIAH",
+        "latitude": 29.9844,
+        "longitude": -95.3414,
+        "municipality": "Houston",
+        "name": "George Bush Intercontinental Houston Airport"
+      }
+    }
+  },
+  "EJU78WG": {
+    "time": 1796306733.7393684,
+    "route": {
+      "callsign": "EJU78WG",
+      "callsign_icao": "EJU78WG",
+      "callsign_iata": "EC78WG",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 821,
+        "iata_code": "LYS",
+        "icao_code": "LFLL",
+        "latitude": 45.72556,
+        "longitude": 5.08111,
+        "municipality": "Lyon",
+        "name": "Lyon Saint-Exup\u00e9ry Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
