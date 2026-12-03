@@ -25272,7 +25272,7 @@
     }
   },
   "TAP63GL": {
-    "time": 1796114128.9158912,
+    "time": 1796279130.0957813,
     "route": {
       "callsign": "TAP63GL",
       "callsign_icao": "TAP63GL",
@@ -33749,7 +33749,7 @@
     }
   },
   "VIR479F": {
-    "time": 1796192729.3974385,
+    "time": 1796279130.0957813,
     "route": {
       "callsign": "VIR479F",
       "callsign_icao": "VIR479F",
@@ -77252,7 +77252,7 @@
     }
   },
   "RYR7MA": {
-    "time": 1796028341.1530454,
+    "time": 1796279130.0957813,
     "route": {
       "callsign": "RYR7MA",
       "callsign_icao": "RYR7MA",
@@ -111178,7 +111178,7 @@
     }
   },
   "RYR57MH": {
-    "time": 1796055931.4312682,
+    "time": 1796279130.0957813,
     "route": {
       "callsign": "RYR57MH",
       "callsign_icao": "RYR57MH",
@@ -128290,44 +128290,6 @@
         "longitude": -13.6052,
         "municipality": "Lanzarote Island",
         "name": "C\u00e9sar Manrique-Lanzarote Airport"
-      }
-    }
-  },
-  "CLX46L": {
-    "time": 1795674036.108601,
-    "route": {
-      "callsign": "CLX46L",
-      "callsign_icao": "CLX46L",
-      "callsign_iata": "CV46L",
-      "airline": {
-        "name": "Cargolux",
-        "icao": "CLX",
-        "iata": "CV",
-        "country": "Luxembourg",
-        "country_iso": "LU",
-        "callsign": "CARGOLUX"
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 152,
-        "iata_code": "ANC",
-        "icao_code": "PANC",
-        "latitude": 61.1744,
-        "longitude": -149.996,
-        "municipality": "Anchorage",
-        "name": "Ted Stevens Anchorage International Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 672,
-        "iata_code": "ORD",
-        "icao_code": "KORD",
-        "latitude": 41.9786,
-        "longitude": -87.9048,
-        "municipality": "Chicago",
-        "name": "Chicago O'Hare International Airport"
       }
     }
   },
@@ -152880,7 +152842,7 @@
     }
   },
   "GFA9019": {
-    "time": 1795933528.2528315,
+    "time": 1796279130.0957813,
     "route": {
       "callsign": "GFA9019",
       "callsign_icao": "GFA9019",
@@ -171525,7 +171487,7 @@
     }
   },
   "EXS77MD": {
-    "time": 1796023535.7777507,
+    "time": 1796279130.0957813,
     "route": {
       "callsign": "EXS77MD",
       "callsign_icao": "EXS77MD",
@@ -201344,6 +201306,82 @@
         "longitude": -80.1527,
         "municipality": "Fort Lauderdale",
         "name": "Fort Lauderdale Hollywood International Airport"
+      }
+    }
+  },
+  "TAP757P": {
+    "time": 1796279130.0957813,
+    "route": {
+      "callsign": "TAP757P",
+      "callsign_icao": "TAP757P",
+      "callsign_iata": "TP757P",
+      "airline": {
+        "name": "TAP Portugal",
+        "icao": "TAP",
+        "iata": "TP",
+        "country": "Portugal",
+        "country_iso": "PT",
+        "callsign": "AIR PORTUGAL"
+      },
+      "origin": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
+      },
+      "destination": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 374,
+        "iata_code": "LIS",
+        "icao_code": "LPPT",
+        "latitude": 38.7813,
+        "longitude": -9.13592,
+        "municipality": "Lisbon",
+        "name": "Humberto Delgado Airport (Lisbon Portela Airport)"
+      }
+    }
+  },
+  "BCS2230": {
+    "time": 1796279130.0957813,
+    "route": {
+      "callsign": "BCS2230",
+      "callsign_icao": "BCS2230",
+      "callsign_iata": "QY2230",
+      "airline": {
+        "name": "European Air Transport",
+        "icao": "BCS",
+        "iata": "QY",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "EUROTRANS"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 465,
+        "iata_code": "LEJ",
+        "icao_code": "EDDP",
+        "latitude": 51.42389,
+        "longitude": 12.23639,
+        "municipality": "Leipzig",
+        "name": "Leipzig/Halle Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
       }
     }
   }
