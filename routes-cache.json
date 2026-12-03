@@ -2542,7 +2542,7 @@
     }
   },
   "BAW433": {
-    "time": 1796211940.3670478,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "BAW433",
       "callsign_icao": "BAW433",
@@ -52359,7 +52359,7 @@
     }
   },
   "CFE03C": {
-    "time": 1796211054.1418576,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "CFE03C",
       "callsign_icao": "CFE03C",
@@ -66460,7 +66460,7 @@
     }
   },
   "AFR61WT": {
-    "time": 1796212237.9067602,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "AFR61WT",
       "callsign_icao": "AFR61WT",
@@ -67106,7 +67106,7 @@
     }
   },
   "EXS7CU": {
-    "time": 1795954238.1628568,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "EXS7CU",
       "callsign_icao": "EXS7CU",
@@ -67638,7 +67638,7 @@
     }
   },
   "EZY59GZ": {
-    "time": 1796129438.2368057,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "EZY59GZ",
       "callsign_icao": "EZY59GZ",
@@ -68018,7 +68018,7 @@
     }
   },
   "VLG4HE": {
-    "time": 1796130065.026942,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "VLG4HE",
       "callsign_icao": "VLG4HE",
@@ -68094,7 +68094,7 @@
     }
   },
   "EZY69EF": {
-    "time": 1796202063.9701474,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "EZY69EF",
       "callsign_icao": "EZY69EF",
@@ -70070,7 +70070,7 @@
     }
   },
   "EZY608C": {
-    "time": 1796127931.2014053,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "EZY608C",
       "callsign_icao": "EZY608C",
@@ -92044,7 +92044,7 @@
     }
   },
   "DAL131": {
-    "time": 1795782328.120299,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "DAL131",
       "callsign_icao": "DAL131",
@@ -97996,7 +97996,7 @@
     }
   },
   "EZY823E": {
-    "time": 1795959051.530441,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "EZY823E",
       "callsign_icao": "EZY823E",
@@ -100794,7 +100794,7 @@
     }
   },
   "EZY38CM": {
-    "time": 1796142929.3458211,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "EZY38CM",
       "callsign_icao": "EZY38CM",
@@ -118795,7 +118795,7 @@
     }
   },
   "NSZ2WK": {
-    "time": 1795961131.567257,
+    "time": 1796300436.6603458,
     "route": {
       "callsign": "NSZ2WK",
       "callsign_icao": "NSZ2WK",
@@ -202622,6 +202622,120 @@
         "longitude": 0.235,
         "municipality": "London",
         "name": "London Stansted Airport"
+      }
+    }
+  },
+  "LG94LC": {
+    "time": 1796300436.6603458,
+    "route": {
+      "callsign": "LG94LC",
+      "callsign_icao": "LGL94LC",
+      "callsign_iata": "LG94LC",
+      "airline": {
+        "name": "Luxair",
+        "icao": "LGL",
+        "iata": "LG",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "LUXAIR"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 19,
+        "iata_code": "LCY",
+        "icao_code": "EGLC",
+        "latitude": 51.5053,
+        "longitude": 0.05528,
+        "municipality": "London",
+        "name": "London City Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
+      }
+    }
+  },
+  "AFR76M": {
+    "time": 1796300436.6603458,
+    "route": {
+      "callsign": "AFR76M",
+      "callsign_icao": "AFR76M",
+      "callsign_iata": "AF76M",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 433,
+        "iata_code": "SEA",
+        "icao_code": "KSEA",
+        "latitude": 47.449,
+        "longitude": -122.309,
+        "municipality": "Seattle",
+        "name": "Seattle Tacoma International Airport"
+      }
+    }
+  },
+  "ETD13": {
+    "time": 1796300436.6603458,
+    "route": {
+      "callsign": "ETD13",
+      "callsign_icao": "ETD13",
+      "callsign_iata": "EY13",
+      "airline": {
+        "name": "Etihad Airways",
+        "icao": "ETD",
+        "iata": "EY",
+        "country": "United Arab Emirates",
+        "country_iso": "AE",
+        "callsign": "ETIHAD"
+      },
+      "origin": {
+        "country_iso_name": "AE",
+        "country_name": "United Arab Emirates",
+        "elevation": 88,
+        "iata_code": "AUH",
+        "icao_code": "OMAA",
+        "latitude": 24.44376,
+        "longitude": 54.65172,
+        "municipality": "Abu Dhabi",
+        "name": "Abu Dhabi International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1026,
+        "iata_code": "ATL",
+        "icao_code": "KATL",
+        "latitude": 33.6367,
+        "longitude": -84.4281,
+        "municipality": "Atlanta",
+        "name": "Hartsfield Jackson Atlanta International Airport"
       }
     }
   }
