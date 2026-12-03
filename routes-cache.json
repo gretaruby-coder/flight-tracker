@@ -42244,7 +42244,7 @@
     }
   },
   "VIR208": {
-    "time": 1796136930.252525,
+    "time": 1796309137.5410833,
     "route": {
       "callsign": "VIR208",
       "callsign_icao": "VIR208",
@@ -69310,7 +69310,7 @@
     }
   },
   "EZY89LZ": {
-    "time": 1795957264.4439335,
+    "time": 1796309137.5410833,
     "route": {
       "callsign": "EZY89LZ",
       "callsign_icao": "EZY89LZ",
@@ -71932,7 +71932,7 @@
     }
   },
   "EWG6KJ": {
-    "time": 1796222437.9492,
+    "time": 1796309137.5410833,
     "route": {
       "callsign": "EWG6KJ",
       "callsign_icao": "EWG6KJ",
@@ -181800,7 +181800,7 @@
     }
   },
   "EXS34RX": {
-    "time": 1796050248.330925,
+    "time": 1796309137.5410833,
     "route": {
       "callsign": "EXS34RX",
       "callsign_icao": "EXS34RX",
@@ -203475,6 +203475,82 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
+      }
+    }
+  },
+  "CFG226": {
+    "time": 1796309137.5410833,
+    "route": {
+      "callsign": "CFG226",
+      "callsign_icao": "CFG226",
+      "callsign_iata": "DE226",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 141,
+        "iata_code": "YQI",
+        "icao_code": "CYQI",
+        "latitude": 43.8269,
+        "longitude": -66.0881,
+        "municipality": "Yarmouth",
+        "name": "Yarmouth Airport"
+      },
+      "destination": {
+        "country_iso_name": "DO",
+        "country_name": "Dominican Republic",
+        "elevation": 47,
+        "iata_code": "PUJ",
+        "icao_code": "MDPC",
+        "latitude": 18.5674,
+        "longitude": -68.3634,
+        "municipality": "Punta Cana",
+        "name": "Punta Cana International Airport"
+      }
+    }
+  },
+  "BAW377": {
+    "time": 1796309137.5410833,
+    "route": {
+      "callsign": "BAW377",
+      "callsign_icao": "BAW377",
+      "callsign_iata": "BA377",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 499,
+        "iata_code": "TLS",
+        "icao_code": "LFBO",
+        "latitude": 43.6291,
+        "longitude": 1.36382,
+        "municipality": "Toulouse/Blagnac",
+        "name": "Toulouse-Blagnac Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
