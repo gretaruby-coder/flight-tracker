@@ -24018,7 +24018,7 @@
     }
   },
   "VIR4C": {
-    "time": 1796104528.4007401,
+    "time": 1796277036.6774964,
     "route": {
       "callsign": "VIR4C",
       "callsign_icao": "VIR4C",
@@ -25158,7 +25158,7 @@
     }
   },
   "ACA854": {
-    "time": 1796189728.2415533,
+    "time": 1796277036.6774964,
     "route": {
       "callsign": "ACA854",
       "callsign_icao": "ACA854",
@@ -124073,7 +124073,7 @@
     }
   },
   "CHG562": {
-    "time": 1795917326.1628406,
+    "time": 1796277036.6774964,
     "route": {
       "callsign": "CHG562",
       "callsign_icao": "CHG562",
@@ -201268,6 +201268,44 @@
         "longitude": 8.57056,
         "municipality": "Frankfurt am Main",
         "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "ETD72W": {
+    "time": 1796277036.6774964,
+    "route": {
+      "callsign": "ETD72W",
+      "callsign_icao": "ETD72W",
+      "callsign_iata": "EY72W",
+      "airline": {
+        "name": "Etihad Airways",
+        "icao": "ETD",
+        "iata": "EY",
+        "country": "United Arab Emirates",
+        "country_iso": "AE",
+        "callsign": "ETIHAD"
+      },
+      "origin": {
+        "country_iso_name": "AE",
+        "country_name": "United Arab Emirates",
+        "elevation": 88,
+        "iata_code": "AUH",
+        "icao_code": "OMAA",
+        "latitude": 24.44376,
+        "longitude": 54.65172,
+        "municipality": "Abu Dhabi",
+        "name": "Abu Dhabi International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
       }
     }
   }
