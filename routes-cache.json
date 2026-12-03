@@ -46479,7 +46479,7 @@
     }
   },
   "BCS23V": {
-    "time": 1796084143.099116,
+    "time": 1796256936.7673993,
     "route": {
       "callsign": "BCS23V",
       "callsign_icao": "BCS23V",
@@ -146652,44 +146652,6 @@
       }
     }
   },
-  "RUK1CP": {
-    "time": 1795652133.7454891,
-    "route": {
-      "callsign": "RUK1CP",
-      "callsign_icao": "RUK1CP",
-      "callsign_iata": "RK1CP",
-      "airline": {
-        "name": "Ryanair UK",
-        "icao": "RUK",
-        "iata": "RK",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "MA",
-        "country_name": "Morocco",
-        "elevation": 1545,
-        "iata_code": "RAK",
-        "icao_code": "GMMX",
-        "latitude": 31.6069,
-        "longitude": -8.0363,
-        "municipality": "Marrakech",
-        "name": "Menara Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 257,
-        "iata_code": "MAN",
-        "icao_code": "EGCC",
-        "latitude": 53.34938,
-        "longitude": -2.27952,
-        "municipality": "Manchester",
-        "name": "Manchester Airport"
-      }
-    }
-  },
   "SAH59P": {
     "time": 1796081449.0234735,
     "route": {
@@ -201686,6 +201648,44 @@
         "longitude": -87.9048,
         "municipality": "Chicago",
         "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "EZY37EK": {
+    "time": 1796256936.7673993,
+    "route": {
+      "callsign": "EZY37EK",
+      "callsign_icao": "EZY37EK",
+      "callsign_iata": "U237EK",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 192,
+        "iata_code": "FNC",
+        "icao_code": "LPMA",
+        "latitude": 32.6979,
+        "longitude": -16.7745,
+        "municipality": "Funchal",
+        "name": "Madeira International Airport Cristiano Ronaldo"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
       }
     }
   }
