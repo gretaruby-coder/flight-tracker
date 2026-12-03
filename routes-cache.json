@@ -411,7 +411,7 @@
     }
   },
   "ITY204": {
-    "time": 1796139056.1791291,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "ITY204",
       "callsign_icao": "ITY204",
@@ -8245,7 +8245,7 @@
     }
   },
   "BAW19N": {
-    "time": 1796224540.2101653,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "BAW19N",
       "callsign_icao": "BAW19N",
@@ -13278,7 +13278,7 @@
     }
   },
   "BAW442K": {
-    "time": 1796140532.0986261,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "BAW442K",
       "callsign_icao": "BAW442K",
@@ -14000,7 +14000,7 @@
     }
   },
   "BAW85U": {
-    "time": 1796139939.9708269,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "BAW85U",
       "callsign_icao": "BAW85U",
@@ -43004,7 +43004,7 @@
     }
   },
   "SHT9G": {
-    "time": 1796220942.9129539,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "SHT9G",
       "callsign_icao": null,
@@ -72578,7 +72578,7 @@
     }
   },
   "VIR131": {
-    "time": 1796138141.5039713,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "VIR131",
       "callsign_icao": "VIR131",
@@ -91702,7 +91702,7 @@
     }
   },
   "RYR37VH": {
-    "time": 1795980037.10677,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "RYR37VH",
       "callsign_icao": "RYR37VH",
@@ -98338,7 +98338,7 @@
     }
   },
   "EZY65MV": {
-    "time": 1796213738.3766034,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "EZY65MV",
       "callsign_icao": "EZY65MV",
@@ -121413,7 +121413,7 @@
     }
   },
   "EZY59HD": {
-    "time": 1796223664.9211202,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "EZY59HD",
       "callsign_icao": "EZY59HD",
@@ -122515,7 +122515,7 @@
     }
   },
   "ABY258": {
-    "time": 1796224240.8835526,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "ABY258",
       "callsign_icao": "ABY258",
@@ -124522,7 +124522,7 @@
     }
   },
   "AFR41AB": {
-    "time": 1796224240.8835526,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "AFR41AB",
       "callsign_icao": "AFR41AB",
@@ -173763,7 +173763,7 @@
     }
   },
   "EXS23E": {
-    "time": 1795972539.9992146,
+    "time": 1796311236.110411,
     "route": {
       "callsign": "EXS23E",
       "callsign_icao": "EXS23E",
@@ -203817,6 +203817,82 @@
         "longitude": -13.6052,
         "municipality": "Lanzarote Island",
         "name": "C\u00e9sar Manrique-Lanzarote Airport"
+      }
+    }
+  },
+  "AFR027": {
+    "time": 1796311236.110411,
+    "route": {
+      "callsign": "AFR27",
+      "callsign_icao": "AFR27",
+      "callsign_iata": "AF27",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "PF",
+        "country_name": "French Polynesia",
+        "elevation": 5,
+        "iata_code": "PPT",
+        "icao_code": "NTAA",
+        "latitude": -17.5537,
+        "longitude": -149.607,
+        "municipality": "Papeete",
+        "name": "Faa'a International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      }
+    }
+  },
+  "RYR10LX": {
+    "time": 1796311236.110411,
+    "route": {
+      "callsign": "RYR10LX",
+      "callsign_icao": "RYR10LX",
+      "callsign_iata": "FR10LX",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
       }
     }
   }
