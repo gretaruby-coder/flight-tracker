@@ -12145,7 +12145,7 @@
     }
   },
   "CFE6CP": {
-    "time": 1796235342.3649824,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "CFE6CP",
       "callsign_icao": "CFE6CP",
@@ -14836,7 +14836,7 @@
     }
   },
   "AUR610A": {
-    "time": 1796238065.275069,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "AUR610A",
       "callsign_icao": "AUR610A",
@@ -17223,7 +17223,7 @@
     }
   },
   "KLC995": {
-    "time": 1796238940.2545629,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "KLC995",
       "callsign_icao": "KLC995",
@@ -17793,7 +17793,7 @@
     }
   },
   "TAP57W": {
-    "time": 1796241331.39464,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "TAP57W",
       "callsign_icao": "TAP57W",
@@ -77784,7 +77784,7 @@
     }
   },
   "EZY49CA": {
-    "time": 1796323847.0572104,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "EZY49CA",
       "callsign_icao": "EZY49CA",
@@ -83888,7 +83888,7 @@
     }
   },
   "RYR1DH": {
-    "time": 1796289932.6910686,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "RYR1DH",
       "callsign_icao": "RYR1DH",
@@ -100338,7 +100338,7 @@
     }
   },
   "RYR20SW": {
-    "time": 1796132130.9284642,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "RYR20SW",
       "callsign_icao": "RYR20SW",
@@ -106708,7 +106708,7 @@
     }
   },
   "BAW97EW": {
-    "time": 1796321439.667603,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "BAW97EW",
       "callsign_icao": "BAW97EW",
@@ -112135,7 +112135,7 @@
     }
   },
   "WMT3K": {
-    "time": 1796070933.5974185,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "WMT3K",
       "callsign_icao": "WMT3K",
@@ -147316,7 +147316,7 @@
     }
   },
   "RYR726A": {
-    "time": 1795809659.7943022,
+    "time": 1796411735.067792,
     "route": {
       "callsign": "RYR726A",
       "callsign_icao": "RYR726A",
@@ -207047,6 +207047,82 @@
         "longitude": 0.235,
         "municipality": "London",
         "name": "London Stansted Airport"
+      }
+    }
+  },
+  "JTD630": {
+    "time": 1796411735.067792,
+    "route": {
+      "callsign": "JTD630",
+      "callsign_icao": "JTD630",
+      "callsign_iata": "630",
+      "airline": {
+        "name": "Jet Time",
+        "icao": "JTD",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 85,
+        "iata_code": "FUE",
+        "icao_code": "GCFV",
+        "latitude": 28.4527,
+        "longitude": -13.8638,
+        "municipality": "Fuerteventura Island",
+        "name": "Fuerteventura Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
+      }
+    }
+  },
+  "EXS74KF": {
+    "time": 1796411735.067792,
+    "route": {
+      "callsign": "EXS74KF",
+      "callsign_icao": "EXS74KF",
+      "callsign_iata": "LS74KF",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 177,
+        "iata_code": "AYT",
+        "icao_code": "LTAI",
+        "latitude": 36.8987,
+        "longitude": 30.8005,
+        "municipality": "Antalya",
+        "name": "Antalya International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
       }
     }
   }
