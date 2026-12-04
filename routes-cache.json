@@ -1979,7 +1979,7 @@
     }
   },
   "MSR777": {
-    "time": 1796215541.3037,
+    "time": 1796386536.2429159,
     "route": {
       "callsign": "MSR777",
       "callsign_icao": "MSR777",
@@ -6884,7 +6884,7 @@
     }
   },
   "BAW480N": {
-    "time": 1796208642.9602463,
+    "time": 1796386536.2429159,
     "route": {
       "callsign": "BAW480N",
       "callsign_icao": "BAW480N",
@@ -21593,7 +21593,7 @@
     }
   },
   "SHT7S": {
-    "time": 1796293529.6957304,
+    "time": 1796386536.2429159,
     "route": {
       "callsign": "SHT7S",
       "callsign_icao": null,
@@ -38644,7 +38644,7 @@
     }
   },
   "BAW303": {
-    "time": 1796293853.216097,
+    "time": 1796386536.2429159,
     "route": {
       "callsign": "BAW303",
       "callsign_icao": "BAW303",
@@ -41294,7 +41294,7 @@
     }
   },
   "THA911": {
-    "time": 1796214044.1502182,
+    "time": 1796386536.2429159,
     "route": {
       "callsign": "THA911",
       "callsign_icao": "THA911",
@@ -64598,7 +64598,7 @@
     }
   },
   "TAP1354": {
-    "time": 1796297127.9656897,
+    "time": 1796386536.2429159,
     "route": {
       "callsign": "TAP1354",
       "callsign_icao": "TAP1354",
@@ -66688,7 +66688,7 @@
     }
   },
   "BAW8KC": {
-    "time": 1796295338.7941904,
+    "time": 1796386536.2429159,
     "route": {
       "callsign": "BAW8KC",
       "callsign_icao": "BAW8KC",
@@ -146676,37 +146676,6 @@
       }
     }
   },
-  "VJT474": {
-    "time": 1795781437.4559362,
-    "route": {
-      "callsign": "VJT474",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 242,
-        "iata_code": "DUB",
-        "icao_code": "EIDW",
-        "latitude": 53.4213,
-        "longitude": -6.27007,
-        "municipality": "Dublin",
-        "name": "Dublin Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 238,
-        "iata_code": "FAB",
-        "icao_code": "EGLF",
-        "latitude": 51.2758,
-        "longitude": -0.77633,
-        "municipality": "Farnborough",
-        "name": "Farnborough Airport"
-      }
-    }
-  },
   "EZY48KP": {
     "time": 1796385328.4970145,
     "route": {
@@ -178581,7 +178550,7 @@
     }
   },
   "EZY53KJ": {
-    "time": 1796076068.3170836,
+    "time": 1796386536.2429159,
     "route": {
       "callsign": "EZY53KJ",
       "callsign_icao": "EZY53KJ",
@@ -205852,6 +205821,158 @@
         "longitude": 28.0862,
         "municipality": "Rhodes Island",
         "name": "Diagoras Airport"
+      }
+    }
+  },
+  "DAL207": {
+    "time": 1796386536.2429159,
+    "route": {
+      "callsign": "DAL207",
+      "callsign_icao": "DAL207",
+      "callsign_iata": "DL207",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 13,
+        "iata_code": "FCO",
+        "icao_code": "LIRF",
+        "latitude": 41.80453,
+        "longitude": 12.252,
+        "municipality": "Rome",
+        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 645,
+        "iata_code": "DTW",
+        "icao_code": "KDTW",
+        "latitude": 42.2124,
+        "longitude": -83.3534,
+        "municipality": "Detroit",
+        "name": "Detroit Metropolitan Wayne County Airport"
+      }
+    }
+  },
+  "QTR20V": {
+    "time": 1796386536.2429159,
+    "route": {
+      "callsign": "QTR20V",
+      "callsign_icao": "QTR20V",
+      "callsign_iata": "QR20V",
+      "airline": {
+        "name": "Qatar Airways",
+        "icao": "QTR",
+        "iata": "QR",
+        "country": "Qatar",
+        "country_iso": "QA",
+        "callsign": "QATARI"
+      },
+      "origin": {
+        "country_iso_name": "QA",
+        "country_name": "Qatar",
+        "elevation": 13,
+        "iata_code": "DOH",
+        "icao_code": "OTHH",
+        "latitude": 25.27306,
+        "longitude": 51.60806,
+        "municipality": "Doha",
+        "name": "Hamad International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "EZY46DQ": {
+    "time": 1796386536.2429159,
+    "route": {
+      "callsign": "EZY46DQ",
+      "callsign_icao": "EZY46DQ",
+      "callsign_iata": "U246DQ",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 6,
+        "iata_code": "PSA",
+        "icao_code": "LIRP",
+        "latitude": 43.6839,
+        "longitude": 10.3927,
+        "municipality": "Pisa",
+        "name": "Pisa International Airport"
+      }
+    }
+  },
+  "WUK7522": {
+    "time": 1796386536.2429159,
+    "route": {
+      "callsign": "WUK7522",
+      "callsign_icao": "WUK7522",
+      "callsign_iata": "W97522",
+      "airline": {
+        "name": "Wizz Air UK",
+        "icao": "WUK",
+        "iata": "W9",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "LT",
+        "country_name": "Lithuania",
+        "elevation": 256,
+        "iata_code": "KUN",
+        "icao_code": "EYKA",
+        "latitude": 54.9639,
+        "longitude": 24.0848,
+        "municipality": "Kaunas",
+        "name": "Kaunas International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
       }
     }
   }
