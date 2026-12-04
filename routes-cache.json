@@ -17489,7 +17489,7 @@
     }
   },
   "KAL908": {
-    "time": 1796239240.2366889,
+    "time": 1796420126.0309277,
     "route": {
       "callsign": "KAL908",
       "callsign_icao": "KAL908",
@@ -19883,7 +19883,7 @@
     }
   },
   "SWR24C": {
-    "time": 1796333132.151484,
+    "time": 1796420126.0309277,
     "route": {
       "callsign": "SWR24C",
       "callsign_icao": "SWR24C",
@@ -127109,7 +127109,7 @@
     }
   },
   "AFR6734": {
-    "time": 1795817735.9656222,
+    "time": 1796420126.0309277,
     "route": {
       "callsign": "AFR6734",
       "callsign_icao": "AFR6734",
@@ -206591,6 +206591,44 @@
         "longitude": 7.14274,
         "municipality": "Cologne",
         "name": "Cologne Bonn Airport"
+      }
+    }
+  },
+  "CPA038": {
+    "time": 1796420126.0309277,
+    "route": {
+      "callsign": "CPA38",
+      "callsign_icao": "CPA38",
+      "callsign_iata": "CX38",
+      "airline": {
+        "name": "Cathay Pacific",
+        "icao": "CPA",
+        "iata": "CX",
+        "country": "Hong Kong",
+        "country_iso": "HK",
+        "callsign": "CATHAY"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 768,
+        "iata_code": "MXP",
+        "icao_code": "LIMC",
+        "latitude": 45.6306,
+        "longitude": 8.72811,
+        "municipality": "Milan",
+        "name": "Malpensa International Airport"
+      },
+      "destination": {
+        "country_iso_name": "HK",
+        "country_name": "Hong Kong",
+        "elevation": 28,
+        "iata_code": "HKG",
+        "icao_code": "VHHH",
+        "latitude": 22.3089,
+        "longitude": 113.915,
+        "municipality": "Hong Kong",
+        "name": "Hong Kong International Airport"
       }
     }
   }
