@@ -23220,7 +23220,7 @@
     }
   },
   "CFG017": {
-    "time": 1796098837.4824362,
+    "time": 1796356865.926886,
     "route": {
       "callsign": "CFG17",
       "callsign_icao": "CFG17",
@@ -204636,6 +204636,44 @@
         "longitude": 4.76389,
         "municipality": "Amsterdam",
         "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "ISR971": {
+    "time": 1796356865.926886,
+    "route": {
+      "callsign": "ISR971",
+      "callsign_icao": "ISR971",
+      "callsign_iata": "6H971",
+      "airline": {
+        "name": "Israir Airlines",
+        "icao": "ISR",
+        "iata": "6H",
+        "country": "Israel",
+        "country_iso": "IL",
+        "callsign": "ISRAIR"
+      },
+      "origin": {
+        "country_iso_name": "ET",
+        "country_name": "Ethiopia",
+        "elevation": 7630,
+        "iata_code": "ADD",
+        "icao_code": "HAAB",
+        "latitude": 8.97789,
+        "longitude": 38.7993,
+        "municipality": "Addis Ababa",
+        "name": "Addis Ababa Bole International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IN",
+        "country_name": "India",
+        "elevation": 2024,
+        "iata_code": "HYD",
+        "icao_code": "VOHS",
+        "latitude": 17.23132,
+        "longitude": 78.42986,
+        "municipality": "Hyderabad",
+        "name": "Rajiv Gandhi International Airport"
       }
     }
   }
