@@ -5143,7 +5143,7 @@
     }
   },
   "RJA111": {
-    "time": 1796305242.0282629,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "RJA111",
       "callsign_icao": "RJA111",
@@ -12708,7 +12708,7 @@
     }
   },
   "BAW867": {
-    "time": 1796219728.8321695,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "BAW867",
       "callsign_icao": "BAW867",
@@ -23410,7 +23410,7 @@
     }
   },
   "BAW74X": {
-    "time": 1796272252.6245787,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "BAW74X",
       "callsign_icao": "BAW74X",
@@ -49295,7 +49295,7 @@
     }
   },
   "SEH7GA": {
-    "time": 1796218838.105549,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "SEH7GA",
       "callsign_icao": "SEH7GA",
@@ -70374,7 +70374,7 @@
     }
   },
   "BAW155": {
-    "time": 1795788061.4051433,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "BAW155",
       "callsign_icao": "BAW155",
@@ -86054,7 +86054,7 @@
     }
   },
   "DLH428": {
-    "time": 1796304336.7963274,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "DLH428",
       "callsign_icao": "DLH428",
@@ -102732,7 +102732,7 @@
     }
   },
   "EZY42PM": {
-    "time": 1796132739.037996,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "EZY42PM",
       "callsign_icao": "EZY42PM",
@@ -108829,7 +108829,7 @@
     }
   },
   "SWR14V": {
-    "time": 1795788329.0593078,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "SWR14V",
       "callsign_icao": "SWR14V",
@@ -110494,7 +110494,7 @@
     }
   },
   "CFE932": {
-    "time": 1796215840.31996,
+    "time": 1796391935.8056233,
     "route": {
       "callsign": "CFE932",
       "callsign_icao": "CFE932",
@@ -206422,6 +206422,82 @@
         "longitude": -1.74803,
         "municipality": "Birmingham",
         "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "PGT54XF": {
+    "time": 1796391935.8056233,
+    "route": {
+      "callsign": "PGT54XF",
+      "callsign_icao": "PGT54XF",
+      "callsign_iata": "H954XF",
+      "airline": {
+        "name": "Pegasus Airlines",
+        "icao": "PGT",
+        "iata": "H9",
+        "country": "Turkey",
+        "country_iso": "TR",
+        "callsign": "SUNTURK"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 312,
+        "iata_code": "SAW",
+        "icao_code": "LTFJ",
+        "latitude": 40.8986,
+        "longitude": 29.3092,
+        "municipality": "Pendik, Istanbul",
+        "name": "Istanbul Sabiha G\u00f6k\u00e7en International Airport"
+      }
+    }
+  },
+  "AFR024": {
+    "time": 1796391935.8056233,
+    "route": {
+      "callsign": "AFR24",
+      "callsign_icao": "AFR24",
+      "callsign_iata": "AF24",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
       }
     }
   }
