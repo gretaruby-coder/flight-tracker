@@ -12518,7 +12518,7 @@
     }
   },
   "VIR23X": {
-    "time": 1796147138.118488,
+    "time": 1796405127.280125,
     "route": {
       "callsign": "VIR23X",
       "callsign_icao": "VIR23X",
@@ -44700,7 +44700,7 @@
     }
   },
   "CES214": {
-    "time": 1796232042.37912,
+    "time": 1796405127.280125,
     "route": {
       "callsign": "CES214",
       "callsign_icao": "CES214",
@@ -50542,7 +50542,7 @@
     }
   },
   "BAW41HA": {
-    "time": 1796318436.6230187,
+    "time": 1796405127.280125,
     "route": {
       "callsign": "BAW41HA",
       "callsign_icao": "BAW41HA",
@@ -75352,7 +75352,7 @@
     }
   },
   "EZY52EQ": {
-    "time": 1796317837.8509982,
+    "time": 1796405127.280125,
     "route": {
       "callsign": "EZY52EQ",
       "callsign_icao": "EZY52EQ",
@@ -90493,7 +90493,7 @@
     }
   },
   "RYR77DU": {
-    "time": 1796306129.4986622,
+    "time": 1796405127.280125,
     "route": {
       "callsign": "RYR77DU",
       "callsign_icao": "RYR77DU",
@@ -94082,7 +94082,7 @@
     }
   },
   "RYR83LG": {
-    "time": 1796307928.6037302,
+    "time": 1796405127.280125,
     "route": {
       "callsign": "RYR83LG",
       "callsign_icao": "RYR83LG",
@@ -108829,7 +108829,7 @@
     }
   },
   "EZY12LE": {
-    "time": 1795968060.0164473,
+    "time": 1796405127.280125,
     "route": {
       "callsign": "EZY12LE",
       "callsign_icao": "EZY12LE",
@@ -134868,7 +134868,7 @@
     }
   },
   "RYR52PP": {
-    "time": 1796033442.9765291,
+    "time": 1796405127.280125,
     "route": {
       "callsign": "RYR52PP",
       "callsign_icao": "RYR52PP",
@@ -147167,44 +147167,6 @@
         "longitude": -80.2906,
         "municipality": "Miami",
         "name": "Miami International Airport"
-      }
-    }
-  },
-  "VKG159": {
-    "time": 1795800038.3099606,
-    "route": {
-      "callsign": "VKG159",
-      "callsign_icao": "VKG159",
-      "callsign_iata": "159",
-      "airline": {
-        "name": "SunClass Airlines",
-        "icao": "VKG",
-        "iata": null,
-        "country": "Denmark",
-        "country_iso": "DK",
-        "callsign": "VIKING"
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 78,
-        "iata_code": "LPA",
-        "icao_code": "GCLP",
-        "latitude": 27.9319,
-        "longitude": -15.3866,
-        "municipality": "Gran Canaria Island",
-        "name": "Gran Canaria Airport"
-      },
-      "destination": {
-        "country_iso_name": "DK",
-        "country_name": "Denmark",
-        "elevation": 17,
-        "iata_code": "CPH",
-        "icao_code": "EKCH",
-        "latitude": 55.6179,
-        "longitude": 12.656,
-        "municipality": "Copenhagen",
-        "name": "Copenhagen Kastrup Airport"
       }
     }
   },
@@ -207168,6 +207130,75 @@
         "longitude": -79.6306,
         "municipality": "Toronto",
         "name": "Lester B. Pearson International Airport"
+      }
+    }
+  },
+  "BA293": {
+    "time": 1796405127.280125,
+    "route": {
+      "callsign": "BA293",
+      "callsign_icao": "BAW293",
+      "callsign_iata": "BA293",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 312,
+        "iata_code": "IAD",
+        "icao_code": "KIAD",
+        "latitude": 38.9445,
+        "longitude": -77.4558,
+        "municipality": "Washington",
+        "name": "Washington Dulles International Airport"
+      }
+    }
+  },
+  "GCK17": {
+    "time": 1796405127.280125,
+    "route": {
+      "callsign": "GCK17",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 1472,
+        "iata_code": "KLU",
+        "icao_code": "LOWK",
+        "latitude": 46.6425,
+        "longitude": 14.3377,
+        "municipality": "Klagenfurt am W\u00f6rthersee",
+        "name": "Klagenfurt Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 841,
+        "iata_code": "FTY",
+        "icao_code": "KFTY",
+        "latitude": 33.7791,
+        "longitude": -84.5214,
+        "municipality": "Atlanta",
+        "name": "Fulton County Airport Brown Field"
       }
     }
   }
