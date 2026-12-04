@@ -715,7 +715,7 @@
     }
   },
   "BAW425": {
-    "time": 1796316643.3570943,
+    "time": 1796420738.4435122,
     "route": {
       "callsign": "BAW425",
       "callsign_icao": "BAW425",
@@ -8397,7 +8397,7 @@
     }
   },
   "BAW803": {
-    "time": 1796326530.0755975,
+    "time": 1796420738.4435122,
     "route": {
       "callsign": "BAW803",
       "callsign_icao": "BAW803",
@@ -18477,7 +18477,7 @@
     }
   },
   "CFE4459": {
-    "time": 1796244363.3030071,
+    "time": 1796420738.4435122,
     "route": {
       "callsign": "CFE4459",
       "callsign_icao": "CFE4459",
@@ -21061,7 +21061,7 @@
     }
   },
   "TAP58Y": {
-    "time": 1796334040.1670601,
+    "time": 1796420738.4435122,
     "route": {
       "callsign": "TAP58Y",
       "callsign_icao": "TAP58Y",
@@ -45719,7 +45719,7 @@
     }
   },
   "CAL082": {
-    "time": 1796246729.2597399,
+    "time": 1796420738.4435122,
     "route": {
       "callsign": "CAL82",
       "callsign_icao": "CAL82",
@@ -80931,7 +80931,7 @@
     }
   },
   "EZY92WP": {
-    "time": 1796247657.2355762,
+    "time": 1796420738.4435122,
     "route": {
       "callsign": "EZY92WP",
       "callsign_icao": "EZY92WP",
@@ -81501,7 +81501,7 @@
     }
   },
   "EZY83LM": {
-    "time": 1796247329.576655,
+    "time": 1796420738.4435122,
     "route": {
       "callsign": "EZY83LM",
       "callsign_icao": "EZY83LM",
@@ -127181,44 +127181,6 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
-      }
-    }
-  },
-  "EZY96QM": {
-    "time": 1795815934.9094858,
-    "route": {
-      "callsign": "EZY96QM",
-      "callsign_icao": "EZY96QM",
-      "callsign_iata": "U296QM",
-      "airline": {
-        "name": "easyJet",
-        "icao": "EZY",
-        "iata": "U2",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "EASY"
-      },
-      "origin": {
-        "country_iso_name": "PT",
-        "country_name": "Portugal",
-        "elevation": 228,
-        "iata_code": "OPO",
-        "icao_code": "LPPR",
-        "latitude": 41.2481,
-        "longitude": -8.68139,
-        "municipality": "Porto",
-        "name": "Francisco de S\u00e1 Carneiro Airport"
-      },
-      "destination": {
-        "country_iso_name": "CH",
-        "country_name": "Switzerland",
-        "elevation": 1411,
-        "iata_code": "GVA",
-        "icao_code": "LSGG",
-        "latitude": 46.2381,
-        "longitude": 6.10895,
-        "municipality": "Geneva",
-        "name": "Geneva Cointrin International Airport"
       }
     }
   },
@@ -206667,6 +206629,82 @@
         "longitude": 2.18361,
         "municipality": "Niamey",
         "name": "Diori Hamani International Airport"
+      }
+    }
+  },
+  "RYR47GU": {
+    "time": 1796420738.4435122,
+    "route": {
+      "callsign": "RYR47GU",
+      "callsign_icao": "RYR47GU",
+      "callsign_iata": "FR47GU",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 374,
+        "iata_code": "LIS",
+        "icao_code": "LPPT",
+        "latitude": 38.7813,
+        "longitude": -9.13592,
+        "municipality": "Lisbon",
+        "name": "Humberto Delgado Airport (Lisbon Portela Airport)"
+      },
+      "destination": {
+        "country_iso_name": "PL",
+        "country_name": "Poland",
+        "elevation": 791,
+        "iata_code": "KRK",
+        "icao_code": "EPKK",
+        "latitude": 50.0777,
+        "longitude": 19.7848,
+        "municipality": "Krak\u00f3w",
+        "name": "Krak\u00f3w John Paul II International Airport"
+      }
+    }
+  },
+  "EZY97GA": {
+    "time": 1796420738.4435122,
+    "route": {
+      "callsign": "EZY97GA",
+      "callsign_icao": "EZY97GA",
+      "callsign_iata": "U297GA",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
