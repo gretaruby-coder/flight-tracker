@@ -8055,7 +8055,7 @@
     }
   },
   "VIR21K": {
-    "time": 1796306471.1346784,
+    "time": 1796398527.35273,
     "route": {
       "callsign": "VIR21K",
       "callsign_icao": "VIR21K",
@@ -15026,7 +15026,7 @@
     }
   },
   "BAW695": {
-    "time": 1796226641.2609603,
+    "time": 1796398527.35273,
     "route": {
       "callsign": "BAW695",
       "callsign_icao": "BAW695",
@@ -15513,7 +15513,7 @@
     }
   },
   "BAW309": {
-    "time": 1796223931.458181,
+    "time": 1796398527.35273,
     "route": {
       "callsign": "BAW309",
       "callsign_icao": "BAW309",
@@ -41826,7 +41826,7 @@
     }
   },
   "BAW193": {
-    "time": 1796311855.4639204,
+    "time": 1796398527.35273,
     "route": {
       "callsign": "BAW193",
       "callsign_icao": "BAW193",
@@ -48960,7 +48960,7 @@
     }
   },
   "CFE62N": {
-    "time": 1796224240.8835526,
+    "time": 1796398527.35273,
     "route": {
       "callsign": "CFE62N",
       "callsign_icao": "CFE62N",
@@ -112166,7 +112166,7 @@
     }
   },
   "RYR45ME": {
-    "time": 1796311528.8003848,
+    "time": 1796398527.35273,
     "route": {
       "callsign": "RYR45ME",
       "callsign_icao": "RYR45ME",
@@ -139562,7 +139562,7 @@
     }
   },
   "EZY31QL": {
-    "time": 1796197841.1243508,
+    "time": 1796398527.35273,
     "route": {
       "callsign": "EZY31QL",
       "callsign_icao": "EZY31QL",
@@ -147582,7 +147582,7 @@
     }
   },
   "RYR701": {
-    "time": 1795795837.9847205,
+    "time": 1796398527.35273,
     "route": {
       "callsign": "RYR701",
       "callsign_icao": "RYR701",
@@ -206612,6 +206612,158 @@
         "longitude": -2.71909,
         "municipality": "Bristol",
         "name": "Bristol Airport"
+      }
+    }
+  },
+  "CLX63A": {
+    "time": 1796398527.35273,
+    "route": {
+      "callsign": "CLX63A",
+      "callsign_icao": "CLX63A",
+      "callsign_iata": "CV63A",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 433,
+        "iata_code": "SEA",
+        "icao_code": "KSEA",
+        "latitude": 47.449,
+        "longitude": -122.309,
+        "municipality": "Seattle",
+        "name": "Seattle Tacoma International Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
+      }
+    }
+  },
+  "CFE657": {
+    "time": 1796398527.35273,
+    "route": {
+      "callsign": "CFE657",
+      "callsign_icao": "CFE657",
+      "callsign_iata": "CJ657",
+      "airline": {
+        "name": "BA CityFlyer",
+        "icao": "CFE",
+        "iata": "CJ",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "FLYER"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 19,
+        "iata_code": "LCY",
+        "icao_code": "EGLC",
+        "latitude": 51.5053,
+        "longitude": 0.05528,
+        "municipality": "London",
+        "name": "London City Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -15,
+        "iata_code": "RTM",
+        "icao_code": "EHRD",
+        "latitude": 51.9569,
+        "longitude": 4.43722,
+        "municipality": "Rotterdam",
+        "name": "Rotterdam The Hague Airport"
+      }
+    }
+  },
+  "EFW64C": {
+    "time": 1796398527.35273,
+    "route": {
+      "callsign": "EFW64C",
+      "callsign_icao": "EFW64C",
+      "callsign_iata": "A064C",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "EJU14LU": {
+    "time": 1796398527.35273,
+    "route": {
+      "callsign": "EJU14LU",
+      "callsign_icao": "EJU14LU",
+      "callsign_iata": "EC14LU",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 157,
+        "iata_code": "BER",
+        "icao_code": "EDDB",
+        "latitude": 52.35139,
+        "longitude": 13.49389,
+        "municipality": "Berlin",
+        "name": "Berlin Brandenburg Airport"
       }
     }
   }
