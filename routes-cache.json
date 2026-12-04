@@ -35307,7 +35307,7 @@
     }
   },
   "VIR48WE": {
-    "time": 1796117128.3772147,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "VIR48WE",
       "callsign_icao": "VIR48WE",
@@ -35839,7 +35839,7 @@
     }
   },
   "ETH3518": {
-    "time": 1796010040.5791736,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "ETH3518",
       "callsign_icao": "ETH3518",
@@ -58366,7 +58366,7 @@
     }
   },
   "IBE07PH": {
-    "time": 1796199037.3329005,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "IBE07PH",
       "callsign_icao": "IBE07PH",
@@ -60988,7 +60988,7 @@
     }
   },
   "AEA32MM": {
-    "time": 1796203239.8379643,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "AEA32MM",
       "callsign_icao": "AEA32MM",
@@ -61178,7 +61178,7 @@
     }
   },
   "AFR27GJ": {
-    "time": 1796288133.2011533,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "AFR27GJ",
       "callsign_icao": "AFR27GJ",
@@ -74212,7 +74212,7 @@
     }
   },
   "EZY61QM": {
-    "time": 1796214656.7007341,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "EZY61QM",
       "callsign_icao": "EZY61QM",
@@ -84382,7 +84382,7 @@
     }
   },
   "EZY34LH": {
-    "time": 1796208343.61165,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "EZY34LH",
       "callsign_icao": "EZY34LH",
@@ -89581,7 +89581,7 @@
     }
   },
   "EZY68DJ": {
-    "time": 1796109037.5900328,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "EZY68DJ",
       "callsign_icao": "EZY68DJ",
@@ -102010,7 +102010,7 @@
     }
   },
   "EZY38WE": {
-    "time": 1796033442.9765291,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "EZY38WE",
       "callsign_icao": "EZY38WE",
@@ -146843,7 +146843,7 @@
     }
   },
   "EJU603Y": {
-    "time": 1796121329.604587,
+    "time": 1796376035.8889327,
     "route": {
       "callsign": "EJU603Y",
       "callsign_icao": "EJU603Y",
@@ -205344,6 +205344,82 @@
         "longitude": -22.6056,
         "municipality": "Reykjav\u00edk",
         "name": "Keflavik International Airport"
+      }
+    }
+  },
+  "CHG532": {
+    "time": 1796376035.8889327,
+    "route": {
+      "callsign": "CHG532",
+      "callsign_icao": "CHG532",
+      "callsign_iata": "532",
+      "airline": {
+        "name": "AC Challenge Aero",
+        "icao": "CHG",
+        "iata": null,
+        "country": "Ukraine",
+        "country_iso": "UA",
+        "callsign": "SKY CHALLENGER"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 659,
+        "iata_code": "LGG",
+        "icao_code": "EBLG",
+        "latitude": 50.6374,
+        "longitude": 5.44322,
+        "municipality": "Li\u00e8ge",
+        "name": "Li\u00e8ge Airport"
+      }
+    }
+  },
+  "RUK1UX": {
+    "time": 1796376035.8889327,
+    "route": {
+      "callsign": "RUK1UX",
+      "callsign_icao": "RUK1UX",
+      "callsign_iata": "RK1UX",
+      "airline": {
+        "name": "Ryanair UK",
+        "icao": "RUK",
+        "iata": "RK",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 26,
+        "iata_code": "GLA",
+        "icao_code": "EGPF",
+        "latitude": 55.8719,
+        "longitude": -4.43306,
+        "municipality": "Paisley, Renfrewshire",
+        "name": "Glasgow International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
       }
     }
   }
