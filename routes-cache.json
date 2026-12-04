@@ -23182,7 +23182,7 @@
     }
   },
   "DLH401": {
-    "time": 1796180730.813154,
+    "time": 1796354134.8060768,
     "route": {
       "callsign": "DLH401",
       "callsign_icao": "DLH401",
@@ -188204,7 +188204,7 @@
     }
   },
   "MSR947": {
-    "time": 1796181927.3868659,
+    "time": 1796354134.8060768,
     "route": {
       "callsign": "MSR947",
       "callsign_icao": "MSR947",
@@ -204598,6 +204598,44 @@
         "longitude": -79.6306,
         "municipality": "Toronto",
         "name": "Lester B. Pearson International Airport"
+      }
+    }
+  },
+  "AAL293": {
+    "time": 1796354134.8060768,
+    "route": {
+      "callsign": "AAL293",
+      "callsign_icao": "AAL293",
+      "callsign_iata": "AA293",
+      "airline": {
+        "name": "American Airlines",
+        "icao": "AAL",
+        "iata": "AA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "AMERICAN"
+      },
+      "origin": {
+        "country_iso_name": "IN",
+        "country_name": "India",
+        "elevation": 777,
+        "iata_code": "DEL",
+        "icao_code": "VIDP",
+        "latitude": 28.5665,
+        "longitude": 77.1031,
+        "municipality": "New Delhi",
+        "name": "Indira Gandhi International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
       }
     }
   }
