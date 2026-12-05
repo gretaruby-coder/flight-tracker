@@ -33483,7 +33483,7 @@
     }
   },
   "CFE91C": {
-    "time": 1796378458.6284528,
+    "time": 1796471734.8431656,
     "route": {
       "callsign": "CFE91C",
       "callsign_icao": "CFE91C",
@@ -37359,7 +37359,7 @@
     }
   },
   "DAL17": {
-    "time": 1796385328.4970145,
+    "time": 1796471734.8431656,
     "route": {
       "callsign": "DAL17",
       "callsign_icao": "DAL17",
@@ -42586,7 +42586,7 @@
     }
   },
   "CFE72JF": {
-    "time": 1796308837.8806489,
+    "time": 1796471734.8431656,
     "route": {
       "callsign": "CFE72JF",
       "callsign_icao": "CFE72JF",
@@ -66612,7 +66612,7 @@
     }
   },
   "AAL57": {
-    "time": 1796385037.269457,
+    "time": 1796471734.8431656,
     "route": {
       "callsign": "AAL57",
       "callsign_icao": "AAL57",
@@ -84572,7 +84572,7 @@
     }
   },
   "RYR26GP": {
-    "time": 1796323238.7111506,
+    "time": 1796471734.8431656,
     "route": {
       "callsign": "RYR26GP",
       "callsign_icao": "RYR26GP",
@@ -92828,7 +92828,7 @@
     }
   },
   "RYR4RK": {
-    "time": 1796342462.9411762,
+    "time": 1796471734.8431656,
     "route": {
       "callsign": "RYR4RK",
       "callsign_icao": "RYR4RK",
@@ -106784,7 +106784,7 @@
     }
   },
   "WUK92DS": {
-    "time": 1796156737.0047777,
+    "time": 1796471734.8431656,
     "route": {
       "callsign": "WUK92DS",
       "callsign_icao": "WUK92DS",
@@ -117451,7 +117451,7 @@
     }
   },
   "NOZ1CE": {
-    "time": 1796230536.4636958,
+    "time": 1796471734.8431656,
     "route": {
       "callsign": "NOZ1CE",
       "callsign_icao": "NOZ1CE",
@@ -122929,44 +122929,6 @@
         "longitude": 4.76389,
         "municipality": "Amsterdam",
         "name": "Amsterdam Airport Schiphol"
-      }
-    }
-  },
-  "THY1DS": {
-    "time": 1795866927.110662,
-    "route": {
-      "callsign": "THY1DS",
-      "callsign_icao": "THY1DS",
-      "callsign_iata": "TK1DS",
-      "airline": {
-        "name": "Turkish Airlines",
-        "icao": "THY",
-        "iata": "TK",
-        "country": "Turkey",
-        "country_iso": "TR",
-        "callsign": "TURKAIR"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 327,
-        "iata_code": "BHX",
-        "icao_code": "EGBB",
-        "latitude": 52.4539,
-        "longitude": -1.74803,
-        "municipality": "Birmingham",
-        "name": "Birmingham International Airport"
-      },
-      "destination": {
-        "country_iso_name": "TR",
-        "country_name": "Turkey",
-        "elevation": 325,
-        "iata_code": "IST",
-        "icao_code": "LTFM",
-        "latitude": 41.2613,
-        "longitude": 28.74195,
-        "municipality": "Arnavutk\u00f6y, Istanbul",
-        "name": "\u0130stanbul Airport"
       }
     }
   },
@@ -207758,6 +207720,82 @@
         "longitude": -6.27007,
         "municipality": "Dublin",
         "name": "Dublin Airport"
+      }
+    }
+  },
+  "EZS51QX": {
+    "time": 1796471734.8431656,
+    "route": {
+      "callsign": "EZS51QX",
+      "callsign_icao": "EZS51QX",
+      "callsign_iata": "DS51QX",
+      "airline": {
+        "name": "Easyjet Switzerland",
+        "icao": "EZS",
+        "iata": "DS",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 266,
+        "iata_code": "NCL",
+        "icao_code": "EGNT",
+        "latitude": 55.0375,
+        "longitude": -1.69167,
+        "municipality": "Newcastle",
+        "name": "Newcastle Airport"
+      },
+      "destination": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "WUK5008": {
+    "time": 1796471734.8431656,
+    "route": {
+      "callsign": "WUK5008",
+      "callsign_icao": "WUK5008",
+      "callsign_iata": "W95008",
+      "airline": {
+        "name": "Wizz Air UK",
+        "icao": "WUK",
+        "iata": "W9",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      },
+      "destination": {
+        "country_iso_name": "AL",
+        "country_name": "Albania",
+        "elevation": 126,
+        "iata_code": "TIA",
+        "icao_code": "LATI",
+        "latitude": 41.4147,
+        "longitude": 19.7206,
+        "municipality": "Tirana",
+        "name": "Tirana International Airport Mother Teresa"
       }
     }
   }
