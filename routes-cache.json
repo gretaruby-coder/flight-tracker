@@ -5333,7 +5333,7 @@
     }
   },
   "KLM1010": {
-    "time": 1796314840.780063,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "KLM1010",
       "callsign_icao": "KLM1010",
@@ -8998,7 +8998,7 @@
     }
   },
   "CCA937": {
-    "time": 1796317272.6639922,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "CCA937",
       "callsign_icao": "CCA937",
@@ -12556,7 +12556,7 @@
     }
   },
   "DAL4": {
-    "time": 1796318436.6230187,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "DAL4",
       "callsign_icao": "DAL4",
@@ -45194,7 +45194,7 @@
     }
   },
   "RAM814": {
-    "time": 1795885261.1777787,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "RAM814",
       "callsign_icao": "RAM814",
@@ -71210,7 +71210,7 @@
     }
   },
   "AUA336": {
-    "time": 1796402742.926083,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "AUA336",
       "callsign_icao": "AUA336",
@@ -91163,7 +91163,7 @@
     }
   },
   "EZY83WP": {
-    "time": 1796322328.8383417,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "EZY83WP",
       "callsign_icao": "EZY83WP",
@@ -95146,7 +95146,7 @@
     }
   },
   "RYR845V": {
-    "time": 1796307338.1134424,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "RYR845V",
       "callsign_icao": "RYR845V",
@@ -129779,7 +129779,7 @@
     }
   },
   "GEC8225": {
-    "time": 1796144468.0977845,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "GEC8225",
       "callsign_icao": "GEC8225",
@@ -147201,46 +147201,8 @@
       }
     }
   },
-  "SIA7394": {
-    "time": 1795885261.1777787,
-    "route": {
-      "callsign": "SIA7394",
-      "callsign_icao": "SIA7394",
-      "callsign_iata": "SQ7394",
-      "airline": {
-        "name": "Singapore Airlines",
-        "icao": "SIA",
-        "iata": "SQ",
-        "country": "Singapore",
-        "country_iso": "SG",
-        "callsign": "SINGAPORE"
-      },
-      "origin": {
-        "country_iso_name": "AE",
-        "country_name": "United Arab Emirates",
-        "elevation": 111,
-        "iata_code": "SHJ",
-        "icao_code": "OMSJ",
-        "latitude": 25.3286,
-        "longitude": 55.5172,
-        "municipality": "Sharjah",
-        "name": "Sharjah International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 83,
-        "iata_code": "LHR",
-        "icao_code": "EGLL",
-        "latitude": 51.4706,
-        "longitude": -0.46194,
-        "municipality": "London",
-        "name": "London Heathrow Airport"
-      }
-    }
-  },
   "BCS6717": {
-    "time": 1796216731.4403267,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "BCS6717",
       "callsign_icao": "BCS6717",
@@ -197718,7 +197680,7 @@
     }
   },
   "EZY35ZM": {
-    "time": 1796403662.8846788,
+    "time": 1796490064.7913525,
     "route": {
       "callsign": "EZY35ZM",
       "callsign_icao": "EZY35ZM",
@@ -208276,6 +208238,44 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "BOX444": {
+    "time": 1796490064.7913525,
+    "route": {
+      "callsign": "BOX444",
+      "callsign_icao": "BOX444",
+      "callsign_iata": "3S444",
+      "airline": {
+        "name": "AeroLogic",
+        "icao": "BOX",
+        "iata": "3S",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "GERMAN CARGO"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
       }
     }
   }
