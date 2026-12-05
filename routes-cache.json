@@ -81501,7 +81501,7 @@
     }
   },
   "WMT705": {
-    "time": 1796249437.4912875,
+    "time": 1796508327.1126227,
     "route": {
       "callsign": "WMT705",
       "callsign_icao": "WMT705",
@@ -91163,7 +91163,7 @@
     }
   },
   "RYR65HP": {
-    "time": 1796325641.2865543,
+    "time": 1796508327.1126227,
     "route": {
       "callsign": "RYR65HP",
       "callsign_icao": "RYR65HP",
@@ -208186,6 +208186,82 @@
         "longitude": -87.9048,
         "municipality": "Chicago",
         "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "BCS6778": {
+    "time": 1796508327.1126227,
+    "route": {
+      "callsign": "BCS6778",
+      "callsign_icao": "BCS6778",
+      "callsign_iata": "QY6778",
+      "airline": {
+        "name": "European Air Transport",
+        "icao": "BCS",
+        "iata": "QY",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "EUROTRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "NSZ4270": {
+    "time": 1796508327.1126227,
+    "route": {
+      "callsign": "NSZ4270",
+      "callsign_icao": "NSZ4270",
+      "callsign_iata": "D84270",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
       }
     }
   }
