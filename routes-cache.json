@@ -7454,7 +7454,7 @@
     }
   },
   "UAL15": {
-    "time": 1796312737.9692833,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "UAL15",
       "callsign_icao": "UAL15",
@@ -15589,7 +15589,7 @@
     }
   },
   "CCA855": {
-    "time": 1796310936.7557979,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "CCA855",
       "callsign_icao": "CCA855",
@@ -72274,7 +72274,7 @@
     }
   },
   "EZY64FX": {
-    "time": 1796314840.780063,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "EZY64FX",
       "callsign_icao": "EZY64FX",
@@ -72388,7 +72388,7 @@
     }
   },
   "BAW410V": {
-    "time": 1796319061.6112857,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "BAW410V",
       "callsign_icao": "BAW410V",
@@ -92486,7 +92486,7 @@
     }
   },
   "RYR939C": {
-    "time": 1796368542.0899694,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "RYR939C",
       "callsign_icao": "RYR939C",
@@ -99616,7 +99616,7 @@
     }
   },
   "RYR76EY": {
-    "time": 1796212865.0516047,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "RYR76EY",
       "callsign_icao": "RYR76EY",
@@ -108829,7 +108829,7 @@
     }
   },
   "EZY59QA": {
-    "time": 1796282438.4529192,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "EZY59QA",
       "callsign_icao": "EZY59QA",
@@ -122850,7 +122850,7 @@
     }
   },
   "TAP13CT": {
-    "time": 1796313673.3183064,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "TAP13CT",
       "callsign_icao": "TAP13CT",
@@ -142898,7 +142898,7 @@
     }
   },
   "WMT6X": {
-    "time": 1796312436.1928346,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "WMT6X",
       "callsign_icao": "WMT6X",
@@ -186406,7 +186406,7 @@
     }
   },
   "EZY71KM": {
-    "time": 1796398834.2648716,
+    "time": 1796485234.6437366,
     "route": {
       "callsign": "EZY71KM",
       "callsign_icao": "EZY71KM",
@@ -208238,6 +208238,82 @@
         "longitude": -13.6052,
         "municipality": "Lanzarote Island",
         "name": "C\u00e9sar Manrique-Lanzarote Airport"
+      }
+    }
+  },
+  "LTG8506": {
+    "time": 1796485234.6437366,
+    "route": {
+      "callsign": "LTG8506",
+      "callsign_icao": "LTG8506",
+      "callsign_iata": "8506",
+      "airline": {
+        "name": "LATAM Cargo Brasil",
+        "icao": "LTG",
+        "iata": null,
+        "country": "Brazil",
+        "country_iso": "BR",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "CV",
+        "country_name": "Cape Verde",
+        "elevation": 177,
+        "iata_code": "SID",
+        "icao_code": "GVAC",
+        "latitude": 16.7414,
+        "longitude": -22.9494,
+        "municipality": "Espargos",
+        "name": "Am\u00edlcar Cabral International Airport"
+      },
+      "destination": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 184,
+        "iata_code": "BRU",
+        "icao_code": "EBBR",
+        "latitude": 50.9014,
+        "longitude": 4.48444,
+        "municipality": "Brussels",
+        "name": "Brussels Airport"
+      }
+    }
+  },
+  "RYR5VL": {
+    "time": 1796485234.6437366,
+    "route": {
+      "callsign": "RYR5VL",
+      "callsign_icao": "RYR5VL",
+      "callsign_iata": "FR5VL",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 14,
+        "iata_code": "BRE",
+        "icao_code": "EDDW",
+        "latitude": 53.0475,
+        "longitude": 8.78667,
+        "municipality": "Bremen",
+        "name": "Bremen Airport"
+      },
+      "destination": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 228,
+        "iata_code": "OPO",
+        "icao_code": "LPPR",
+        "latitude": 41.2481,
+        "longitude": -8.68139,
+        "municipality": "Porto",
+        "name": "Francisco de S\u00e1 Carneiro Airport"
       }
     }
   }
