@@ -4915,7 +4915,7 @@
     }
   },
   "BAW242": {
-    "time": 1796304038.8596056,
+    "time": 1796474737.365752,
     "route": {
       "callsign": "BAW242",
       "callsign_icao": "BAW242",
@@ -16273,7 +16273,7 @@
     }
   },
   "DAL21": {
-    "time": 1796302236.468349,
+    "time": 1796474737.365752,
     "route": {
       "callsign": "DAL21",
       "callsign_icao": "DAL21",
@@ -40199,7 +40199,7 @@
     }
   },
   "N392MA": {
-    "time": 1796210443.8903432,
+    "time": 1796474737.365752,
     "route": {
       "callsign": "N392MA",
       "callsign_icao": null,
@@ -66422,7 +66422,7 @@
     }
   },
   "EZY352U": {
-    "time": 1796303737.5950935,
+    "time": 1796474737.365752,
     "route": {
       "callsign": "EZY352U",
       "callsign_icao": "EZY352U",
@@ -67068,7 +67068,7 @@
     }
   },
   "EZY59GZ": {
-    "time": 1796388335.97905,
+    "time": 1796474737.365752,
     "route": {
       "callsign": "EZY59GZ",
       "callsign_icao": "EZY59GZ",
@@ -68892,7 +68892,7 @@
     }
   },
   "RYR4AU": {
-    "time": 1796372733.1490054,
+    "time": 1796474737.365752,
     "route": {
       "callsign": "RYR4AU",
       "callsign_icao": "RYR4AU",
@@ -69424,7 +69424,7 @@
     }
   },
   "QTR56H": {
-    "time": 1796303438.4461744,
+    "time": 1796474737.365752,
     "route": {
       "callsign": "QTR56H",
       "callsign_icao": "QTR56H",
@@ -69880,7 +69880,7 @@
     }
   },
   "EZY86KJ": {
-    "time": 1796306733.7393684,
+    "time": 1796474737.365752,
     "route": {
       "callsign": "EZY86KJ",
       "callsign_icao": "EZY86KJ",
@@ -207544,6 +207544,113 @@
         "longitude": -0.55816,
         "municipality": "Alicante",
         "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      }
+    }
+  },
+  "NOZ9032": {
+    "time": 1796474737.365752,
+    "route": {
+      "callsign": "NOZ9032",
+      "callsign_icao": "NOZ9032",
+      "callsign_iata": "9032",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 46,
+        "iata_code": "ACE",
+        "icao_code": "GCRR",
+        "latitude": 28.9455,
+        "longitude": -13.6052,
+        "municipality": "Lanzarote Island",
+        "name": "C\u00e9sar Manrique-Lanzarote Airport"
+      }
+    }
+  },
+  "EZY68TM": {
+    "time": 1796474737.365752,
+    "route": {
+      "callsign": "EZY68TM",
+      "callsign_icao": "EZY68TM",
+      "callsign_iata": "U268TM",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 80,
+        "iata_code": "LPL",
+        "icao_code": "EGGP",
+        "latitude": 53.3336,
+        "longitude": -2.84972,
+        "municipality": "Liverpool",
+        "name": "Liverpool John Lennon Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "CMB170": {
+    "time": 1796474737.365752,
+    "route": {
+      "callsign": "CMB170",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 46,
+        "iata_code": "SNN",
+        "icao_code": "EINN",
+        "latitude": 52.702,
+        "longitude": -8.92482,
+        "municipality": "Shannon",
+        "name": "Shannon Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 294,
+        "iata_code": "NAP",
+        "icao_code": "LIRN",
+        "latitude": 40.886,
+        "longitude": 14.2908,
+        "municipality": "N\u00e1poli",
+        "name": "Naples International Airport"
       }
     }
   }
