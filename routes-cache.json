@@ -37245,7 +37245,7 @@
     }
   },
   "ACA858": {
-    "time": 1796312128.8165412,
+    "time": 1796468130.3523083,
     "route": {
       "callsign": "ACA858",
       "callsign_icao": "ACA858",
@@ -86351,7 +86351,7 @@
     }
   },
   "RYR94NM": {
-    "time": 1796054464.3132186,
+    "time": 1796468130.3523083,
     "route": {
       "callsign": "RYR94NM",
       "callsign_icao": "RYR94NM",
@@ -129610,7 +129610,7 @@
     }
   },
   "KLM163": {
-    "time": 1796296240.8986654,
+    "time": 1796468130.3523083,
     "route": {
       "callsign": "KLM163",
       "callsign_icao": "KLM163",
@@ -146769,37 +146769,6 @@
       }
     }
   },
-  "FWK772": {
-    "time": 1795863327.2611566,
-    "route": {
-      "callsign": "FWK772",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 146,
-        "iata_code": "BWI",
-        "icao_code": "KBWI",
-        "latitude": 39.1754,
-        "longitude": -76.6683,
-        "municipality": "Baltimore",
-        "name": "Baltimore/Washington International Thurgood Marshall Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 677,
-        "iata_code": "TUL",
-        "icao_code": "KTUL",
-        "latitude": 36.1984,
-        "longitude": -95.8881,
-        "municipality": "Tulsa",
-        "name": "Tulsa International Airport"
-      }
-    }
-  },
   "THY8EL": {
     "time": 1795863665.3409731,
     "route": {
@@ -157246,7 +157215,7 @@
     }
   },
   "CFE9760": {
-    "time": 1796305539.4220433,
+    "time": 1796468130.3523083,
     "route": {
       "callsign": "CFE9760",
       "callsign_icao": "CFE9760",
@@ -195718,7 +195687,7 @@
     }
   },
   "DAL301": {
-    "time": 1796379336.7450726,
+    "time": 1796468130.3523083,
     "route": {
       "callsign": "DAL301",
       "callsign_icao": "DAL301",
@@ -207364,6 +207333,120 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "EZY41MZ": {
+    "time": 1796468130.3523083,
+    "route": {
+      "callsign": "EZY41MZ",
+      "callsign_icao": "EZY41MZ",
+      "callsign_iata": "U241MZ",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 135,
+        "iata_code": "EDI",
+        "icao_code": "EGPH",
+        "latitude": 55.95015,
+        "longitude": -3.37229,
+        "municipality": "Edinburgh",
+        "name": "Edinburgh Airport"
+      }
+    }
+  },
+  "RCH303": {
+    "time": 1796468130.3523083,
+    "route": {
+      "callsign": "RCH303",
+      "callsign_icao": "RCH303",
+      "callsign_iata": "MC303",
+      "airline": {
+        "name": "Air Mobility Command",
+        "icao": "RCH",
+        "iata": "MC",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "REACH"
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 46,
+        "iata_code": "SNN",
+        "icao_code": "EINN",
+        "latitude": 52.702,
+        "longitude": -8.92482,
+        "municipality": "Shannon",
+        "name": "Shannon Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 776,
+        "iata_code": "RMS",
+        "icao_code": "ETAR",
+        "latitude": 49.4369,
+        "longitude": 7.60028,
+        "municipality": "Ramstein",
+        "name": "Ramstein Air Base"
+      }
+    }
+  },
+  "EXS94YK": {
+    "time": 1796468130.3523083,
+    "route": {
+      "callsign": "EXS94YK",
+      "callsign_icao": "EXS94YK",
+      "callsign_iata": "LS94YK",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      },
+      "destination": {
+        "country_iso_name": "MT",
+        "country_name": "Malta",
+        "elevation": 300,
+        "iata_code": "MLA",
+        "icao_code": "LMML",
+        "latitude": 35.8575,
+        "longitude": 14.4775,
+        "municipality": "Valletta",
+        "name": "Malta International Airport"
       }
     }
   }
