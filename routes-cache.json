@@ -9796,7 +9796,7 @@
     }
   },
   "BAW33K": {
-    "time": 1796319329.3471136,
+    "time": 1796491233.7060103,
     "route": {
       "callsign": "BAW33K",
       "callsign_icao": "BAW33K",
@@ -10366,7 +10366,7 @@
     }
   },
   "CPA238": {
-    "time": 1796319637.0263464,
+    "time": 1796491233.7060103,
     "route": {
       "callsign": "CPA238",
       "callsign_icao": "CPA238",
@@ -41560,7 +41560,7 @@
     }
   },
   "BAW782F": {
-    "time": 1796313329.4169703,
+    "time": 1796491233.7060103,
     "route": {
       "callsign": "BAW782F",
       "callsign_icao": "BAW782F",
@@ -53692,7 +53692,7 @@
     }
   },
   "KAL503": {
-    "time": 1796319061.6112857,
+    "time": 1796491233.7060103,
     "route": {
       "callsign": "KAL503",
       "callsign_icao": "KAL503",
@@ -86275,7 +86275,7 @@
     }
   },
   "EZY18TN": {
-    "time": 1796051441.6867442,
+    "time": 1796491233.7060103,
     "route": {
       "callsign": "EZY18TN",
       "callsign_icao": "EZY18TN",
@@ -129551,7 +129551,7 @@
     }
   },
   "ETD47": {
-    "time": 1796404536.83554,
+    "time": 1796491233.7060103,
     "route": {
       "callsign": "ETD47",
       "callsign_icao": "ETD47",
@@ -168875,7 +168875,7 @@
     }
   },
   "AUR78B": {
-    "time": 1796205929.8658373,
+    "time": 1796491233.7060103,
     "route": {
       "callsign": "AUR78B",
       "callsign_icao": "AUR78B",
@@ -208459,6 +208459,113 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
+      }
+    }
+  },
+  "JTD810": {
+    "time": 1796491233.7060103,
+    "route": {
+      "callsign": "JTD810",
+      "callsign_icao": "JTD810",
+      "callsign_iata": "810",
+      "airline": {
+        "name": "Jet Time",
+        "icao": "JTD",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 65,
+        "iata_code": "LLA",
+        "icao_code": "ESPA",
+        "latitude": 65.5438,
+        "longitude": 22.122,
+        "municipality": "Lule\u00e5",
+        "name": "Lule\u00e5 Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "EXS2378": {
+    "time": 1796491233.7060103,
+    "route": {
+      "callsign": "EXS2378",
+      "callsign_icao": "EXS2378",
+      "callsign_iata": "LS2378",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "ECA2XA": {
+    "time": 1796491233.7060103,
+    "route": {
+      "callsign": "ECA2XA",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 220,
+        "iata_code": "CWL",
+        "icao_code": "EGFF",
+        "latitude": 51.3967,
+        "longitude": -3.34333,
+        "municipality": "Cardiff",
+        "name": "Cardiff International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 27,
+        "iata_code": "PMI",
+        "icao_code": "LEPA",
+        "latitude": 39.5517,
+        "longitude": 2.73881,
+        "municipality": "Palma De Mallorca",
+        "name": "Palma de Mallorca Airport"
       }
     }
   }
