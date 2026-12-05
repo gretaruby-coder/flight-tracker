@@ -10404,7 +10404,7 @@
     }
   },
   "CSN673": {
-    "time": 1796401851.145871,
+    "time": 1796492127.6594744,
     "route": {
       "callsign": "CSN673",
       "callsign_icao": "CSN673",
@@ -43978,7 +43978,7 @@
     }
   },
   "AFR291": {
-    "time": 1796235041.1294281,
+    "time": 1796492127.6594744,
     "route": {
       "callsign": "AFR291",
       "callsign_icao": "AFR291",
@@ -50839,7 +50839,7 @@
     }
   },
   "TAR791": {
-    "time": 1795897851.6848762,
+    "time": 1796492127.6594744,
     "route": {
       "callsign": "TAR791",
       "callsign_icao": "TAR791",
@@ -56504,7 +56504,7 @@
     }
   },
   "EJU78AN": {
-    "time": 1796368836.894299,
+    "time": 1796492127.6594744,
     "route": {
       "callsign": "EJU78AN",
       "callsign_icao": "EJU78AN",
@@ -74516,7 +74516,7 @@
     }
   },
   "BAW373": {
-    "time": 1796404536.83554,
+    "time": 1796492127.6594744,
     "route": {
       "callsign": "BAW373",
       "callsign_icao": "BAW373",
@@ -133302,37 +133302,6 @@
         "longitude": 4.76389,
         "municipality": "Amsterdam",
         "name": "Amsterdam Airport Schiphol"
-      }
-    }
-  },
-  "MKELY": {
-    "time": 1795887055.1546235,
-    "route": {
-      "callsign": "MKELY",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 46,
-        "iata_code": "SNN",
-        "icao_code": "EINN",
-        "latitude": 52.702,
-        "longitude": -8.92482,
-        "municipality": "Shannon",
-        "name": "Shannon Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 360,
-        "iata_code": null,
-        "icao_code": "EGTC",
-        "latitude": 52.0722,
-        "longitude": -0.61667,
-        "municipality": "Cranfield",
-        "name": "Cranfield Airport"
       }
     }
   },
@@ -208490,6 +208459,44 @@
         "longitude": 2.73881,
         "municipality": "Palma De Mallorca",
         "name": "Palma de Mallorca Airport"
+      }
+    }
+  },
+  "BTI4PE": {
+    "time": 1796492127.6594744,
+    "route": {
+      "callsign": "BTI4PE",
+      "callsign_icao": "BTI4PE",
+      "callsign_iata": "BT4PE",
+      "airline": {
+        "name": "Air Baltic",
+        "icao": "BTI",
+        "iata": "BT",
+        "country": "Latvia",
+        "country_iso": "LV",
+        "callsign": "AIRBALTIC"
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 286,
+        "iata_code": "TRF",
+        "icao_code": "ENTO",
+        "latitude": 59.1867,
+        "longitude": 10.2586,
+        "municipality": "Torp",
+        "name": "Sandefjord Airport, Torp"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
       }
     }
   }
