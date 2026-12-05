@@ -31742,7 +31742,7 @@
     }
   },
   "KLM66A": {
-    "time": 1796290257.2448728,
+    "time": 1796461526.113272,
     "route": {
       "callsign": "KLM66A",
       "callsign_icao": "KLM66A",
@@ -39625,7 +39625,7 @@
     }
   },
   "AAL80": {
-    "time": 1796290840.6432233,
+    "time": 1796461526.113272,
     "route": {
       "callsign": "AAL80",
       "callsign_icao": "AAL80",
@@ -47592,7 +47592,7 @@
     }
   },
   "DAL50": {
-    "time": 1796116238.0561538,
+    "time": 1796461526.113272,
     "route": {
       "callsign": "DAL50",
       "callsign_icao": "DAL50",
@@ -61026,7 +61026,7 @@
     }
   },
   "UAL904": {
-    "time": 1796373636.7892418,
+    "time": 1796461526.113272,
     "route": {
       "callsign": "UAL904",
       "callsign_icao": "UAL904",
@@ -146959,75 +146959,6 @@
       }
     }
   },
-  "MJF73G": {
-    "time": 1795856460.4220982,
-    "route": {
-      "callsign": "MJF73G",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "AT",
-        "country_name": "Austria",
-        "elevation": 600,
-        "iata_code": "VIE",
-        "icao_code": "LOWW",
-        "latitude": 48.1103,
-        "longitude": 16.5697,
-        "municipality": "Vienna",
-        "name": "Vienna International Airport"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 2595,
-        "iata_code": "SLM",
-        "icao_code": "LESA",
-        "latitude": 40.9521,
-        "longitude": -5.50199,
-        "municipality": "Salamanca",
-        "name": "Salamanca Airport"
-      }
-    }
-  },
-  "UAE68K": {
-    "time": 1795856460.4220982,
-    "route": {
-      "callsign": "UAE68K",
-      "callsign_icao": "UAE68K",
-      "callsign_iata": "EK68K",
-      "airline": {
-        "name": "Emirates",
-        "icao": "UAE",
-        "iata": "EK",
-        "country": "United Arab Emirates",
-        "country_iso": "AE",
-        "callsign": "EMIRATES"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "AE",
-        "country_name": "United Arab Emirates",
-        "elevation": 114,
-        "iata_code": "DWC",
-        "icao_code": "OMDW",
-        "latitude": 24.89636,
-        "longitude": 55.16139,
-        "municipality": "Jebel Ali",
-        "name": "Al Maktoum International Airport"
-      }
-    }
-  },
   "TSC117": {
     "time": 1796288730.038679,
     "route": {
@@ -147143,7 +147074,7 @@
     }
   },
   "DHK316": {
-    "time": 1795857928.2731159,
+    "time": 1796461526.113272,
     "route": {
       "callsign": "DHK316",
       "callsign_icao": "DHK316",
@@ -206836,6 +206767,82 @@
         "longitude": -15.3866,
         "municipality": "Gran Canaria Island",
         "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "EZS1543": {
+    "time": 1796461526.113272,
+    "route": {
+      "callsign": "EZS1543",
+      "callsign_icao": "EZS1543",
+      "callsign_iata": "DS1543",
+      "airline": {
+        "name": "Easyjet Switzerland",
+        "icao": "EZS",
+        "iata": "DS",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "FDX5022": {
+    "time": 1796461526.113272,
+    "route": {
+      "callsign": "FDX5022",
+      "callsign_icao": "FDX5022",
+      "callsign_iata": "FX5022",
+      "airline": {
+        "name": "FedEx Express",
+        "icao": "FDX",
+        "iata": "FX",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "FEDEX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 341,
+        "iata_code": "MEM",
+        "icao_code": "KMEM",
+        "latitude": 35.0424,
+        "longitude": -89.9767,
+        "municipality": "Memphis",
+        "name": "Memphis International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
