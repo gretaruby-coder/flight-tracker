@@ -1,9 +1,74 @@
 {
-  "updated": "2026-12-05T02:50:37.341001+00:00",
+  "updated": "2026-12-05T02:55:28.637451+00:00",
   "center": {
     "lat": 51.4496,
     "lon": -0.4089
   },
   "radius_nm": 27,
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "407d00",
+      "type": "adsb_icao",
+      "flight": "WUK6NX  ",
+      "r": "G-WUKR",
+      "t": "A21N",
+      "desc": "AIRBUS A-321neo",
+      "alt_baro": 950,
+      "alt_geom": 1675,
+      "gs": 115.2,
+      "ias": 122,
+      "tas": 122,
+      "mach": 0.188,
+      "wd": 197,
+      "ws": 11,
+      "track": 254.4,
+      "track_rate": 0.34,
+      "roll": 0.53,
+      "mag_heading": 248.38,
+      "true_heading": 249.54,
+      "baro_rate": -640,
+      "geom_rate": -672,
+      "squawk": "1165",
+      "emergency": "none",
+      "category": "A3",
+      "nav_qnh": 1034.4,
+      "nav_altitude_mcp": 3008,
+      "lat": 51.890396,
+      "lon": -0.277034,
+      "nic": 8,
+      "rc": 186,
+      "seen_pos": 0.095,
+      "version": 2,
+      "nic_baro": 1,
+      "nac_p": 9,
+      "nac_v": 2,
+      "sil": 3,
+      "sil_type": "perhour",
+      "gva": 2,
+      "sda": 3,
+      "alert": 0,
+      "spi": 0,
+      "mlat": [],
+      "tisb": [],
+      "messages": 432547,
+      "seen": 0.0,
+      "rssi": -11.9,
+      "dst": 26.944,
+      "dir": 10.5,
+      "registered_owner": "Wizz Air UK",
+      "registered_owner_operator_flag_code": "WUK",
+      "origin": {
+        "iata": "TIA",
+        "icao": "LATI",
+        "name": "Tirana International Airport Mother Teresa"
+      },
+      "destination": {
+        "iata": "LTN",
+        "icao": "EGGW",
+        "name": "London Luton Airport"
+      },
+      "airline_name": "Wizz Air UK",
+      "airline_iata": "W9"
+    }
+  ]
 }
