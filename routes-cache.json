@@ -35383,7 +35383,7 @@
     }
   },
   "BAW65": {
-    "time": 1796295932.1135068,
+    "time": 1796472059.410053,
     "route": {
       "callsign": "BAW65",
       "callsign_icao": "BAW65",
@@ -39701,7 +39701,7 @@
     }
   },
   "UAL26": {
-    "time": 1796385328.4970145,
+    "time": 1796472059.410053,
     "route": {
       "callsign": "UAL26",
       "callsign_icao": "UAL26",
@@ -48770,7 +48770,7 @@
     }
   },
   "NSZ5WU": {
-    "time": 1796385328.4970145,
+    "time": 1796472059.410053,
     "route": {
       "callsign": "NSZ5WU",
       "callsign_icao": "NSZ5WU",
@@ -89429,7 +89429,7 @@
     }
   },
   "EZY67XD": {
-    "time": 1796300727.4416032,
+    "time": 1796472059.410053,
     "route": {
       "callsign": "EZY67XD",
       "callsign_icao": "EZY67XD",
@@ -122187,7 +122187,7 @@
     }
   },
   "BAW22G": {
-    "time": 1796316339.04348,
+    "time": 1796472059.410053,
     "route": {
       "callsign": "BAW22G",
       "callsign_icao": "BAW22G",
@@ -178138,7 +178138,7 @@
     }
   },
   "ETD3MB": {
-    "time": 1796299839.223968,
+    "time": 1796472059.410053,
     "route": {
       "callsign": "ETD3MB",
       "callsign_icao": "ETD3MB",
@@ -207796,6 +207796,82 @@
         "longitude": 19.7206,
         "municipality": "Tirana",
         "name": "Tirana International Airport Mother Teresa"
+      }
+    }
+  },
+  "NOZ1714": {
+    "time": 1796472059.410053,
+    "route": {
+      "callsign": "NOZ1714",
+      "callsign_icao": "NOZ1714",
+      "callsign_iata": "1714",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 170,
+        "iata_code": "BGO",
+        "icao_code": "ENBR",
+        "latitude": 60.2934,
+        "longitude": 5.21814,
+        "municipality": "Bergen",
+        "name": "Bergen Airport, Flesland"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      }
+    }
+  },
+  "EZY62ZF": {
+    "time": 1796472059.410053,
+    "route": {
+      "callsign": "EZY62ZF",
+      "callsign_icao": "EZY62ZF",
+      "callsign_iata": "U262ZF",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 266,
+        "iata_code": "NCL",
+        "icao_code": "EGNT",
+        "latitude": 55.0375,
+        "longitude": -1.69167,
+        "municipality": "Newcastle",
+        "name": "Newcastle Airport"
       }
     }
   }
