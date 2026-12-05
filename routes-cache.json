@@ -11803,7 +11803,7 @@
     }
   },
   "BAW60": {
-    "time": 1796319943.9111655,
+    "time": 1796493928.0406458,
     "route": {
       "callsign": "BAW60",
       "callsign_icao": "BAW60",
@@ -56238,7 +56238,7 @@
     }
   },
   "RYR473M": {
-    "time": 1796403662.8846788,
+    "time": 1796493928.0406458,
     "route": {
       "callsign": "RYR473M",
       "callsign_icao": "RYR473M",
@@ -92026,44 +92026,6 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
-      }
-    }
-  },
-  "EXS14H": {
-    "time": 1795888858.8459723,
-    "route": {
-      "callsign": "EXS14H",
-      "callsign_icao": "EXS14H",
-      "callsign_iata": "LS14H",
-      "airline": {
-        "name": "Jet2.com",
-        "icao": "EXS",
-        "iata": "LS",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "CHANNEX"
-      },
-      "origin": {
-        "country_iso_name": "GR",
-        "country_name": "Greece",
-        "elevation": 115,
-        "iata_code": "HER",
-        "icao_code": "LGIR",
-        "latitude": 35.3397,
-        "longitude": 25.1803,
-        "municipality": "Heraklion",
-        "name": "Heraklion International Nikos Kazantzakis Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 80,
-        "iata_code": "LPL",
-        "icao_code": "EGGP",
-        "latitude": 53.3336,
-        "longitude": -2.84972,
-        "municipality": "Liverpool",
-        "name": "Liverpool John Lennon Airport"
       }
     }
   },
@@ -208383,6 +208345,75 @@
         "longitude": 5.63778,
         "municipality": "Stavanger",
         "name": "Stavanger Airport, Sola"
+      }
+    }
+  },
+  "OOVMF": {
+    "time": 1796493928.0406458,
+    "route": {
+      "callsign": "OOVMF",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": 375,
+        "iata_code": "MST",
+        "icao_code": "EHBK",
+        "latitude": 50.9117,
+        "longitude": 5.77014,
+        "municipality": "Maastricht",
+        "name": "Maastricht Aachen Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 177,
+        "iata_code": "BRI",
+        "icao_code": "LIBD",
+        "latitude": 41.1389,
+        "longitude": 16.7606,
+        "municipality": "Bari",
+        "name": "Bari Karol Wojty\u0142a Airport"
+      }
+    }
+  },
+  "EXS15NR": {
+    "time": 1796493928.0406458,
+    "route": {
+      "callsign": "EXS15NR",
+      "callsign_icao": "EXS15NR",
+      "callsign_iata": "LS15NR",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "CY",
+        "country_name": "Cyprus",
+        "elevation": 41,
+        "iata_code": "PFO",
+        "icao_code": "LCPH",
+        "latitude": 34.718,
+        "longitude": 32.4857,
+        "municipality": "Paphos",
+        "name": "Paphos International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
       }
     }
   }
