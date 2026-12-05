@@ -563,7 +563,7 @@
     }
   },
   "BAW776F": {
-    "time": 1796369126.4969573,
+    "time": 1796457658.661767,
     "route": {
       "callsign": "BAW776F",
       "callsign_icao": "BAW776F",
@@ -27652,7 +27652,7 @@
     }
   },
   "SWR542D": {
-    "time": 1796286039.8818786,
+    "time": 1796457658.661767,
     "route": {
       "callsign": "SWR542D",
       "callsign_icao": "SWR542D",
@@ -28215,7 +28215,7 @@
     }
   },
   "EFW3ZA": {
-    "time": 1796025935.2015955,
+    "time": 1796457658.661767,
     "route": {
       "callsign": "EFW3ZA",
       "callsign_icao": "EFW3ZA",
@@ -28747,7 +28747,7 @@
     }
   },
   "BAW116": {
-    "time": 1796370927.1141706,
+    "time": 1796457658.661767,
     "route": {
       "callsign": "BAW116",
       "callsign_icao": "BAW116",
@@ -32616,7 +32616,7 @@
     }
   },
   "ACA864": {
-    "time": 1796366442.356867,
+    "time": 1796457658.661767,
     "route": {
       "callsign": "ACA864",
       "callsign_icao": "ACA864",
@@ -57644,7 +57644,7 @@
     }
   },
   "RYR8TX": {
-    "time": 1796222738.1239357,
+    "time": 1796457658.661767,
     "route": {
       "callsign": "RYR8TX",
       "callsign_icao": "RYR8TX",
@@ -61444,7 +61444,7 @@
     }
   },
   "EZY39NR": {
-    "time": 1796200256.5165637,
+    "time": 1796457658.661767,
     "route": {
       "callsign": "EZY39NR",
       "callsign_icao": "EZY39NR",
@@ -146846,7 +146846,7 @@
     }
   },
   "VIR134B": {
-    "time": 1796285127.9711232,
+    "time": 1796457658.661767,
     "route": {
       "callsign": "VIR134B",
       "callsign_icao": "VIR134B",
@@ -146880,44 +146880,6 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
-      }
-    }
-  },
-  "NOZ9460": {
-    "time": 1795852527.6182587,
-    "route": {
-      "callsign": "NOZ9460",
-      "callsign_icao": "NOZ9460",
-      "callsign_iata": "9460",
-      "airline": {
-        "name": "Norwegian Air Shuttle AOC AS",
-        "icao": "NOZ",
-        "iata": null,
-        "country": "Norway",
-        "country_iso": "NO",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "NO",
-        "country_name": "Norway",
-        "elevation": 56,
-        "iata_code": "TRD",
-        "icao_code": "ENVA",
-        "latitude": 63.4578,
-        "longitude": 10.924,
-        "municipality": "Trondheim",
-        "name": "Trondheim Airport, V\u00e6rnes"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 78,
-        "iata_code": "LPA",
-        "icao_code": "GCLP",
-        "latitude": 27.9319,
-        "longitude": -15.3866,
-        "municipality": "Gran Canaria Island",
-        "name": "Gran Canaria Airport"
       }
     }
   },
@@ -206394,6 +206356,82 @@
         "longitude": 8.57056,
         "municipality": "Frankfurt am Main",
         "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "RCH222": {
+    "time": 1796457658.661767,
+    "route": {
+      "callsign": "RCH222",
+      "callsign_icao": "RCH222",
+      "callsign_iata": "MC222",
+      "airline": {
+        "name": "Air Mobility Command",
+        "icao": "RCH",
+        "iata": "MC",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "REACH"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 62,
+        "iata_code": "SUU",
+        "icao_code": "KSUU",
+        "latitude": 38.2627,
+        "longitude": -121.927,
+        "municipality": "Fairfield",
+        "name": "Travis Air Force Base"
+      }
+    }
+  },
+  "VKG554": {
+    "time": 1796457658.661767,
+    "route": {
+      "callsign": "VKG554",
+      "callsign_icao": "VKG554",
+      "callsign_iata": "554",
+      "airline": {
+        "name": "SunClass Airlines",
+        "icao": "VKG",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": "VIKING"
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
       }
     }
   }
