@@ -206555,5 +206555,81 @@
         "name": "East Midlands Airport"
       }
     }
+  },
+  "RYR2843": {
+    "time": 1796433333.8970203,
+    "route": {
+      "callsign": "RYR2843",
+      "callsign_icao": "RYR2843",
+      "callsign_iata": "FR2843",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      }
+    }
+  },
+  "ETH9202": {
+    "time": 1796433333.8970203,
+    "route": {
+      "callsign": "ETH9202",
+      "callsign_icao": "ETH9202",
+      "callsign_iata": "ET9202",
+      "airline": {
+        "name": "Ethiopian Airlines",
+        "icao": "ETH",
+        "iata": "ET",
+        "country": "Ethiopia",
+        "country_iso": "ET",
+        "callsign": "ETHIOPIAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 21,
+        "iata_code": "BFI",
+        "icao_code": "KBFI",
+        "latitude": 47.53,
+        "longitude": -122.302,
+        "municipality": "Seattle",
+        "name": "Boeing Field King County International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      }
+    }
   }
 }
