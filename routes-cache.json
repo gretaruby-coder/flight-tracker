@@ -5029,7 +5029,7 @@
     }
   },
   "BAW28K": {
-    "time": 1796314538.0523667,
+    "time": 1796487931.2145371,
     "route": {
       "callsign": "BAW28K",
       "callsign_icao": "BAW28K",
@@ -7226,7 +7226,7 @@
     }
   },
   "BAW15K": {
-    "time": 1796310637.577342,
+    "time": 1796487931.2145371,
     "route": {
       "callsign": "BAW15K",
       "callsign_icao": "BAW15K",
@@ -8808,7 +8808,7 @@
     }
   },
   "BAW7TG": {
-    "time": 1796315130.041786,
+    "time": 1796487931.2145371,
     "route": {
       "callsign": "BAW7TG",
       "callsign_icao": "BAW7TG",
@@ -15178,7 +15178,7 @@
     }
   },
   "BAW439M": {
-    "time": 1796401527.3906336,
+    "time": 1796487931.2145371,
     "route": {
       "callsign": "BAW439M",
       "callsign_icao": "BAW439M",
@@ -86351,7 +86351,7 @@
     }
   },
   "RYR95SG": {
-    "time": 1796364327.6996565,
+    "time": 1796487931.2145371,
     "route": {
       "callsign": "RYR95SG",
       "callsign_icao": "RYR95SG",
@@ -147195,7 +147195,7 @@
     }
   },
   "BCS6731": {
-    "time": 1795883451.748748,
+    "time": 1796487931.2145371,
     "route": {
       "callsign": "BCS6731",
       "callsign_icao": "BCS6731",
@@ -208390,6 +208390,82 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "NSZ9028": {
+    "time": 1796487931.2145371,
+    "route": {
+      "callsign": "NSZ9028",
+      "callsign_icao": "NSZ9028",
+      "callsign_iata": "D89028",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 86,
+        "iata_code": "HAU",
+        "icao_code": "ENHD",
+        "latitude": 59.3453,
+        "longitude": 5.20836,
+        "municipality": "Karm\u00f8y",
+        "name": "Haugesund Airport, Karm\u00f8y"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "FDX9144": {
+    "time": 1796487931.2145371,
+    "route": {
+      "callsign": "FDX9144",
+      "callsign_icao": "FDX9144",
+      "callsign_iata": "FX9144",
+      "airline": {
+        "name": "FedEx Express",
+        "icao": "FDX",
+        "iata": "FX",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "FEDEX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 341,
+        "iata_code": "MEM",
+        "icao_code": "KMEM",
+        "latitude": 35.0424,
+        "longitude": -89.9767,
+        "municipality": "Memphis",
+        "name": "Memphis International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
