@@ -28367,7 +28367,7 @@
     }
   },
   "SIA25": {
-    "time": 1796109928.7388582,
+    "time": 1796456125.924238,
     "route": {
       "callsign": "SIA25",
       "callsign_icao": "SIA25",
@@ -29583,7 +29583,7 @@
     }
   },
   "BAW5B": {
-    "time": 1796202939.9910705,
+    "time": 1796456125.924238,
     "route": {
       "callsign": "BAW5B",
       "callsign_icao": "BAW5B",
@@ -42168,7 +42168,7 @@
     }
   },
   "BAW601Y": {
-    "time": 1796289642.6874516,
+    "time": 1796456125.924238,
     "route": {
       "callsign": "BAW601Y",
       "callsign_icao": "BAW601Y",
@@ -61596,7 +61596,7 @@
     }
   },
   "RYR30QT": {
-    "time": 1796233244.154652,
+    "time": 1796456125.924238,
     "route": {
       "callsign": "RYR30QT",
       "callsign_icao": "RYR30QT",
@@ -96666,7 +96666,7 @@
     }
   },
   "EZY46WK": {
-    "time": 1796289932.6910686,
+    "time": 1796456125.924238,
     "route": {
       "callsign": "EZY46WK",
       "callsign_icao": "EZY46WK",
@@ -100566,7 +100566,7 @@
     }
   },
   "EZY81HB": {
-    "time": 1796287843.976224,
+    "time": 1796456125.924238,
     "route": {
       "callsign": "EZY81HB",
       "callsign_icao": "EZY81HB",
@@ -139040,7 +139040,7 @@
     }
   },
   "EZY27QH": {
-    "time": 1796199934.6164024,
+    "time": 1796456125.924238,
     "route": {
       "callsign": "EZY27QH",
       "callsign_icao": "EZY27QH",
@@ -206356,6 +206356,120 @@
         "longitude": -74.1687,
         "municipality": "New York",
         "name": "Newark Liberty International Airport"
+      }
+    }
+  },
+  "EFW1RF": {
+    "time": 1796456125.924238,
+    "route": {
+      "callsign": "EFW1RF",
+      "callsign_icao": "EFW1RF",
+      "callsign_iata": "A01RF",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      }
+    }
+  },
+  "SAS51A": {
+    "time": 1796456125.924238,
+    "route": {
+      "callsign": "SAS51A",
+      "callsign_icao": "SAS51A",
+      "callsign_iata": "SK51A",
+      "airline": {
+        "name": "Scandinavian Airlines System",
+        "icao": "SAS",
+        "iata": "SK",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": "SCANDINAVIAN"
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 57,
+        "iata_code": "KRS",
+        "icao_code": "ENCN",
+        "latitude": 58.2042,
+        "longitude": 8.08537,
+        "municipality": "Kjevik",
+        "name": "Kristiansand Airport, Kjevik"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "CHG552": {
+    "time": 1796456125.924238,
+    "route": {
+      "callsign": "CHG552",
+      "callsign_icao": "CHG552",
+      "callsign_iata": "552",
+      "airline": {
+        "name": "AC Challenge Aero",
+        "icao": "CHG",
+        "iata": null,
+        "country": "Ukraine",
+        "country_iso": "UA",
+        "callsign": "SKY CHALLENGER"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 659,
+        "iata_code": "LGG",
+        "icao_code": "EBLG",
+        "latitude": 50.6374,
+        "longitude": 5.44322,
+        "municipality": "Li\u00e8ge",
+        "name": "Li\u00e8ge Airport"
       }
     }
   }
