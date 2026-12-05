@@ -8960,7 +8960,7 @@
     }
   },
   "VIR355": {
-    "time": 1796318436.6230187,
+    "time": 1796490936.2429125,
     "route": {
       "callsign": "VIR355",
       "callsign_icao": "VIR355",
@@ -10480,7 +10480,7 @@
     }
   },
   "SWR9AM": {
-    "time": 1796319061.6112857,
+    "time": 1796490936.2429125,
     "route": {
       "callsign": "SWR9AM",
       "callsign_icao": "SWR9AM",
@@ -20339,7 +20339,7 @@
     }
   },
   "RYR3QN": {
-    "time": 1796326254.5093846,
+    "time": 1796490936.2429125,
     "route": {
       "callsign": "RYR3QN",
       "callsign_icao": "RYR3QN",
@@ -34927,7 +34927,7 @@
     }
   },
   "TAP1356": {
-    "time": 1796320249.0292928,
+    "time": 1796490936.2429125,
     "route": {
       "callsign": "TAP1356",
       "callsign_icao": "TAP1356",
@@ -52397,7 +52397,7 @@
     }
   },
   "RAM806": {
-    "time": 1796229067.6818423,
+    "time": 1796490936.2429125,
     "route": {
       "callsign": "RAM806",
       "callsign_icao": "RAM806",
@@ -72046,7 +72046,7 @@
     }
   },
   "VLG26CC": {
-    "time": 1796316929.095355,
+    "time": 1796490936.2429125,
     "route": {
       "callsign": "VLG26CC",
       "callsign_icao": "VLG26CC",
@@ -147277,44 +147277,6 @@
       }
     }
   },
-  "AFR358": {
-    "time": 1795886136.2132177,
-    "route": {
-      "callsign": "AFR358",
-      "callsign_icao": "AFR358",
-      "callsign_iata": "AF358",
-      "airline": {
-        "name": "Air France",
-        "icao": "AFR",
-        "iata": "AF",
-        "country": "France",
-        "country_iso": "FR",
-        "callsign": "AIRFRANS"
-      },
-      "origin": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 291,
-        "iata_code": "ORY",
-        "icao_code": "LFPO",
-        "latitude": 48.72333,
-        "longitude": 2.37944,
-        "municipality": "Paris",
-        "name": "Paris-Orly Airport"
-      },
-      "destination": {
-        "country_iso_name": "RE",
-        "country_name": "R\u00e9union",
-        "elevation": 66,
-        "iata_code": "RUN",
-        "icao_code": "FMEE",
-        "latitude": -20.8871,
-        "longitude": 55.5103,
-        "municipality": "St Denis",
-        "name": "Roland Garros Airport"
-      }
-    }
-  },
   "WUK7RU": {
     "time": 1796490637.7687132,
     "route": {
@@ -208421,6 +208383,82 @@
         "longitude": -84.4281,
         "municipality": "Atlanta",
         "name": "Hartsfield Jackson Atlanta International Airport"
+      }
+    }
+  },
+  "EZY87VP": {
+    "time": 1796490936.2429125,
+    "route": {
+      "callsign": "EZY87VP",
+      "callsign_icao": "EZY87VP",
+      "callsign_iata": "U287VP",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 266,
+        "iata_code": "NCL",
+        "icao_code": "EGNT",
+        "latitude": 55.0375,
+        "longitude": -1.69167,
+        "municipality": "Newcastle",
+        "name": "Newcastle Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
+      }
+    }
+  },
+  "EJU69VU": {
+    "time": 1796490936.2429125,
+    "route": {
+      "callsign": "EJU69VU",
+      "callsign_icao": "EJU69VU",
+      "callsign_iata": "EC69VU",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 228,
+        "iata_code": "OPO",
+        "icao_code": "LPPR",
+        "latitude": 41.2481,
+        "longitude": -8.68139,
+        "municipality": "Porto",
+        "name": "Francisco de S\u00e1 Carneiro Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
       }
     }
   }
