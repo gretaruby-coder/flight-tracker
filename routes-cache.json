@@ -147018,44 +147018,6 @@
       }
     }
   },
-  "CLX14W": {
-    "time": 1795926039.0664346,
-    "route": {
-      "callsign": "CLX14W",
-      "callsign_icao": "CLX14W",
-      "callsign_iata": "CV14W",
-      "airline": {
-        "name": "Cargolux",
-        "icao": "CLX",
-        "iata": "CV",
-        "country": "Luxembourg",
-        "country_iso": "LU",
-        "callsign": "CARGOLUX"
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 125,
-        "iata_code": "LAX",
-        "icao_code": "KLAX",
-        "latitude": 33.9425,
-        "longitude": -118.408,
-        "municipality": "Los Angeles",
-        "name": "Los Angeles International Airport"
-      },
-      "destination": {
-        "country_iso_name": "LU",
-        "country_name": "Luxembourg",
-        "elevation": 1234,
-        "iata_code": "LUX",
-        "icao_code": "ELLX",
-        "latitude": 49.62333,
-        "longitude": 6.20444,
-        "municipality": "Luxembourg",
-        "name": "Luxembourg-Findel International Airport"
-      }
-    }
-  },
   "EZY8054": {
     "time": 1796517633.2015707,
     "route": {
@@ -208072,6 +208034,82 @@
         "longitude": 15.3467,
         "municipality": "Zemunik (Zadar)",
         "name": "Zadar Airport"
+      }
+    }
+  },
+  "UAL83": {
+    "time": 1796531130.1077394,
+    "route": {
+      "callsign": "UAL83",
+      "callsign_icao": "UAL83",
+      "callsign_iata": "UA83",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "IN",
+        "country_name": "India",
+        "elevation": 777,
+        "iata_code": "DEL",
+        "icao_code": "VIDP",
+        "latitude": 28.5665,
+        "longitude": 77.1031,
+        "municipality": "New Delhi",
+        "name": "Indira Gandhi International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
+      }
+    }
+  },
+  "UPS222": {
+    "time": 1796531130.1077394,
+    "route": {
+      "callsign": "UPS222",
+      "callsign_icao": "UPS222",
+      "callsign_iata": "5X222",
+      "airline": {
+        "name": "United Parcel Service",
+        "icao": "UPS",
+        "iata": "5X",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UPS"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 302,
+        "iata_code": "CGN",
+        "icao_code": "EDDK",
+        "latitude": 50.8659,
+        "longitude": 7.14274,
+        "municipality": "Cologne",
+        "name": "Cologne Bonn Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 501,
+        "iata_code": "SDF",
+        "icao_code": "KSDF",
+        "latitude": 38.1744,
+        "longitude": -85.736,
+        "municipality": "Louisville",
+        "name": "Louisville Muhammad Ali International Airport"
       }
     }
   }
