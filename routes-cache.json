@@ -38,7 +38,7 @@
     }
   },
   "BAW521": {
-    "time": 1796477132.0275931,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "BAW521",
       "callsign_icao": "BAW521",
@@ -4162,7 +4162,7 @@
     }
   },
   "ACA865": {
-    "time": 1796476835.7672594,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "ACA865",
       "callsign_icao": "ACA865",
@@ -65835,7 +65835,7 @@
     }
   },
   "RYR87DU": {
-    "time": 1796419234.1563756,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "RYR87DU",
       "callsign_icao": "RYR87DU",
@@ -68761,7 +68761,7 @@
     }
   },
   "EZY39TH": {
-    "time": 1796395543.1490567,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "EZY39TH",
       "callsign_icao": "EZY39TH",
@@ -68837,7 +68837,7 @@
     }
   },
   "BAW211": {
-    "time": 1796477448.098405,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "BAW211",
       "callsign_icao": "BAW211",
@@ -85125,7 +85125,7 @@
     }
   },
   "DLH410": {
-    "time": 1796393744.3574831,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "DLH410",
       "callsign_icao": "DLH410",
@@ -85201,7 +85201,7 @@
     }
   },
   "SHT7D": {
-    "time": 1796394652.4494038,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "SHT7D",
       "callsign_icao": null,
@@ -100746,7 +100746,7 @@
     }
   },
   "EZY41LU": {
-    "time": 1796395235.7854638,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "EZY41LU",
       "callsign_icao": "EZY41LU",
@@ -104166,7 +104166,7 @@
     }
   },
   "ISR115": {
-    "time": 1796217930.7960825,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "ISR115",
       "callsign_icao": "ISR115",
@@ -119956,7 +119956,7 @@
     }
   },
   "BAW22G": {
-    "time": 1796472059.410053,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "BAW22G",
       "callsign_icao": "BAW22G",
@@ -128806,7 +128806,7 @@
     }
   },
   "TFL757": {
-    "time": 1796202637.795101,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "TFL757",
       "callsign_icao": "TFL757",
@@ -199480,7 +199480,7 @@
     }
   },
   "WZZ1039": {
-    "time": 1796475927.7870698,
+    "time": 1796563851.1391306,
     "route": {
       "callsign": "WZZ1039",
       "callsign_icao": "WZZ1039",
@@ -210066,6 +210066,82 @@
         "longitude": 19.7848,
         "municipality": "Krak\u00f3w",
         "name": "Krak\u00f3w John Paul II International Airport"
+      }
+    }
+  },
+  "ELY014": {
+    "time": 1796563851.1391306,
+    "route": {
+      "callsign": "ELY14",
+      "callsign_icao": "ELY14",
+      "callsign_iata": "LY14",
+      "airline": {
+        "name": "El Al Israel Airlines",
+        "icao": "ELY",
+        "iata": "LY",
+        "country": "Israel",
+        "country_iso": "IL",
+        "callsign": "ELAL"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
+      }
+    }
+  },
+  "SVA109": {
+    "time": 1796563851.1391306,
+    "route": {
+      "callsign": "SVA109",
+      "callsign_icao": "SVA109",
+      "callsign_iata": "SV109",
+      "airline": {
+        "name": "Saudi Arabian Airlines",
+        "icao": "SVA",
+        "iata": "SV",
+        "country": "Saudi Arabia",
+        "country_iso": "SA",
+        "callsign": "SAUDIA"
+      },
+      "origin": {
+        "country_iso_name": "SA",
+        "country_name": "Saudi Arabia",
+        "elevation": 2049,
+        "iata_code": "RUH",
+        "icao_code": "OERK",
+        "latitude": 24.9576,
+        "longitude": 46.6988,
+        "municipality": "Riyadh",
+        "name": "King Khaled International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
