@@ -23296,7 +23296,7 @@
     }
   },
   "BAW56": {
-    "time": 1796445054.6670427,
+    "time": 1796531730.8348918,
     "route": {
       "callsign": "BAW56",
       "callsign_icao": "BAW56",
@@ -208148,6 +208148,82 @@
         "longitude": 12.252,
         "municipality": "Rome",
         "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
+      }
+    }
+  },
+  "AAL42": {
+    "time": 1796531730.8348918,
+    "route": {
+      "callsign": "AAL42",
+      "callsign_icao": "AAL42",
+      "callsign_iata": "AA42",
+      "airline": {
+        "name": "American Airlines",
+        "icao": "AAL",
+        "iata": "AA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "AMERICAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CR",
+        "country_name": "Costa Rica",
+        "elevation": 270,
+        "iata_code": "LIR",
+        "icao_code": "MRLB",
+        "latitude": 10.5933,
+        "longitude": -85.5444,
+        "municipality": "Liberia",
+        "name": "Guanacaste Airport"
+      }
+    }
+  },
+  "RJA281": {
+    "time": 1796531730.8348918,
+    "route": {
+      "callsign": "RJA281",
+      "callsign_icao": "RJA281",
+      "callsign_iata": "RJ281",
+      "airline": {
+        "name": "Royal Jordanian",
+        "icao": "RJA",
+        "iata": "RJ",
+        "country": "Jordan",
+        "country_iso": "JO",
+        "callsign": "JORDANIAN"
+      },
+      "origin": {
+        "country_iso_name": "JO",
+        "country_name": "Jordan",
+        "elevation": 2395,
+        "iata_code": "AMM",
+        "icao_code": "OJAI",
+        "latitude": 31.7226,
+        "longitude": 35.9932,
+        "municipality": "Amman",
+        "name": "Queen Alia International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 312,
+        "iata_code": "IAD",
+        "icao_code": "KIAD",
+        "latitude": 38.9445,
+        "longitude": -77.4558,
+        "municipality": "Washington",
+        "name": "Washington Dulles International Airport"
       }
     }
   }
