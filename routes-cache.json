@@ -4231,7 +4231,7 @@
     }
   },
   "DAL20": {
-    "time": 1796379336.7450726,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "DAL20",
       "callsign_icao": "DAL20",
@@ -34433,7 +34433,7 @@
     }
   },
   "EIN1LK": {
-    "time": 1796384131.8779612,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "EIN1LK",
       "callsign_icao": "EIN1LK",
@@ -38530,7 +38530,7 @@
     }
   },
   "SHT3R": {
-    "time": 1796388931.8083858,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "SHT3R",
       "callsign_icao": null,
@@ -42358,7 +42358,7 @@
     }
   },
   "BAW462V": {
-    "time": 1796294744.894527,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "BAW462V",
       "callsign_icao": "BAW462V",
@@ -51295,7 +51295,7 @@
     }
   },
   "VIR359": {
-    "time": 1796381143.4630334,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "VIR359",
       "callsign_icao": "VIR359",
@@ -63921,7 +63921,7 @@
     }
   },
   "VLG86DK": {
-    "time": 1796386235.2397628,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "VLG86DK",
       "callsign_icao": "VLG86DK",
@@ -87232,7 +87232,7 @@
     }
   },
   "RYR44HV": {
-    "time": 1796386235.2397628,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "RYR44HV",
       "callsign_icao": "RYR44HV",
@@ -111661,44 +111661,6 @@
       }
     }
   },
-  "TOM8VC": {
-    "time": 1795947927.9382834,
-    "route": {
-      "callsign": "TOM8VC",
-      "callsign_icao": "TOM8VC",
-      "callsign_iata": "BY8VC",
-      "airline": {
-        "name": "TUI Airways",
-        "icao": "TOM",
-        "iata": "BY",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "TOMJET"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 220,
-        "iata_code": "CWL",
-        "icao_code": "EGFF",
-        "latitude": 51.3967,
-        "longitude": -3.34333,
-        "municipality": "Cardiff",
-        "name": "Cardiff International Airport"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 468,
-        "iata_code": "GRO",
-        "icao_code": "LEGE",
-        "latitude": 41.901,
-        "longitude": 2.76055,
-        "municipality": "Girona",
-        "name": "Girona-Costa Brava Airport"
-      }
-    }
-  },
   "EZY47ED": {
     "time": 1796470835.5597842,
     "route": {
@@ -116591,7 +116553,7 @@
     }
   },
   "EZY2926": {
-    "time": 1795948529.4727545,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "EZY2926",
       "callsign_icao": "EZY2926",
@@ -146995,7 +146957,7 @@
     }
   },
   "EXS39UD": {
-    "time": 1795948250.397443,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "EXS39UD",
       "callsign_icao": "EXS39UD",
@@ -147109,7 +147071,7 @@
     }
   },
   "EIN6AP": {
-    "time": 1796035842.0105324,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "EIN6AP",
       "callsign_icao": "EIN6AP",
@@ -147147,7 +147109,7 @@
     }
   },
   "NSZ5TP": {
-    "time": 1796375738.5414708,
+    "time": 1796552728.2164083,
     "route": {
       "callsign": "NSZ5TP",
       "callsign_icao": "NSZ5TP",
@@ -208808,6 +208770,82 @@
         "longitude": -1.07917,
         "municipality": "Nottingham",
         "name": "Nottingham Airport"
+      }
+    }
+  },
+  "DLH440": {
+    "time": 1796552728.2164083,
+    "route": {
+      "callsign": "DLH440",
+      "callsign_icao": "DLH440",
+      "callsign_iata": "LH440",
+      "airline": {
+        "name": "Lufthansa",
+        "icao": "DLH",
+        "iata": "LH",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "LUFTHANSA"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 97,
+        "iata_code": "IAH",
+        "icao_code": "KIAH",
+        "latitude": 29.9844,
+        "longitude": -95.3414,
+        "municipality": "Houston",
+        "name": "George Bush Intercontinental Houston Airport"
+      }
+    }
+  },
+  "DAL107": {
+    "time": 1796552728.2164083,
+    "route": {
+      "callsign": "DAL107",
+      "callsign_icao": "DAL107",
+      "callsign_iata": "DL107",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
       }
     }
   }
