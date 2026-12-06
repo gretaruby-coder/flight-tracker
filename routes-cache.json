@@ -4276,7 +4276,7 @@
     }
   },
   "BAW4E": {
-    "time": 1796399731.256928,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "BAW4E",
       "callsign_icao": "BAW4E",
@@ -6556,7 +6556,7 @@
     }
   },
   "TAP68HR": {
-    "time": 1796313329.4169703,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "TAP68HR",
       "callsign_icao": "TAP68HR",
@@ -8442,7 +8442,7 @@
     }
   },
   "RAM802L": {
-    "time": 1796482234.024724,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "RAM802L",
       "callsign_icao": "RAM802L",
@@ -8708,7 +8708,7 @@
     }
   },
   "BAW9CG": {
-    "time": 1796483128.5118825,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "BAW9CG",
       "callsign_icao": "BAW9CG",
@@ -27096,7 +27096,7 @@
     }
   },
   "BAW986G": {
-    "time": 1796400644.7963226,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "BAW986G",
       "callsign_icao": "BAW986G",
@@ -48701,7 +48701,7 @@
     }
   },
   "CFE62N": {
-    "time": 1796398527.35273,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "CFE62N",
       "callsign_icao": "CFE62N",
@@ -53264,7 +53264,7 @@
     }
   },
   "EIN5PC": {
-    "time": 1796397036.0311754,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "EIN5PC",
       "callsign_icao": "EIN5PC",
@@ -81263,7 +81263,7 @@
     }
   },
   "EXS1YM": {
-    "time": 1796310328.248152,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "EXS1YM",
       "callsign_icao": "EXS1YM",
@@ -96169,7 +96169,7 @@
     }
   },
   "EZY49WB": {
-    "time": 1796311528.8003848,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "EZY49WB",
       "callsign_icao": "EZY49WB",
@@ -116678,7 +116678,7 @@
     }
   },
   "ABY258": {
-    "time": 1796403662.8846788,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "ABY258",
       "callsign_icao": "ABY258",
@@ -173217,7 +173217,7 @@
     }
   },
   "EJU76PE": {
-    "time": 1796282137.0038779,
+    "time": 1796570437.2439544,
     "route": {
       "callsign": "EJU76PE",
       "callsign_icao": "EJU76PE",
@@ -210488,6 +210488,82 @@
         "longitude": -87.9048,
         "municipality": "Chicago",
         "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "AUR12LG": {
+    "time": 1796570437.2439544,
+    "route": {
+      "callsign": "AUR12LG",
+      "callsign_icao": "AUR12LG",
+      "callsign_iata": "GR12LG",
+      "airline": {
+        "name": "Aurigny Air Services",
+        "icao": "AUR",
+        "iata": "GR",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "AYLINE"
+      },
+      "origin": {
+        "country_iso_name": "GG",
+        "country_name": "Guernsey",
+        "elevation": 336,
+        "iata_code": "GCI",
+        "icao_code": "EGJB",
+        "latitude": 49.435,
+        "longitude": -2.60197,
+        "municipality": "Saint Peter Port",
+        "name": "Guernsey Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "RYR50CF": {
+    "time": 1796570437.2439544,
+    "route": {
+      "callsign": "RYR50CF",
+      "callsign_icao": "RYR50CF",
+      "callsign_iata": "FR50CF",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 600,
+        "iata_code": "VIE",
+        "icao_code": "LOWW",
+        "latitude": 48.1103,
+        "longitude": 16.5697,
+        "municipality": "Vienna",
+        "name": "Vienna International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
