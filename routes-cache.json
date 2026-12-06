@@ -147018,44 +147018,6 @@
       }
     }
   },
-  "ACA896": {
-    "time": 1795930529.6310391,
-    "route": {
-      "callsign": "ACA896",
-      "callsign_icao": "ACA896",
-      "callsign_iata": "AC896",
-      "airline": {
-        "name": "Air Canada",
-        "icao": "ACA",
-        "iata": "AC",
-        "country": "Canada",
-        "country_iso": "CA",
-        "callsign": "AIR CANADA"
-      },
-      "origin": {
-        "country_iso_name": "CA",
-        "country_name": "Canada",
-        "elevation": 569,
-        "iata_code": "YYZ",
-        "icao_code": "CYYZ",
-        "latitude": 43.6772,
-        "longitude": -79.6306,
-        "municipality": "Toronto",
-        "name": "Lester B. Pearson International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GR",
-        "country_name": "Greece",
-        "elevation": 308,
-        "iata_code": "ATH",
-        "icao_code": "LGAV",
-        "latitude": 37.9364,
-        "longitude": 23.9445,
-        "municipality": "Athens",
-        "name": "Athens Eleftherios Venizelos International Airport"
-      }
-    }
-  },
   "THY41Y": {
     "time": 1796194237.8789184,
     "route": {
@@ -198229,7 +198191,7 @@
     }
   },
   "UAE3MX": {
-    "time": 1796449233.4187112,
+    "time": 1796535633.5446477,
     "route": {
       "callsign": "UAE3MX",
       "callsign_icao": "UAE3MX",
@@ -208521,6 +208483,44 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "DAL112": {
+    "time": 1796535633.5446477,
+    "route": {
+      "callsign": "DAL112",
+      "callsign_icao": "DAL112",
+      "callsign_iata": "DL112",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 20,
+        "iata_code": "BOS",
+        "icao_code": "KBOS",
+        "latitude": 42.3643,
+        "longitude": -71.0052,
+        "municipality": "Boston",
+        "name": "Logan International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 13,
+        "iata_code": "FCO",
+        "icao_code": "LIRF",
+        "latitude": 41.80453,
+        "longitude": 12.252,
+        "municipality": "Rome",
+        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
       }
     }
   }
