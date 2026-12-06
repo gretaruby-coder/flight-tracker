@@ -1644,7 +1644,7 @@
     }
   },
   "BAW118": {
-    "time": 1796388635.3606594,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "BAW118",
       "callsign_icao": "BAW118",
@@ -2625,7 +2625,7 @@
     }
   },
   "BAW88C": {
-    "time": 1796476835.7672594,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "BAW88C",
       "callsign_icao": "BAW88C",
@@ -3934,7 +3934,7 @@
     }
   },
   "BAW6RB": {
-    "time": 1796392864.9435601,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "BAW6RB",
       "callsign_icao": "BAW6RB",
@@ -28336,7 +28336,7 @@
     }
   },
   "CFE6Z": {
-    "time": 1796369727.2831016,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "CFE6Z",
       "callsign_icao": "CFE6Z",
@@ -40123,7 +40123,7 @@
     }
   },
   "BAW950M": {
-    "time": 1796395838.1874716,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "BAW950M",
       "callsign_icao": "BAW950M",
@@ -63175,7 +63175,7 @@
     }
   },
   "RYR486H": {
-    "time": 1796396463.6868117,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "RYR486H",
       "callsign_icao": "RYR486H",
@@ -69255,7 +69255,7 @@
     }
   },
   "EWG2462": {
-    "time": 1796394652.4494038,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "EWG2462",
       "callsign_icao": "EWG2462",
@@ -69635,7 +69635,7 @@
     }
   },
   "EZY93ED": {
-    "time": 1796397036.0311754,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "EZY93ED",
       "callsign_icao": "EZY93ED",
@@ -111030,7 +111030,7 @@
     }
   },
   "EZY18GP": {
-    "time": 1796475927.7870698,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "EZY18GP",
       "callsign_icao": "EZY18GP",
@@ -138443,7 +138443,7 @@
     }
   },
   "EZY62VR": {
-    "time": 1796307338.1134424,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "EZY62VR",
       "callsign_icao": "EZY62VR",
@@ -147310,7 +147310,7 @@
     }
   },
   "BAW757A": {
-    "time": 1795959637.448071,
+    "time": 1796564436.6475422,
     "route": {
       "callsign": "BAW757A",
       "callsign_icao": "BAW757A",
@@ -210294,6 +210294,82 @@
         "longitude": 51.60806,
         "municipality": "Doha",
         "name": "Hamad International Airport"
+      }
+    }
+  },
+  "SWR40": {
+    "time": 1796564436.6475422,
+    "route": {
+      "callsign": "SWR40",
+      "callsign_icao": "SWR40",
+      "callsign_iata": "LX40",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      }
+    }
+  },
+  "EFW2GH": {
+    "time": 1796564436.6475422,
+    "route": {
+      "callsign": "EFW2GH",
+      "callsign_icao": "EFW2GH",
+      "callsign_iata": "A02GH",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
       }
     }
   }
