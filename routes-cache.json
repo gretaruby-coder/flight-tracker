@@ -7803,7 +7803,7 @@
     }
   },
   "SAS809": {
-    "time": 1796399731.256928,
+    "time": 1796572528.7597704,
     "route": {
       "callsign": "SAS809",
       "callsign_icao": "SAS809",
@@ -19137,7 +19137,7 @@
     }
   },
   "BAW544K": {
-    "time": 1796401851.145871,
+    "time": 1796572528.7597704,
     "route": {
       "callsign": "BAW544K",
       "callsign_icao": "BAW544K",
@@ -39688,7 +39688,7 @@
     }
   },
   "BAW74E": {
-    "time": 1796485537.3520622,
+    "time": 1796572528.7597704,
     "route": {
       "callsign": "BAW74E",
       "callsign_icao": "BAW74E",
@@ -53195,7 +53195,7 @@
     }
   },
   "BAW613": {
-    "time": 1796404536.83554,
+    "time": 1796572528.7597704,
     "route": {
       "callsign": "BAW613",
       "callsign_icao": "BAW613",
@@ -126381,7 +126381,7 @@
     }
   },
   "LGL4603": {
-    "time": 1795968329.3419354,
+    "time": 1796572528.7597704,
     "route": {
       "callsign": "LGL4603",
       "callsign_icao": "LGL4603",
@@ -185886,7 +185886,7 @@
     }
   },
   "EZY59KB": {
-    "time": 1796382327.6987383,
+    "time": 1796572528.7597704,
     "route": {
       "callsign": "EZY59KB",
       "callsign_icao": "EZY59KB",
@@ -210864,6 +210864,82 @@
         "longitude": 11.7861,
         "municipality": "Munich",
         "name": "Munich Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      }
+    }
+  },
+  "EZY2860": {
+    "time": 1796572528.7597704,
+    "route": {
+      "callsign": "EZY2860",
+      "callsign_icao": "EZY2860",
+      "callsign_iata": "U22860",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 21,
+        "iata_code": "BJV",
+        "icao_code": "LTFE",
+        "latitude": 37.2506,
+        "longitude": 27.6643,
+        "municipality": "Bodrum",
+        "name": "Milas Bodrum International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
+      }
+    }
+  },
+  "BEL8FP": {
+    "time": 1796572528.7597704,
+    "route": {
+      "callsign": "BEL8FP",
+      "callsign_icao": "BEL8FP",
+      "callsign_iata": "SN8FP",
+      "airline": {
+        "name": "Brussels Airlines",
+        "icao": "BEL",
+        "iata": "SN",
+        "country": "Belgium",
+        "country_iso": "BE",
+        "callsign": "BEE-LINE"
+      },
+      "origin": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 184,
+        "iata_code": "BRU",
+        "icao_code": "EBBR",
+        "latitude": 50.9014,
+        "longitude": 4.48444,
+        "municipality": "Brussels",
+        "name": "Brussels Airport"
       },
       "destination": {
         "country_iso_name": "GB",
