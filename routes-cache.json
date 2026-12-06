@@ -50815,7 +50815,7 @@
     }
   },
   "EFW8CQ": {
-    "time": 1796323847.0572104,
+    "time": 1796592330.5496337,
     "route": {
       "callsign": "EFW8CQ",
       "callsign_icao": "EFW8CQ",
@@ -79484,7 +79484,7 @@
     }
   },
   "EZY87TH": {
-    "time": 1796421326.8546212,
+    "time": 1796592330.5496337,
     "route": {
       "callsign": "EZY87TH",
       "callsign_icao": "EZY87TH",
@@ -105655,7 +105655,7 @@
     }
   },
   "BAW105": {
-    "time": 1796418336.0533662,
+    "time": 1796592330.5496337,
     "route": {
       "callsign": "BAW105",
       "callsign_icao": "BAW105",
@@ -148129,7 +148129,7 @@
     }
   },
   "EXS30UX": {
-    "time": 1796308256.2788727,
+    "time": 1796592330.5496337,
     "route": {
       "callsign": "EXS30UX",
       "callsign_icao": "EXS30UX",
@@ -148623,7 +148623,7 @@
     }
   },
   "BAW59FT": {
-    "time": 1795989661.8522809,
+    "time": 1796592330.5496337,
     "route": {
       "callsign": "BAW59FT",
       "callsign_icao": "BAW59FT",
@@ -149231,7 +149231,7 @@
     }
   },
   "QTR8152": {
-    "time": 1795994438.7605715,
+    "time": 1796592330.5496337,
     "route": {
       "callsign": "QTR8152",
       "callsign_icao": "QTR8152",
@@ -178370,7 +178370,7 @@
     }
   },
   "EZY63VR": {
-    "time": 1796422535.5537484,
+    "time": 1796592330.5496337,
     "route": {
       "callsign": "EZY63VR",
       "callsign_icao": "EZY63VR",
@@ -211186,6 +211186,82 @@
         "longitude": 12.656,
         "municipality": "Copenhagen",
         "name": "Copenhagen Kastrup Airport"
+      }
+    }
+  },
+  "SAS534": {
+    "time": 1796592330.5496337,
+    "route": {
+      "callsign": "SAS534",
+      "callsign_icao": "SAS534",
+      "callsign_iata": "SK534",
+      "airline": {
+        "name": "Scandinavian Airlines System",
+        "icao": "SAS",
+        "iata": "SK",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": "SCANDINAVIAN"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
+      }
+    }
+  },
+  "EFW9750": {
+    "time": 1796592330.5496337,
+    "route": {
+      "callsign": "EFW9750",
+      "callsign_icao": "EFW9750",
+      "callsign_iata": "A09750",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
