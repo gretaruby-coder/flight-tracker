@@ -18439,7 +18439,7 @@
     }
   },
   "BAW338": {
-    "time": 1796368836.894299,
+    "time": 1796537127.75636,
     "route": {
       "callsign": "BAW338",
       "callsign_icao": "BAW338",
@@ -88517,7 +88517,7 @@
     }
   },
   "BAW42": {
-    "time": 1796364937.6711602,
+    "time": 1796537127.75636,
     "route": {
       "callsign": "BAW42",
       "callsign_icao": "BAW42",
@@ -208635,6 +208635,120 @@
         "longitude": -87.9048,
         "municipality": "Chicago",
         "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "AAL718": {
+    "time": 1796537127.75636,
+    "route": {
+      "callsign": "AAL718",
+      "callsign_icao": "AAL718",
+      "callsign_iata": "AA718",
+      "airline": {
+        "name": "American Airlines",
+        "icao": "AAL",
+        "iata": "AA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "AMERICAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 36,
+        "iata_code": "PHL",
+        "icao_code": "KPHL",
+        "latitude": 39.8719,
+        "longitude": -75.2411,
+        "municipality": "Philadelphia",
+        "name": "Philadelphia International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 13,
+        "iata_code": "FCO",
+        "icao_code": "LIRF",
+        "latitude": 41.80453,
+        "longitude": 12.252,
+        "municipality": "Rome",
+        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
+      }
+    }
+  },
+  "ABD4243": {
+    "time": 1796537127.75636,
+    "route": {
+      "callsign": "ABD4243",
+      "callsign_icao": "ABD4243",
+      "callsign_iata": "CC4243",
+      "airline": {
+        "name": "Air Atlanta Icelandic",
+        "icao": "ABD",
+        "iata": "CC",
+        "country": "Iceland",
+        "country_iso": "IS",
+        "callsign": "ATLANTA"
+      },
+      "origin": {
+        "country_iso_name": "ZM",
+        "country_name": "Zambia",
+        "elevation": 3779,
+        "iata_code": "LUN",
+        "icao_code": "FLKK",
+        "latitude": -15.3308,
+        "longitude": 28.4526,
+        "municipality": "Lusaka",
+        "name": "Kenneth Kaunda International Airport"
+      },
+      "destination": {
+        "country_iso_name": "KE",
+        "country_name": "Kenya",
+        "elevation": 5330,
+        "iata_code": "NBO",
+        "icao_code": "HKJK",
+        "latitude": -1.31924,
+        "longitude": 36.9278,
+        "municipality": "Nairobi",
+        "name": "Jomo Kenyatta International Airport"
+      }
+    }
+  },
+  "AFR31M": {
+    "time": 1796537127.75636,
+    "route": {
+      "callsign": "AFR31M",
+      "callsign_icao": "AFR31M",
+      "callsign_iata": "AF31M",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1026,
+        "iata_code": "ATL",
+        "icao_code": "KATL",
+        "latitude": 33.6367,
+        "longitude": -84.4281,
+        "municipality": "Atlanta",
+        "name": "Hartsfield Jackson Atlanta International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
