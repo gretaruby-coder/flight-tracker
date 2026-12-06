@@ -2359,7 +2359,7 @@
     }
   },
   "AAL78": {
-    "time": 1796384131.8779612,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "AAL78",
       "callsign_icao": "AAL78",
@@ -51948,7 +51948,7 @@
     }
   },
   "CFE95E": {
-    "time": 1796394328.3595438,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "CFE95E",
       "callsign_icao": "CFE95E",
@@ -68685,7 +68685,7 @@
     }
   },
   "ASL12B": {
-    "time": 1796394928.129097,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "ASL12B",
       "callsign_icao": "ASL12B",
@@ -69673,7 +69673,7 @@
     }
   },
   "RYR55DP": {
-    "time": 1796400937.475757,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "RYR55DP",
       "callsign_icao": "RYR55DP",
@@ -69825,7 +69825,7 @@
     }
   },
   "EZY72QX": {
-    "time": 1796370335.2925549,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "EZY72QX",
       "callsign_icao": "EZY72QX",
@@ -69939,7 +69939,7 @@
     }
   },
   "QTR49V": {
-    "time": 1796478339.8159382,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "QTR49V",
       "callsign_icao": "QTR49V",
@@ -91184,7 +91184,7 @@
     }
   },
   "EZY43LC": {
-    "time": 1796370335.2925549,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "EZY43LC",
       "callsign_icao": "EZY43LC",
@@ -95630,7 +95630,7 @@
     }
   },
   "EZY46WK": {
-    "time": 1796456125.924238,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "EZY46WK",
       "callsign_icao": "EZY46WK",
@@ -95706,7 +95706,7 @@
     }
   },
   "EZY904Y": {
-    "time": 1796391636.803498,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "EZY904Y",
       "callsign_icao": "EZY904Y",
@@ -138481,7 +138481,7 @@
     }
   },
   "VIR133V": {
-    "time": 1796392237.7737951,
+    "time": 1796565034.6313198,
     "route": {
       "callsign": "VIR133V",
       "callsign_icao": "VIR133V",
@@ -210370,6 +210370,82 @@
         "longitude": -2.27952,
         "municipality": "Manchester",
         "name": "Manchester Airport"
+      }
+    }
+  },
+  "SWR35G": {
+    "time": 1796565034.6313198,
+    "route": {
+      "callsign": "SWR35G",
+      "callsign_icao": "SWR35G",
+      "callsign_iata": "LX35G",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "SFO",
+        "icao_code": "KSFO",
+        "latitude": 37.619,
+        "longitude": -122.375,
+        "municipality": "San Francisco",
+        "name": "San Francisco International Airport"
+      }
+    }
+  },
+  "UAL906": {
+    "time": 1796565034.6313198,
+    "route": {
+      "callsign": "UAL906",
+      "callsign_icao": "UAL906",
+      "callsign_iata": "UA906",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
       }
     }
   }
