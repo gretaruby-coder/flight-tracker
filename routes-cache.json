@@ -1955,7 +1955,7 @@
     }
   },
   "ETD75F": {
-    "time": 1796557536.7246716,
+    "time": 1796644235.5741885,
     "route": {
       "callsign": "ETD75F",
       "callsign_icao": "ETD75F",
@@ -38361,7 +38361,7 @@
     }
   },
   "BAW303": {
-    "time": 1796553940.0480819,
+    "time": 1796644235.5741885,
     "route": {
       "callsign": "BAW303",
       "callsign_icao": "BAW303",
@@ -63272,7 +63272,7 @@
     }
   },
   "EZY13HG": {
-    "time": 1796549728.7517614,
+    "time": 1796644235.5741885,
     "route": {
       "callsign": "EZY13HG",
       "callsign_icao": "EZY13HG",
@@ -84386,7 +84386,7 @@
     }
   },
   "BAW945": {
-    "time": 1796473233.9315999,
+    "time": 1796644235.5741885,
     "route": {
       "callsign": "BAW945",
       "callsign_icao": "BAW945",
@@ -100083,7 +100083,7 @@
     }
   },
   "RYR67EM": {
-    "time": 1796407264.8262022,
+    "time": 1796644235.5741885,
     "route": {
       "callsign": "RYR67EM",
       "callsign_icao": "RYR67EM",
@@ -115662,44 +115662,6 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
-      }
-    }
-  },
-  "ITY608": {
-    "time": 1796039138.9254355,
-    "route": {
-      "callsign": "ITY608",
-      "callsign_icao": "ITY608",
-      "callsign_iata": "AZ608",
-      "airline": {
-        "name": "ITA Airways",
-        "icao": "ITY",
-        "iata": "AZ",
-        "country": "Italy",
-        "country_iso": "IT",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 13,
-        "iata_code": "FCO",
-        "icao_code": "LIRF",
-        "latitude": 41.80453,
-        "longitude": 12.252,
-        "municipality": "Rome",
-        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 13,
-        "iata_code": "JFK",
-        "icao_code": "KJFK",
-        "latitude": 40.6398,
-        "longitude": -73.7789,
-        "municipality": "New York",
-        "name": "John F Kennedy International Airport"
       }
     }
   },
@@ -135746,7 +135708,7 @@
     }
   },
   "EXS88X": {
-    "time": 1796556649.2275932,
+    "time": 1796644235.5741885,
     "route": {
       "callsign": "EXS88X",
       "callsign_icao": "EXS88X",
@@ -137784,7 +137746,7 @@
     }
   },
   "VJT850": {
-    "time": 1796118637.477523,
+    "time": 1796644235.5741885,
     "route": {
       "callsign": "VJT850",
       "callsign_icao": null,
@@ -211835,6 +211797,82 @@
         "longitude": -1.74803,
         "municipality": "Birmingham",
         "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "LCO1501": {
+    "time": 1796644235.5741885,
+    "route": {
+      "callsign": "LCO1501",
+      "callsign_icao": "LCO1501",
+      "callsign_iata": "UC1501",
+      "airline": {
+        "name": "LAN Cargo",
+        "icao": "LCO",
+        "iata": "UC",
+        "country": "Chile",
+        "country_iso": "CL",
+        "callsign": "LAN CARGO"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
+      }
+    }
+  },
+  "AZG9791": {
+    "time": 1796644235.5741885,
+    "route": {
+      "callsign": "AZG9791",
+      "callsign_icao": "AZG9791",
+      "callsign_iata": "9791",
+      "airline": {
+        "name": "Sakaviaservice",
+        "icao": "AZG",
+        "iata": null,
+        "country": "Georgia",
+        "country_iso": "GE",
+        "callsign": "SAKSERVICE"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
       }
     }
   }
