@@ -53406,7 +53406,7 @@
     }
   },
   "BAW14GM": {
-    "time": 1796502325.833144,
+    "time": 1796683234.6978416,
     "route": {
       "callsign": "BAW14GM",
       "callsign_icao": "BAW14GM",
@@ -80607,7 +80607,7 @@
     }
   },
   "EZY16QK": {
-    "time": 1796595036.291898,
+    "time": 1796683234.6978416,
     "route": {
       "callsign": "EZY16QK",
       "callsign_icao": "EZY16QK",
@@ -97969,7 +97969,7 @@
     }
   },
   "EZY12MB": {
-    "time": 1796594730.0845115,
+    "time": 1796683234.6978416,
     "route": {
       "callsign": "EZY12MB",
       "callsign_icao": "EZY12MB",
@@ -102415,7 +102415,7 @@
     }
   },
   "EZY79RK": {
-    "time": 1796501435.435637,
+    "time": 1796683234.6978416,
     "route": {
       "callsign": "EZY79RK",
       "callsign_icao": "EZY79RK",
@@ -102491,7 +102491,7 @@
     }
   },
   "EZY83RJ": {
-    "time": 1796596248.0623796,
+    "time": 1796683234.6978416,
     "route": {
       "callsign": "EZY83RJ",
       "callsign_icao": "EZY83RJ",
@@ -110191,7 +110191,7 @@
     }
   },
   "RYR8FD": {
-    "time": 1796420435.7276568,
+    "time": 1796683234.6978416,
     "route": {
       "callsign": "RYR8FD",
       "callsign_icao": "RYR8FD",
@@ -212215,6 +212215,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "EJU17GQ": {
+    "time": 1796683234.6978416,
+    "route": {
+      "callsign": "EJU17GQ",
+      "callsign_icao": "EJU17GQ",
+      "callsign_iata": "EC17GQ",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 157,
+        "iata_code": "BER",
+        "icao_code": "EDDB",
+        "latitude": 52.35139,
+        "longitude": 13.49389,
+        "municipality": "Berlin",
+        "name": "Berlin Brandenburg Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 6,
+        "iata_code": "PSA",
+        "icao_code": "LIRP",
+        "latitude": 43.6839,
+        "longitude": 10.3927,
+        "municipality": "Pisa",
+        "name": "Pisa International Airport"
+      }
+    }
+  },
+  "CLX342": {
+    "time": 1796683234.6978416,
+    "route": {
+      "callsign": "CLX342",
+      "callsign_icao": "CLX342",
+      "callsign_iata": "CV342",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 152,
+        "iata_code": "ANC",
+        "icao_code": "PANC",
+        "latitude": 61.1744,
+        "longitude": -149.996,
+        "municipality": "Anchorage",
+        "name": "Ted Stevens Anchorage International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
       }
     }
   }
