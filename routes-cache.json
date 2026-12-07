@@ -9679,7 +9679,7 @@
     }
   },
   "KAC102": {
-    "time": 1796573736.8027787,
+    "time": 1796660728.2316813,
     "route": {
       "callsign": "KAC102",
       "callsign_icao": "KAC102",
@@ -33480,7 +33480,7 @@
     }
   },
   "BAW466": {
-    "time": 1796486132.7522473,
+    "time": 1796660728.2316813,
     "route": {
       "callsign": "BAW466",
       "callsign_icao": "BAW466",
@@ -41595,7 +41595,7 @@
     }
   },
   "BAW988G": {
-    "time": 1796489731.6686974,
+    "time": 1796660728.2316813,
     "route": {
       "callsign": "BAW988G",
       "callsign_icao": "BAW988G",
@@ -72520,7 +72520,7 @@
     }
   },
   "CFE789": {
-    "time": 1796571937.2437382,
+    "time": 1796660728.2316813,
     "route": {
       "callsign": "CFE789",
       "callsign_icao": "CFE789",
@@ -85457,7 +85457,7 @@
     }
   },
   "EZY18XZ": {
-    "time": 1796511664.3640826,
+    "time": 1796660728.2316813,
     "route": {
       "callsign": "EZY18XZ",
       "callsign_icao": "EZY18XZ",
@@ -85609,7 +85609,7 @@
     }
   },
   "EIN636": {
-    "time": 1796315730.9550579,
+    "time": 1796660728.2316813,
     "route": {
       "callsign": "EIN636",
       "callsign_icao": "EIN636",
@@ -103365,7 +103365,7 @@
     }
   },
   "RYR88AC": {
-    "time": 1796553940.0480819,
+    "time": 1796660728.2316813,
     "route": {
       "callsign": "RYR88AC",
       "callsign_icao": "RYR88AC",
@@ -144520,7 +144520,7 @@
     }
   },
   "BAW41YA": {
-    "time": 1796483735.7713044,
+    "time": 1796660728.2316813,
     "route": {
       "callsign": "BAW41YA",
       "callsign_icao": "BAW41YA",
@@ -212167,6 +212167,75 @@
         "longitude": 1.16717,
         "municipality": "Reus",
         "name": "Reus Airport"
+      }
+    }
+  },
+  "HBVGJ": {
+    "time": 1796660728.2316813,
+    "route": {
+      "callsign": "HBVGJ",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 37,
+        "iata_code": "OLB",
+        "icao_code": "LIEO",
+        "latitude": 40.8987,
+        "longitude": 9.51763,
+        "municipality": "Olbia (SS)",
+        "name": "Olbia Costa Smeralda Airport"
+      }
+    }
+  },
+  "TOM6AE": {
+    "time": 1796660728.2316813,
+    "route": {
+      "callsign": "TOM6AE",
+      "callsign_icao": "TOM6AE",
+      "callsign_iata": "BY6AE",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 1907,
+        "iata_code": "INN",
+        "icao_code": "LOWI",
+        "latitude": 47.2602,
+        "longitude": 11.344,
+        "municipality": "Innsbruck",
+        "name": "Innsbruck Airport"
       }
     }
   }
