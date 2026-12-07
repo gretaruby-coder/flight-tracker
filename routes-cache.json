@@ -5437,7 +5437,7 @@
     }
   },
   "VIR412W": {
-    "time": 1796568635.3288517,
+    "time": 1796655037.3223188,
     "route": {
       "callsign": "VIR412W",
       "callsign_icao": "VIR412W",
@@ -7102,7 +7102,7 @@
     }
   },
   "BAW15K": {
-    "time": 1796487931.2145371,
+    "time": 1796655037.3223188,
     "route": {
       "callsign": "BAW15K",
       "callsign_icao": "BAW15K",
@@ -12857,7 +12857,7 @@
     }
   },
   "BAW461": {
-    "time": 1796568337.9109,
+    "time": 1796655037.3223188,
     "route": {
       "callsign": "BAW461",
       "callsign_icao": "BAW461",
@@ -26402,7 +26402,7 @@
     }
   },
   "BAW346": {
-    "time": 1796568337.9109,
+    "time": 1796655037.3223188,
     "route": {
       "callsign": "BAW346",
       "callsign_icao": "BAW346",
@@ -55002,7 +55002,7 @@
     }
   },
   "EZY12HC": {
-    "time": 1796374527.1874971,
+    "time": 1796655037.3223188,
     "route": {
       "callsign": "EZY12HC",
       "callsign_icao": "EZY12HC",
@@ -95513,7 +95513,7 @@
     }
   },
   "CFG6LM": {
-    "time": 1796568035.9895475,
+    "time": 1796655037.3223188,
     "route": {
       "callsign": "CFG6LM",
       "callsign_icao": "CFG6LM",
@@ -100477,7 +100477,7 @@
     }
   },
   "EJU46PE": {
-    "time": 1796390143.2349486,
+    "time": 1796655037.3223188,
     "route": {
       "callsign": "EJU46PE",
       "callsign_icao": "EJU46PE",
@@ -149769,39 +149769,8 @@
       }
     }
   },
-  "BIO10": {
-    "time": 1796049939.2716298,
-    "route": {
-      "callsign": "BIO10",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 117,
-        "iata_code": "NWI",
-        "icao_code": "EGSH",
-        "latitude": 52.6758,
-        "longitude": 1.28278,
-        "municipality": "Norwich",
-        "name": "Norwich International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 45,
-        "iata_code": "CEG",
-        "icao_code": "EGNR",
-        "latitude": 53.1781,
-        "longitude": -2.97778,
-        "municipality": "Hawarden",
-        "name": "Hawarden Airport"
-      }
-    }
-  },
   "EXS34RX": {
-    "time": 1796309137.5410833,
+    "time": 1796655037.3223188,
     "route": {
       "callsign": "EXS34RX",
       "callsign_icao": "EXS34RX",
@@ -211880,6 +211849,75 @@
         "longitude": -70.57,
         "municipality": "Puerto Plata",
         "name": "Gregorio Luperon International Airport"
+      }
+    }
+  },
+  "GOWAR": {
+    "time": 1796655037.3223188,
+    "route": {
+      "callsign": "GOWAR",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 24,
+        "iata_code": null,
+        "icao_code": "EGLD",
+        "latitude": 51.5883,
+        "longitude": -0.51306,
+        "municipality": "Gerrards Cross",
+        "name": "Denham Aerodrome"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 24,
+        "iata_code": null,
+        "icao_code": "EGLD",
+        "latitude": 51.5883,
+        "longitude": -0.51306,
+        "municipality": "Gerrards Cross",
+        "name": "Denham Aerodrome"
+      }
+    }
+  },
+  "AJT8620": {
+    "time": 1796655037.3223188,
+    "route": {
+      "callsign": "AJT8620",
+      "callsign_icao": "AJT8620",
+      "callsign_iata": "M68620",
+      "airline": {
+        "name": "Amerijet International",
+        "icao": "AJT",
+        "iata": "M6",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "AMERIJET"
+      },
+      "origin": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 184,
+        "iata_code": "BRU",
+        "icao_code": "EBBR",
+        "latitude": 50.9014,
+        "longitude": 4.48444,
+        "municipality": "Brussels",
+        "name": "Brussels Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
       }
     }
   }
