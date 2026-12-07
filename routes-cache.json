@@ -16042,7 +16042,7 @@
     }
   },
   "NOZ18Z": {
-    "time": 1796586927.068951,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "NOZ18Z",
       "callsign_icao": "NOZ18Z",
@@ -34126,7 +34126,7 @@
     }
   },
   "BAW721": {
-    "time": 1796417434.2774475,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "BAW721",
       "callsign_icao": "BAW721",
@@ -61842,7 +61842,7 @@
     }
   },
   "RYR46AE": {
-    "time": 1796494835.789728,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "RYR46AE",
       "callsign_icao": "RYR46AE",
@@ -79923,7 +79923,7 @@
     }
   },
   "EZY763D": {
-    "time": 1796586341.89402,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "EZY763D",
       "callsign_icao": "EZY763D",
@@ -86331,7 +86331,7 @@
     }
   },
   "BAW5KY": {
-    "time": 1796505334.2366955,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "BAW5KY",
       "callsign_icao": "BAW5KY",
@@ -101883,7 +101883,7 @@
     }
   },
   "EZY353A": {
-    "time": 1796331039.7023544,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "EZY353A",
       "callsign_icao": "EZY353A",
@@ -108481,7 +108481,7 @@
     }
   },
   "AFR27PZ": {
-    "time": 1796499328.0177042,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "AFR27PZ",
       "callsign_icao": "AFR27PZ",
@@ -127290,7 +127290,7 @@
     }
   },
   "WMT9PY": {
-    "time": 1796500856.5016723,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "WMT9PY",
       "callsign_icao": "WMT9PY",
@@ -150706,7 +150706,7 @@
     }
   },
   "EXS51K": {
-    "time": 1796413537.3708103,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "EXS51K",
       "callsign_icao": "EXS51K",
@@ -168417,7 +168417,7 @@
     }
   },
   "EXS74U": {
-    "time": 1796299529.3255372,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "EXS74U",
       "callsign_icao": "EXS74U",
@@ -205326,7 +205326,7 @@
     }
   },
   "EXS79NJ": {
-    "time": 1796586035.5959141,
+    "time": 1796673656.6430135,
     "route": {
       "callsign": "EXS79NJ",
       "callsign_icao": "EXS79NJ",
@@ -212281,6 +212281,82 @@
         "longitude": -3.37229,
         "municipality": "Edinburgh",
         "name": "Edinburgh Airport"
+      }
+    }
+  },
+  "GEC8221": {
+    "time": 1796673656.6430135,
+    "route": {
+      "callsign": "GEC8221",
+      "callsign_icao": "GEC8221",
+      "callsign_iata": "LH8221",
+      "airline": {
+        "name": "Lufthansa Cargo",
+        "icao": "GEC",
+        "iata": "LH",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "LUFTHANSA CARGO"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 607,
+        "iata_code": "DFW",
+        "icao_code": "KDFW",
+        "latitude": 32.8968,
+        "longitude": -97.038,
+        "municipality": "Dallas-Fort Worth",
+        "name": "Dallas Fort Worth International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "MAU7042": {
+    "time": 1796673656.6430135,
+    "route": {
+      "callsign": "MAU7042",
+      "callsign_icao": "MAU7042",
+      "callsign_iata": "MK7042",
+      "airline": {
+        "name": "Air Mauritius",
+        "icao": "MAU",
+        "iata": "MK",
+        "country": "Mauritius",
+        "country_iso": "MU",
+        "callsign": "AIRMAURITIUS"
+      },
+      "origin": {
+        "country_iso_name": "MU",
+        "country_name": "Mauritius",
+        "elevation": 186,
+        "iata_code": "MRU",
+        "icao_code": "FIMP",
+        "latitude": -20.4302,
+        "longitude": 57.6836,
+        "municipality": "Plaine Magnein",
+        "name": "Sir Seewoosagur Ramgoolam International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
