@@ -30623,7 +30623,7 @@
     }
   },
   "VIR3N": {
-    "time": 1796548834.756418,
+    "time": 1796635528.8907282,
     "route": {
       "callsign": "VIR3N",
       "callsign_icao": "VIR3N",
@@ -33649,7 +33649,7 @@
     }
   },
   "BAW8DS": {
-    "time": 1796548535.9505749,
+    "time": 1796635528.8907282,
     "route": {
       "callsign": "BAW8DS",
       "callsign_icao": "BAW8DS",
@@ -34979,7 +34979,7 @@
     }
   },
   "ETD81C": {
-    "time": 1796463638.7818222,
+    "time": 1796635528.8907282,
     "route": {
       "callsign": "ETD81C",
       "callsign_icao": "ETD81C",
@@ -37898,7 +37898,7 @@
     }
   },
   "AAL732": {
-    "time": 1796464864.0558052,
+    "time": 1796635528.8907282,
     "route": {
       "callsign": "AAL732",
       "callsign_icao": "AAL732",
@@ -55551,7 +55551,7 @@
     }
   },
   "EZY858M": {
-    "time": 1796538653.8359406,
+    "time": 1796635528.8907282,
     "route": {
       "callsign": "EZY858M",
       "callsign_icao": "EZY858M",
@@ -62467,7 +62467,7 @@
     }
   },
   "SWR5DG": {
-    "time": 1796466648.2570004,
+    "time": 1796635528.8907282,
     "route": {
       "callsign": "SWR5DG",
       "callsign_icao": "SWR5DG",
@@ -83315,7 +83315,7 @@
     }
   },
   "BAW405": {
-    "time": 1796466648.2570004,
+    "time": 1796635528.8907282,
     "route": {
       "callsign": "BAW405",
       "callsign_icao": "BAW405",
@@ -126398,44 +126398,6 @@
       }
     }
   },
-  "TOM1LG": {
-    "time": 1796030446.8331778,
-    "route": {
-      "callsign": "TOM1LG",
-      "callsign_icao": "TOM1LG",
-      "callsign_iata": "BY1LG",
-      "airline": {
-        "name": "TUI Airways",
-        "icao": "TOM",
-        "iata": "BY",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "TOMJET"
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 53,
-        "iata_code": "AGP",
-        "icao_code": "LEMG",
-        "latitude": 36.6749,
-        "longitude": -4.49911,
-        "municipality": "M\u00e1laga",
-        "name": "M\u00e1laga-Costa del Sol Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 622,
-        "iata_code": "BRS",
-        "icao_code": "EGGD",
-        "latitude": 51.3827,
-        "longitude": -2.71909,
-        "municipality": "Bristol",
-        "name": "Bristol Airport"
-      }
-    }
-  },
   "RYR20UM": {
     "time": 1796587257.1568818,
     "route": {
@@ -149293,7 +149255,7 @@
     }
   },
   "EJU67VH": {
-    "time": 1796463638.7818222,
+    "time": 1796635528.8907282,
     "route": {
       "callsign": "EJU67VH",
       "callsign_icao": "EJU67VH",
@@ -211849,6 +211811,82 @@
         "longitude": -16.5725,
         "municipality": "Tenerife",
         "name": "Tenerife Sur Airport"
+      }
+    }
+  },
+  "ETD8NY": {
+    "time": 1796635528.8907282,
+    "route": {
+      "callsign": "ETD8NY",
+      "callsign_icao": "ETD8NY",
+      "callsign_iata": "EY8NY",
+      "airline": {
+        "name": "Etihad Airways",
+        "icao": "ETD",
+        "iata": "EY",
+        "country": "United Arab Emirates",
+        "country_iso": "AE",
+        "callsign": "ETIHAD"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "AE",
+        "country_name": "United Arab Emirates",
+        "elevation": 88,
+        "iata_code": "AUH",
+        "icao_code": "OMAA",
+        "latitude": 24.44376,
+        "longitude": 54.65172,
+        "municipality": "Abu Dhabi",
+        "name": "Abu Dhabi International Airport"
+      }
+    }
+  },
+  "EZY631H": {
+    "time": 1796635528.8907282,
+    "route": {
+      "callsign": "EZY631H",
+      "callsign_icao": "EZY631H",
+      "callsign_iata": "U2631H",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 26,
+        "iata_code": "GLA",
+        "icao_code": "EGPF",
+        "latitude": 55.8719,
+        "longitude": -4.43306,
+        "municipality": "Paisley, Renfrewshire",
+        "name": "Glasgow International Airport"
       }
     }
   }
