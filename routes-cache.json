@@ -87091,7 +87091,7 @@
     }
   },
   "RYR5DT": {
-    "time": 1796485832.66661,
+    "time": 1796684458.0027008,
     "route": {
       "callsign": "RYR5DT",
       "callsign_icao": "RYR5DT",
@@ -102529,7 +102529,7 @@
     }
   },
   "DLH5LT": {
-    "time": 1796596841.1665256,
+    "time": 1796684458.0027008,
     "route": {
       "callsign": "DLH5LT",
       "callsign_icao": "DLH5LT",
@@ -212405,6 +212405,44 @@
         "longitude": 8.72811,
         "municipality": "Milan",
         "name": "Malpensa International Airport"
+      }
+    }
+  },
+  "MSR988": {
+    "time": 1796684458.0027008,
+    "route": {
+      "callsign": "MSR988",
+      "callsign_icao": "MSR988",
+      "callsign_iata": "MS988",
+      "airline": {
+        "name": "Egyptair",
+        "icao": "MSR",
+        "iata": "MS",
+        "country": "Egypt",
+        "country_iso": "EG",
+        "callsign": "EGYPTAIR"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
+      },
+      "destination": {
+        "country_iso_name": "EG",
+        "country_name": "Egypt",
+        "elevation": 382,
+        "iata_code": "CAI",
+        "icao_code": "HECA",
+        "latitude": 30.1219,
+        "longitude": 31.4056,
+        "municipality": "Cairo",
+        "name": "Cairo International Airport"
       }
     }
   }
