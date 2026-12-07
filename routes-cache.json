@@ -4860,7 +4860,7 @@
     }
   },
   "EIN164": {
-    "time": 1796562061.2562149,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "EIN164",
       "callsign_icao": "EIN164",
@@ -36848,7 +36848,7 @@
     }
   },
   "BAW131": {
-    "time": 1796550929.0559986,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "BAW131",
       "callsign_icao": "BAW131",
@@ -37152,7 +37152,7 @@
     }
   },
   "DAL17": {
-    "time": 1796471734.8431656,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "DAL17",
       "callsign_icao": "DAL17",
@@ -41163,7 +41163,7 @@
     }
   },
   "DAL36": {
-    "time": 1796471135.9932783,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "DAL36",
       "callsign_icao": "DAL36",
@@ -67566,7 +67566,7 @@
     }
   },
   "BAW97ED": {
-    "time": 1796562061.2562149,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "BAW97ED",
       "callsign_icao": "BAW97ED",
@@ -67718,7 +67718,7 @@
     }
   },
   "RYR5CC": {
-    "time": 1796480134.4290004,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "RYR5CC",
       "callsign_icao": "RYR5CC",
@@ -72924,7 +72924,7 @@
     }
   },
   "RYR72BV": {
-    "time": 1796404536.83554,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "RYR72BV",
       "callsign_icao": "RYR72BV",
@@ -84766,7 +84766,7 @@
     }
   },
   "EFW97U": {
-    "time": 1796305837.1027734,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "EFW97U",
       "callsign_icao": "EFW97U",
@@ -110633,7 +110633,7 @@
     }
   },
   "UAL914": {
-    "time": 1796126464.929821,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "UAL914",
       "callsign_icao": "UAL914",
@@ -113369,7 +113369,7 @@
     }
   },
   "EZY17JR": {
-    "time": 1796539833.3918285,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "EZY17JR",
       "callsign_icao": "EZY17JR",
@@ -126765,7 +126765,7 @@
     }
   },
   "RYR674Z": {
-    "time": 1796393129.0485222,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "RYR674Z",
       "callsign_icao": "RYR674Z",
@@ -181431,7 +181431,7 @@
     }
   },
   "SVA112": {
-    "time": 1796389260.5584123,
+    "time": 1796648462.2820458,
     "route": {
       "callsign": "SVA112",
       "callsign_icao": "SVA112",
@@ -211804,6 +211804,75 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "EFW8NM": {
+    "time": 1796648462.2820458,
+    "route": {
+      "callsign": "EFW8NM",
+      "callsign_icao": "EFW8NM",
+      "callsign_iata": "A08NM",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 192,
+        "iata_code": "FNC",
+        "icao_code": "LPMA",
+        "latitude": 32.6979,
+        "longitude": -16.7745,
+        "municipality": "Funchal",
+        "name": "Madeira International Airport Cristiano Ronaldo"
+      }
+    }
+  },
+  "GBBRC": {
+    "time": 1796648462.2820458,
+    "route": {
+      "callsign": "GBBRC",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 283,
+        "iata_code": null,
+        "icao_code": "EGBO",
+        "latitude": 52.5175,
+        "longitude": -2.25944,
+        "municipality": "Wolverhampton",
+        "name": "Wolverhampton Halfpenny Green Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 26,
+        "iata_code": null,
+        "icao_code": "EGCJ",
+        "latitude": 53.78846,
+        "longitude": -1.21688,
+        "municipality": "Selby",
+        "name": "Sherburn-In-Elmet Airfield"
       }
     }
   }
