@@ -211485,5 +211485,81 @@
         "name": "Ben Gurion International Airport"
       }
     }
+  },
+  "UAL141": {
+    "time": 1796612126.2380114,
+    "route": {
+      "callsign": "UAL141",
+      "callsign_icao": "UAL141",
+      "callsign_iata": "UA141",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "RYR269M": {
+    "time": 1796612126.2380114,
+    "route": {
+      "callsign": "RYR269M",
+      "callsign_icao": "RYR269M",
+      "callsign_iata": "FR269M",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 266,
+        "iata_code": "NCL",
+        "icao_code": "EGNT",
+        "latitude": 55.0375,
+        "longitude": -1.69167,
+        "municipality": "Newcastle",
+        "name": "Newcastle Airport"
+      },
+      "destination": {
+        "country_iso_name": "HR",
+        "country_name": "Croatia",
+        "elevation": 289,
+        "iata_code": "ZAD",
+        "icao_code": "LDZD",
+        "latitude": 44.1083,
+        "longitude": 15.3467,
+        "municipality": "Zemunik (Zadar)",
+        "name": "Zadar Airport"
+      }
+    }
   }
 }
