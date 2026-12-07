@@ -2746,7 +2746,7 @@
     }
   },
   "BAW801": {
-    "time": 1796566837.353667,
+    "time": 1796653851.4271193,
     "route": {
       "callsign": "BAW801",
       "callsign_icao": "BAW801",
@@ -42317,7 +42317,7 @@
     }
   },
   "CFE72JF": {
-    "time": 1796471734.8431656,
+    "time": 1796653851.4271193,
     "route": {
       "callsign": "CFE72JF",
       "callsign_icao": "CFE72JF",
@@ -67998,7 +67998,7 @@
     }
   },
   "BAW596": {
-    "time": 1796562061.2562149,
+    "time": 1796653851.4271193,
     "route": {
       "callsign": "BAW596",
       "callsign_icao": "BAW596",
@@ -100629,7 +100629,7 @@
     }
   },
   "EZY69AE": {
-    "time": 1796565327.6553266,
+    "time": 1796653851.4271193,
     "route": {
       "callsign": "EZY69AE",
       "callsign_icao": "EZY69AE",
@@ -149770,7 +149770,7 @@
     }
   },
   "TOM77W": {
-    "time": 1796049939.2716298,
+    "time": 1796653851.4271193,
     "route": {
       "callsign": "TOM77W",
       "callsign_icao": "TOM77W",
@@ -182212,7 +182212,7 @@
     }
   },
   "EZY56FL": {
-    "time": 1796395235.7854638,
+    "time": 1796653851.4271193,
     "route": {
       "callsign": "EZY56FL",
       "callsign_icao": "EZY56FL",
@@ -211735,6 +211735,75 @@
         "longitude": -4.55694,
         "municipality": "Aberporth",
         "name": "Aberporth Airport"
+      }
+    }
+  },
+  "NJE6WA": {
+    "time": 1796653851.4271193,
+    "route": {
+      "callsign": "NJE6WA",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 614,
+        "iata_code": "CRL",
+        "icao_code": "EBCI",
+        "latitude": 50.4592,
+        "longitude": 4.45382,
+        "municipality": "Brussels",
+        "name": "Brussels South Charleroi Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 468,
+        "iata_code": "GRO",
+        "icao_code": "LEGE",
+        "latitude": 41.901,
+        "longitude": 2.76055,
+        "municipality": "Girona",
+        "name": "Girona-Costa Brava Airport"
+      }
+    }
+  },
+  "VLG49T": {
+    "time": 1796653851.4271193,
+    "route": {
+      "callsign": "VLG49T",
+      "callsign_icao": "VLG49T",
+      "callsign_iata": "VY49T",
+      "airline": {
+        "name": "Vueling Airlines",
+        "icao": "VLG",
+        "iata": "VY",
+        "country": "Spain",
+        "country_iso": "ES",
+        "callsign": "VUELING"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 12,
+        "iata_code": "BCN",
+        "icao_code": "LEBL",
+        "latitude": 41.2971,
+        "longitude": 2.07846,
+        "municipality": "Barcelona",
+        "name": "Josep Tarradellas Barcelona-El Prat Airport"
       }
     }
   }
