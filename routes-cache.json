@@ -92929,7 +92929,7 @@
     }
   },
   "EZY89QP": {
-    "time": 1796503532.7996554,
+    "time": 1796685333.7608333,
     "route": {
       "callsign": "EZY89QP",
       "callsign_icao": "EZY89QP",
@@ -102719,7 +102719,7 @@
     }
   },
   "EZY68AM": {
-    "time": 1796595927.3359919,
+    "time": 1796685333.7608333,
     "route": {
       "callsign": "EZY68AM",
       "callsign_icao": "EZY68AM",
@@ -212481,6 +212481,82 @@
         "longitude": 38.7993,
         "municipality": "Addis Ababa",
         "name": "Addis Ababa Bole International Airport"
+      }
+    }
+  },
+  "SVA020": {
+    "time": 1796685333.7608333,
+    "route": {
+      "callsign": "SVA20",
+      "callsign_icao": "SVA20",
+      "callsign_iata": "SV20",
+      "airline": {
+        "name": "Saudi Arabian Airlines",
+        "icao": "SVA",
+        "iata": "SV",
+        "country": "Saudi Arabia",
+        "country_iso": "SA",
+        "callsign": "SAUDIA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "SA",
+        "country_name": "Saudi Arabia",
+        "elevation": 48,
+        "iata_code": "JED",
+        "icao_code": "OEJN",
+        "latitude": 21.6796,
+        "longitude": 39.1565,
+        "municipality": "Jeddah",
+        "name": "King Abdulaziz International Airport"
+      }
+    }
+  },
+  "EZY52QU": {
+    "time": 1796685333.7608333,
+    "route": {
+      "callsign": "EZY52QU",
+      "callsign_icao": "EZY52QU",
+      "callsign_iata": "U252QU",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      },
+      "destination": {
+        "country_iso_name": "GR",
+        "country_name": "Greece",
+        "elevation": 405,
+        "iata_code": "JMK",
+        "icao_code": "LGMK",
+        "latitude": 37.4351,
+        "longitude": 25.3481,
+        "municipality": "Mykonos Island",
+        "name": "Mikonos Airport"
       }
     }
   }
