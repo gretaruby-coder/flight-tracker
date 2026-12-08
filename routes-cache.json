@@ -48387,7 +48387,7 @@
     }
   },
   "SIA309": {
-    "time": 1796550334.6283607,
+    "time": 1796722834.0856009,
     "route": {
       "callsign": "SIA309",
       "callsign_icao": "SIA309",
@@ -50988,7 +50988,7 @@
     }
   },
   "VIR359": {
-    "time": 1796552728.2164083,
+    "time": 1796722834.0856009,
     "route": {
       "callsign": "VIR359",
       "callsign_icao": "VIR359",
@@ -60930,7 +60930,7 @@
     }
   },
   "EZY63CD": {
-    "time": 1796634059.4532564,
+    "time": 1796722834.0856009,
     "route": {
       "callsign": "EZY63CD",
       "callsign_icao": "EZY63CD",
@@ -61880,7 +61880,7 @@
     }
   },
   "QTR34H": {
-    "time": 1796634330.381544,
+    "time": 1796722834.0856009,
     "route": {
       "callsign": "QTR34H",
       "callsign_icao": "QTR34H",
@@ -62184,7 +62184,7 @@
     }
   },
   "IBE07MW": {
-    "time": 1796636127.8418133,
+    "time": 1796722834.0856009,
     "route": {
       "callsign": "IBE07MW",
       "callsign_icao": "IBE07MW",
@@ -82538,7 +82538,7 @@
     }
   },
   "AFR81K": {
-    "time": 1796550929.0559986,
+    "time": 1796722834.0856009,
     "route": {
       "callsign": "AFR81K",
       "callsign_icao": "AFR81K",
@@ -150826,44 +150826,6 @@
       }
     }
   },
-  "TFL372": {
-    "time": 1796117735.6439037,
-    "route": {
-      "callsign": "TFL372",
-      "callsign_icao": "TFL372",
-      "callsign_iata": "OR372",
-      "airline": {
-        "name": "Arkefly",
-        "icao": "TFL",
-        "iata": "OR",
-        "country": "Netherlands",
-        "country_iso": "NL",
-        "callsign": "ARKEFLY"
-      },
-      "origin": {
-        "country_iso_name": "CW",
-        "country_name": "Cura\u00e7ao",
-        "elevation": 29,
-        "iata_code": "CUR",
-        "icao_code": "TNCC",
-        "latitude": 12.1889,
-        "longitude": -68.9598,
-        "municipality": "Willemstad",
-        "name": "Hato International Airport"
-      },
-      "destination": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      }
-    }
-  },
   "VJT938": {
     "time": 1796118040.1340268,
     "route": {
@@ -212885,6 +212847,44 @@
         "longitude": -95.3414,
         "municipality": "Houston",
         "name": "George Bush Intercontinental Houston Airport"
+      }
+    }
+  },
+  "BEL5UB": {
+    "time": 1796722834.0856009,
+    "route": {
+      "callsign": "BEL5UB",
+      "callsign_icao": "BEL5UB",
+      "callsign_iata": "SN5UB",
+      "airline": {
+        "name": "Brussels Airlines",
+        "icao": "BEL",
+        "iata": "SN",
+        "country": "Belgium",
+        "country_iso": "BE",
+        "callsign": "BEE-LINE"
+      },
+      "origin": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 184,
+        "iata_code": "BRU",
+        "icao_code": "EBBR",
+        "latitude": 50.9014,
+        "longitude": 4.48444,
+        "municipality": "Brussels",
+        "name": "Brussels Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
