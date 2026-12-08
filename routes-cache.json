@@ -31435,7 +31435,7 @@
     }
   },
   "KLM66A": {
-    "time": 1796461526.113272,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "KLM66A",
       "callsign_icao": "KLM66A",
@@ -32948,7 +32948,7 @@
     }
   },
   "BAW70Q": {
-    "time": 1796548535.9505749,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "BAW70Q",
       "callsign_icao": "BAW70Q",
@@ -46639,7 +46639,7 @@
     }
   },
   "BAW568J": {
-    "time": 1796549447.9460583,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "BAW568J",
       "callsign_icao": "BAW568J",
@@ -59372,7 +59372,7 @@
     }
   },
   "VLG1WZ": {
-    "time": 1796632249.0605981,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "VLG1WZ",
       "callsign_icao": "VLG1WZ",
@@ -60094,7 +60094,7 @@
     }
   },
   "AEA32MM": {
-    "time": 1796547327.149016,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "AEA32MM",
       "callsign_icao": "AEA32MM",
@@ -61994,7 +61994,7 @@
     }
   },
   "BAW681": {
-    "time": 1796568926.837379,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "BAW681",
       "callsign_icao": "BAW681",
@@ -103213,7 +103213,7 @@
     }
   },
   "EZY34YG": {
-    "time": 1796453434.7479806,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "EZY34YG",
       "callsign_icao": "EZY34YG",
@@ -150751,7 +150751,7 @@
     }
   },
   "FDX97": {
-    "time": 1796511327.0877182,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "FDX97",
       "callsign_icao": "FDX97",
@@ -150979,7 +150979,7 @@
     }
   },
   "TOM3YW": {
-    "time": 1796115328.5764022,
+    "time": 1796719535.6733632,
     "route": {
       "callsign": "TOM3YW",
       "callsign_icao": "TOM3YW",
@@ -212474,6 +212474,82 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "CFG3925": {
+    "time": 1796719535.6733632,
+    "route": {
+      "callsign": "CFG3925",
+      "callsign_icao": "CFG3925",
+      "callsign_iata": "DE3925",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "JM",
+        "country_name": "Jamaica",
+        "elevation": 4,
+        "iata_code": "MBJ",
+        "icao_code": "MKJS",
+        "latitude": 18.5037,
+        "longitude": -77.9134,
+        "municipality": "Montego Bay",
+        "name": "Sangster International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 147,
+        "iata_code": "DUS",
+        "icao_code": "EDDL",
+        "latitude": 51.2895,
+        "longitude": 6.76678,
+        "municipality": "D\u00fcsseldorf",
+        "name": "D\u00fcsseldorf Airport"
+      }
+    }
+  },
+  "TOM606": {
+    "time": 1796719535.6733632,
+    "route": {
+      "callsign": "TOM606",
+      "callsign_icao": "TOM606",
+      "callsign_iata": "BY606",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 1545,
+        "iata_code": "RAK",
+        "icao_code": "GMMX",
+        "latitude": 31.6069,
+        "longitude": -8.0363,
+        "municipality": "Marrakech",
+        "name": "Menara Airport"
       }
     }
   }
