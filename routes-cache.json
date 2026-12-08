@@ -6197,7 +6197,7 @@
     }
   },
   "LOG3NA": {
-    "time": 1796583664.1157413,
+    "time": 1796754649.8383672,
     "route": {
       "callsign": "LOG3NA",
       "callsign_icao": "LOG3NA",
@@ -11389,7 +11389,7 @@
     }
   },
   "BAW37J": {
-    "time": 1796585451.7149487,
+    "time": 1796754649.8383672,
     "route": {
       "callsign": "BAW37J",
       "callsign_icao": "BAW37J",
@@ -11838,7 +11838,7 @@
     }
   },
   "SAS1507": {
-    "time": 1796581858.3394558,
+    "time": 1796754649.8383672,
     "route": {
       "callsign": "SAS1507",
       "callsign_icao": "SAS1507",
@@ -76016,7 +76016,7 @@
     }
   },
   "EFW6JN": {
-    "time": 1796583927.4132712,
+    "time": 1796754649.8383672,
     "route": {
       "callsign": "EFW6JN",
       "callsign_icao": "EFW6JN",
@@ -100895,7 +100895,7 @@
     }
   },
   "DLA6CP": {
-    "time": 1796668248.622782,
+    "time": 1796754649.8383672,
     "route": {
       "callsign": "DLA6CP",
       "callsign_icao": "DLA6CP",
@@ -212736,6 +212736,82 @@
         "longitude": 12.2798,
         "municipality": "Gothenburg",
         "name": "Gothenburg-Landvetter Airport"
+      }
+    }
+  },
+  "TOM6ED": {
+    "time": 1796754649.8383672,
+    "route": {
+      "callsign": "TOM6ED",
+      "callsign_icao": "TOM6ED",
+      "callsign_iata": "BY6ED",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 20,
+        "iata_code": "DLM",
+        "icao_code": "LTBS",
+        "latitude": 36.7131,
+        "longitude": 28.7925,
+        "municipality": "Dalaman",
+        "name": "Dalaman International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
+      }
+    }
+  },
+  "EXS25PW": {
+    "time": 1796754649.8383672,
+    "route": {
+      "callsign": "EXS25PW",
+      "callsign_icao": "EXS25PW",
+      "callsign_iata": "LS25PW",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "MT",
+        "country_name": "Malta",
+        "elevation": 300,
+        "iata_code": "MLA",
+        "icao_code": "LMML",
+        "latitude": 35.8575,
+        "longitude": 14.4775,
+        "municipality": "Valletta",
+        "name": "Malta International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 681,
+        "iata_code": "LBA",
+        "icao_code": "EGNM",
+        "latitude": 53.8659,
+        "longitude": -1.66057,
+        "municipality": "Leeds",
+        "name": "Leeds Bradford Airport"
       }
     }
   }
