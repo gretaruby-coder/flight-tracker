@@ -1430,7 +1430,7 @@
     }
   },
   "ACA860": {
-    "time": 1796642436.2324302,
+    "time": 1796729127.4072247,
     "route": {
       "callsign": "ACA860",
       "callsign_icao": "ACA860",
@@ -64958,7 +64958,7 @@
     }
   },
   "BEL6VA": {
-    "time": 1796558126.433336,
+    "time": 1796729127.4072247,
     "route": {
       "callsign": "BEL6VA",
       "callsign_icao": "BEL6VA",
@@ -120882,7 +120882,7 @@
     }
   },
   "VJT630": {
-    "time": 1796293853.216097,
+    "time": 1796729127.4072247,
     "route": {
       "callsign": "VJT630",
       "callsign_icao": null,
@@ -156419,7 +156419,7 @@
     }
   },
   "DLH444": {
-    "time": 1796468459.1805701,
+    "time": 1796729127.4072247,
     "route": {
       "callsign": "DLH444",
       "callsign_icao": "DLH444",
@@ -183746,7 +183746,7 @@
     }
   },
   "NOZ2MA": {
-    "time": 1796459726.5015032,
+    "time": 1796729127.4072247,
     "route": {
       "callsign": "NOZ2MA",
       "callsign_icao": "NOZ2MA",
@@ -212850,6 +212850,120 @@
         "longitude": -73.7789,
         "municipality": "New York",
         "name": "John F Kennedy International Airport"
+      }
+    }
+  },
+  "SVA035": {
+    "time": 1796729127.4072247,
+    "route": {
+      "callsign": "SVA35",
+      "callsign_icao": "SVA35",
+      "callsign_iata": "SV35",
+      "airline": {
+        "name": "Saudi Arabian Airlines",
+        "icao": "SVA",
+        "iata": "SV",
+        "country": "Saudi Arabia",
+        "country_iso": "SA",
+        "callsign": "SAUDIA"
+      },
+      "origin": {
+        "country_iso_name": "SA",
+        "country_name": "Saudi Arabia",
+        "elevation": 48,
+        "iata_code": "JED",
+        "icao_code": "OEJN",
+        "latitude": 21.6796,
+        "longitude": 39.1565,
+        "municipality": "Jeddah",
+        "name": "King Abdulaziz International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 312,
+        "iata_code": "IAD",
+        "icao_code": "KIAD",
+        "latitude": 38.9445,
+        "longitude": -77.4558,
+        "municipality": "Washington",
+        "name": "Washington Dulles International Airport"
+      }
+    }
+  },
+  "CFG3NP": {
+    "time": 1796729127.4072247,
+    "route": {
+      "callsign": "CFG3NP",
+      "callsign_icao": "CFG3NP",
+      "callsign_iata": "DE3NP",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "GR",
+        "country_name": "Greece",
+        "elevation": 490,
+        "iata_code": "CHQ",
+        "icao_code": "LGSA",
+        "latitude": 35.5317,
+        "longitude": 24.1497,
+        "municipality": "Souda",
+        "name": "Chania International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1487,
+        "iata_code": "MUC",
+        "icao_code": "EDDM",
+        "latitude": 48.3538,
+        "longitude": 11.7861,
+        "municipality": "Munich",
+        "name": "Munich Airport"
+      }
+    }
+  },
+  "EXS64YW": {
+    "time": 1796729127.4072247,
+    "route": {
+      "callsign": "EXS64YW",
+      "callsign_icao": "EXS64YW",
+      "callsign_iata": "LS64YW",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 681,
+        "iata_code": "LBA",
+        "icao_code": "EGNM",
+        "latitude": 53.8659,
+        "longitude": -1.66057,
+        "municipality": "Leeds",
+        "name": "Leeds Bradford Airport"
+      },
+      "destination": {
+        "country_iso_name": "MT",
+        "country_name": "Malta",
+        "elevation": 300,
+        "iata_code": "MLA",
+        "icao_code": "LMML",
+        "latitude": 35.8575,
+        "longitude": 14.4775,
+        "municipality": "Valletta",
+        "name": "Malta International Airport"
       }
     }
   }
