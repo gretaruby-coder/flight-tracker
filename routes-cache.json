@@ -2708,7 +2708,7 @@
     }
   },
   "KLM27M": {
-    "time": 1796650252.2551248,
+    "time": 1796736652.465438,
     "route": {
       "callsign": "KLM27M",
       "callsign_icao": "KLM27M",
@@ -2860,7 +2860,7 @@
     }
   },
   "BAW04A": {
-    "time": 1796565660.5197906,
+    "time": 1796736652.465438,
     "route": {
       "callsign": "BAW04A",
       "callsign_icao": "BAW04A",
@@ -3164,7 +3164,7 @@
     }
   },
   "BAW81": {
-    "time": 1796564737.9184623,
+    "time": 1796736652.465438,
     "route": {
       "callsign": "BAW81",
       "callsign_icao": "BAW81",
@@ -68644,7 +68644,7 @@
     }
   },
   "QTR56H": {
-    "time": 1796648130.5061197,
+    "time": 1796736652.465438,
     "route": {
       "callsign": "QTR56H",
       "callsign_icao": "QTR56H",
@@ -141301,7 +141301,7 @@
     }
   },
   "DLH7K": {
-    "time": 1796556927.7364626,
+    "time": 1796736652.465438,
     "route": {
       "callsign": "DLH7K",
       "callsign_icao": "DLH7K",
@@ -212971,6 +212971,82 @@
         "longitude": -79.6306,
         "municipality": "Toronto",
         "name": "Lester B. Pearson International Airport"
+      }
+    }
+  },
+  "CHG521": {
+    "time": 1796736652.465438,
+    "route": {
+      "callsign": "CHG521",
+      "callsign_icao": "CHG521",
+      "callsign_iata": "521",
+      "airline": {
+        "name": "AC Challenge Aero",
+        "icao": "CHG",
+        "iata": null,
+        "country": "Ukraine",
+        "country_iso": "UA",
+        "callsign": "SKY CHALLENGER"
+      },
+      "origin": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 659,
+        "iata_code": "LGG",
+        "icao_code": "EBLG",
+        "latitude": 50.6374,
+        "longitude": 5.44322,
+        "municipality": "Li\u00e8ge",
+        "name": "Li\u00e8ge Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      }
+    }
+  },
+  "KLM147": {
+    "time": 1796736652.465438,
+    "route": {
+      "callsign": "KLM147",
+      "callsign_icao": "KLM147",
+      "callsign_iata": "KL147",
+      "airline": {
+        "name": "KLM Royal Dutch Airlines",
+        "icao": "KLM",
+        "iata": "KL",
+        "country": "Netherlands",
+        "country_iso": "NL",
+        "callsign": "KLM"
+      },
+      "origin": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 569,
+        "iata_code": "YYZ",
+        "icao_code": "CYYZ",
+        "latitude": 43.6772,
+        "longitude": -79.6306,
+        "municipality": "Toronto",
+        "name": "Lester B. Pearson International Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
       }
     }
   }
