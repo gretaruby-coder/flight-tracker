@@ -35038,7 +35038,7 @@
     }
   },
   "UAL879": {
-    "time": 1796555739.2873104,
+    "time": 1796725235.7590363,
     "route": {
       "callsign": "UAL879",
       "callsign_icao": "UAL879",
@@ -45222,7 +45222,7 @@
     }
   },
   "BAW19LX": {
-    "time": 1796558126.433336,
+    "time": 1796725235.7590363,
     "route": {
       "callsign": "BAW19LX",
       "callsign_icao": "BAW19LX",
@@ -51292,7 +51292,7 @@
     }
   },
   "ABY266": {
-    "time": 1796462435.1391847,
+    "time": 1796725235.7590363,
     "route": {
       "callsign": "ABY266",
       "callsign_icao": "ABY266",
@@ -212847,6 +212847,175 @@
         "longitude": -68.3634,
         "municipality": "Punta Cana",
         "name": "Punta Cana International Airport"
+      }
+    }
+  },
+  "PSFGT": {
+    "time": 1796725235.7590363,
+    "route": {
+      "callsign": "PSFGT",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 439,
+        "iata_code": "HPN",
+        "icao_code": "KHPN",
+        "latitude": 41.067,
+        "longitude": -73.7076,
+        "municipality": "White Plains",
+        "name": "Westchester County Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
+      }
+    }
+  },
+  "ENT3021": {
+    "time": 1796725235.7590363,
+    "route": {
+      "callsign": "ENT3021",
+      "callsign_icao": "ENT3021",
+      "callsign_iata": "3021",
+      "airline": {
+        "name": "DAT Enterprise Limited",
+        "icao": "ENT",
+        "iata": null,
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "DATENT"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "VJT716": {
+    "time": 1796725235.7590363,
+    "route": {
+      "callsign": "VJT716",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 62,
+        "iata_code": "SJC",
+        "icao_code": "KSJC",
+        "latitude": 37.3626,
+        "longitude": -121.929,
+        "municipality": "San Jose",
+        "name": "Norman Y. Mineta San Jose International Airport"
+      },
+      "destination": {
+        "country_iso_name": "KR",
+        "country_name": "South Korea",
+        "elevation": 59,
+        "iata_code": "GMP",
+        "icao_code": "RKSS",
+        "latitude": 37.5583,
+        "longitude": 126.791,
+        "municipality": "Seoul",
+        "name": "Gimpo International Airport"
+      }
+    }
+  },
+  "VJT405": {
+    "time": 1796725235.7590363,
+    "route": {
+      "callsign": "VJT405",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 46,
+        "iata_code": "SNN",
+        "icao_code": "EINN",
+        "latitude": 52.702,
+        "longitude": -8.92482,
+        "municipality": "Shannon",
+        "name": "Shannon Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 124,
+        "iata_code": "NHT",
+        "icao_code": "EGWU",
+        "latitude": 51.553,
+        "longitude": -0.41817,
+        "municipality": "London",
+        "name": "RAF Northolt"
+      }
+    }
+  },
+  "EFW33LD": {
+    "time": 1796725235.7590363,
+    "route": {
+      "callsign": "EFW33LD",
+      "callsign_icao": "EFW33LD",
+      "callsign_iata": "A033LD",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 162,
+        "iata_code": "BOD",
+        "icao_code": "LFBD",
+        "latitude": 44.8283,
+        "longitude": -0.71556,
+        "municipality": "Bordeaux/M\u00e9rignac",
+        "name": "Bordeaux-M\u00e9rignac Airport"
       }
     }
   }
