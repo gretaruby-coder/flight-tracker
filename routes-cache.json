@@ -6577,7 +6577,7 @@
     }
   },
   "BAW97A": {
-    "time": 1796659835.5452037,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "BAW97A",
       "callsign_icao": "BAW97A",
@@ -11876,7 +11876,7 @@
     }
   },
   "BAW38DB": {
-    "time": 1796577338.0939062,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "BAW38DB",
       "callsign_icao": "BAW38DB",
@@ -43253,7 +43253,7 @@
     }
   },
   "CFE6LJ": {
-    "time": 1796662861.6679778,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "CFE6LJ",
       "callsign_icao": "CFE6LJ",
@@ -43329,7 +43329,7 @@
     }
   },
   "CFE8724": {
-    "time": 1796232042.37912,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "CFE8724",
       "callsign_icao": "CFE8724",
@@ -60626,7 +60626,7 @@
     }
   },
   "EZY39NR": {
-    "time": 1796631928.1619654,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "EZY39NR",
       "callsign_icao": "EZY39NR",
@@ -72938,7 +72938,7 @@
     }
   },
   "EIN718": {
-    "time": 1796663128.5716438,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "EIN718",
       "callsign_icao": "EIN718",
@@ -74230,7 +74230,7 @@
     }
   },
   "EZY52EQ": {
-    "time": 1796578250.8441982,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "EZY52EQ",
       "callsign_icao": "EZY52EQ",
@@ -115276,7 +115276,7 @@
     }
   },
   "SAS36P": {
-    "time": 1796577638.3816783,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "SAS36P",
       "callsign_icao": "SAS36P",
@@ -151075,44 +151075,6 @@
       }
     }
   },
-  "VKG985": {
-    "time": 1796145040.0575006,
-    "route": {
-      "callsign": "VKG985",
-      "callsign_icao": "VKG985",
-      "callsign_iata": "985",
-      "airline": {
-        "name": "SunClass Airlines",
-        "icao": "VKG",
-        "iata": null,
-        "country": "Denmark",
-        "country_iso": "DK",
-        "callsign": "VIKING"
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 209,
-        "iata_code": "TFS",
-        "icao_code": "GCTS",
-        "latitude": 28.0445,
-        "longitude": -16.5725,
-        "municipality": "Tenerife",
-        "name": "Tenerife Sur Airport"
-      },
-      "destination": {
-        "country_iso_name": "DK",
-        "country_name": "Denmark",
-        "elevation": 17,
-        "iata_code": "CPH",
-        "icao_code": "EKCH",
-        "latitude": 55.6179,
-        "longitude": 12.656,
-        "municipality": "Copenhagen",
-        "name": "Copenhagen Kastrup Airport"
-      }
-    }
-  },
   "TOM086": {
     "time": 1796748635.3846474,
     "route": {
@@ -182527,7 +182489,7 @@
     }
   },
   "OKPVN": {
-    "time": 1796576462.856197,
+    "time": 1796750135.4511292,
     "route": {
       "callsign": "OKPVN",
       "callsign_icao": null,
@@ -212546,6 +212508,82 @@
         "longitude": -2.27952,
         "municipality": "Manchester",
         "name": "Manchester Airport"
+      }
+    }
+  },
+  "CLX51K": {
+    "time": 1796750135.4511292,
+    "route": {
+      "callsign": "CLX51K",
+      "callsign_icao": "CLX51K",
+      "callsign_iata": "CV51K",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
+      }
+    }
+  },
+  "VLG4KA": {
+    "time": 1796750135.4511292,
+    "route": {
+      "callsign": "VLG4KA",
+      "callsign_icao": "VLG4KA",
+      "callsign_iata": "VY4KA",
+      "airline": {
+        "name": "Vueling Airlines",
+        "icao": "VLG",
+        "iata": "VY",
+        "country": "Spain",
+        "country_iso": "ES",
+        "callsign": "VUELING"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 12,
+        "iata_code": "BCN",
+        "icao_code": "LEBL",
+        "latitude": 41.2971,
+        "longitude": 2.07846,
+        "municipality": "Barcelona",
+        "name": "Josep Tarradellas Barcelona-El Prat Airport"
+      },
+      "destination": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 247,
+        "iata_code": "BLL",
+        "icao_code": "EKBI",
+        "latitude": 55.7403,
+        "longitude": 9.15178,
+        "municipality": "Billund",
+        "name": "Billund Airport"
       }
     }
   }
