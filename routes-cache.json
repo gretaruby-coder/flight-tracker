@@ -46525,7 +46525,7 @@
     }
   },
   "AAL70": {
-    "time": 1796274062.6607652,
+    "time": 1796709034.6925483,
     "route": {
       "callsign": "AAL70",
       "callsign_icao": "AAL70",
@@ -212702,6 +212702,82 @@
         "longitude": 1.72111,
         "municipality": "Ch\u00e2teauroux/D\u00e9ols",
         "name": "Ch\u00e2teauroux-D\u00e9ols \"Marcel Dassault\" Airport"
+      }
+    }
+  },
+  "UAL134": {
+    "time": 1796709034.6925483,
+    "route": {
+      "callsign": "UAL134",
+      "callsign_icao": "UAL134",
+      "callsign_iata": "UA134",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
+      }
+    }
+  },
+  "QTR3F": {
+    "time": 1796709034.6925483,
+    "route": {
+      "callsign": "QTR3F",
+      "callsign_icao": "QTR3F",
+      "callsign_iata": "QR3F",
+      "airline": {
+        "name": "Qatar Airways",
+        "icao": "QTR",
+        "iata": "QR",
+        "country": "Qatar",
+        "country_iso": "QA",
+        "callsign": "QATARI"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "QA",
+        "country_name": "Qatar",
+        "elevation": 13,
+        "iata_code": "DOH",
+        "icao_code": "OTHH",
+        "latitude": 25.27306,
+        "longitude": 51.60806,
+        "municipality": "Doha",
+        "name": "Hamad International Airport"
       }
     }
   }
