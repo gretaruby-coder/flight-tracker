@@ -5285,7 +5285,7 @@
     }
   },
   "SVA120": {
-    "time": 1796659528.3042774,
+    "time": 1796840440.083739,
     "route": {
       "callsign": "SVA120",
       "callsign_icao": "SVA120",
@@ -12705,7 +12705,7 @@
     }
   },
   "UAE70M": {
-    "time": 1796753139.802237,
+    "time": 1796840440.083739,
     "route": {
       "callsign": "UAE70M",
       "callsign_icao": "UAE70M",
@@ -13047,7 +13047,7 @@
     }
   },
   "BEL93B": {
-    "time": 1796668529.4457119,
+    "time": 1796840440.083739,
     "route": {
       "callsign": "BEL93B",
       "callsign_icao": "BEL93B",
@@ -13427,7 +13427,7 @@
     }
   },
   "BAW99": {
-    "time": 1796667040.981417,
+    "time": 1796840440.083739,
     "route": {
       "callsign": "BAW99",
       "callsign_icao": "BAW99",
@@ -152426,44 +152426,6 @@
       }
     }
   },
-  "SVA106": {
-    "time": 1796235342.3649824,
-    "route": {
-      "callsign": "SVA106",
-      "callsign_icao": "SVA106",
-      "callsign_iata": "SV106",
-      "airline": {
-        "name": "Saudi Arabian Airlines",
-        "icao": "SVA",
-        "iata": "SV",
-        "country": "Saudi Arabia",
-        "country_iso": "SA",
-        "callsign": "SAUDIA"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 83,
-        "iata_code": "LHR",
-        "icao_code": "EGLL",
-        "latitude": 51.4706,
-        "longitude": -0.46194,
-        "municipality": "London",
-        "name": "London Heathrow Airport"
-      },
-      "destination": {
-        "country_iso_name": "SA",
-        "country_name": "Saudi Arabia",
-        "elevation": 2049,
-        "iata_code": "RUH",
-        "icao_code": "OERK",
-        "latitude": 24.9576,
-        "longitude": 46.6988,
-        "municipality": "Riyadh",
-        "name": "King Khaled International Airport"
-      }
-    }
-  },
   "FDX2": {
     "time": 1796755535.891771,
     "route": {
@@ -153173,7 +153135,7 @@
     }
   },
   "EXS068J": {
-    "time": 1796244648.3083847,
+    "time": 1796840440.083739,
     "route": {
       "callsign": "EXS068J",
       "callsign_icao": "EXS068J",
@@ -213189,6 +213151,82 @@
         "longitude": 4.41635,
         "municipality": "N\u00eemes/Garons",
         "name": "N\u00eemes-Arles-Camargue Airport"
+      }
+    }
+  },
+  "RYR66BC": {
+    "time": 1796840440.083739,
+    "route": {
+      "callsign": "RYR66BC",
+      "callsign_icao": "RYR66BC",
+      "callsign_iata": "FR66BC",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 12,
+        "iata_code": "BCN",
+        "icao_code": "LEBL",
+        "latitude": 41.2971,
+        "longitude": 2.07846,
+        "municipality": "Barcelona",
+        "name": "Josep Tarradellas Barcelona-El Prat Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 13,
+        "iata_code": "FCO",
+        "icao_code": "LIRF",
+        "latitude": 41.80453,
+        "longitude": 12.252,
+        "municipality": "Rome",
+        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
+      }
+    }
+  },
+  "TUA424": {
+    "time": 1796840440.083739,
+    "route": {
+      "callsign": "TUA424",
+      "callsign_icao": "TUA424",
+      "callsign_iata": "T5424",
+      "airline": {
+        "name": "Turkmenistan Airlines",
+        "icao": "TUA",
+        "iata": "T5",
+        "country": "Turkmenistan",
+        "country_iso": "TM",
+        "callsign": "TURKMENISTAN"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "TM",
+        "country_name": "Turkmenistan",
+        "elevation": 692,
+        "iata_code": "ASB",
+        "icao_code": "UTAA",
+        "latitude": 37.9868,
+        "longitude": 58.361,
+        "municipality": "Ashgabat",
+        "name": "Ashgabat International Airport"
       }
     }
   }
