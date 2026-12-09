@@ -6722,7 +6722,7 @@
     }
   },
   "BAW480N": {
-    "time": 1796641840.3498557,
+    "time": 1796813436.190146,
     "route": {
       "callsign": "BAW480N",
       "callsign_icao": "BAW480N",
@@ -38071,7 +38071,7 @@
     }
   },
   "BAW17PA": {
-    "time": 1796641260.544811,
+    "time": 1796813436.190146,
     "route": {
       "callsign": "BAW17PA",
       "callsign_icao": "BAW17PA",
@@ -38900,7 +38900,7 @@
     }
   },
   "CES202": {
-    "time": 1796641260.544811,
+    "time": 1796813436.190146,
     "route": {
       "callsign": "CES202",
       "callsign_icao": "CES202",
@@ -51178,7 +51178,7 @@
     }
   },
   "SVA110": {
-    "time": 1796725527.0262682,
+    "time": 1796813436.190146,
     "route": {
       "callsign": "SVA110",
       "callsign_icao": "SVA110",
@@ -54318,7 +54318,7 @@
     }
   },
   "BAW665": {
-    "time": 1796723733.9555058,
+    "time": 1796813436.190146,
     "route": {
       "callsign": "BAW665",
       "callsign_icao": "BAW665",
@@ -63362,7 +63362,7 @@
     }
   },
   "AAL103": {
-    "time": 1796640932.860161,
+    "time": 1796813436.190146,
     "route": {
       "callsign": "AAL103",
       "callsign_icao": "AAL103",
@@ -116758,7 +116758,7 @@
     }
   },
   "KLM792": {
-    "time": 1796466927.2983334,
+    "time": 1796813436.190146,
     "route": {
       "callsign": "KLM792",
       "callsign_icao": "KLM792",
@@ -143867,44 +143867,6 @@
         "longitude": 7.62823,
         "municipality": "Strasbourg",
         "name": "Strasbourg Airport"
-      }
-    }
-  },
-  "BAW2816": {
-    "time": 1796208343.61165,
-    "route": {
-      "callsign": "BAW2816",
-      "callsign_icao": "BAW2816",
-      "callsign_iata": "BA2816",
-      "airline": {
-        "name": "British Airways",
-        "icao": "BAW",
-        "iata": "BA",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "SPEEDBIRD"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      },
-      "destination": {
-        "country_iso_name": "DZ",
-        "country_name": "Algeria",
-        "elevation": 82,
-        "iata_code": "ALG",
-        "icao_code": "DAAG",
-        "latitude": 36.691,
-        "longitude": 3.21541,
-        "municipality": "Algiers",
-        "name": "Houari Boumediene Airport"
       }
     }
   },
@@ -213313,6 +213275,75 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "OXF31": {
+    "time": 1796813436.190146,
+    "route": {
+      "callsign": "OXF31",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 270,
+        "iata_code": "OXF",
+        "icao_code": "EGTK",
+        "latitude": 51.8369,
+        "longitude": -1.32,
+        "municipality": "Kidlington",
+        "name": "Oxford (Kidlington) Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 270,
+        "iata_code": "OXF",
+        "icao_code": "EGTK",
+        "latitude": 51.8369,
+        "longitude": -1.32,
+        "municipality": "Kidlington",
+        "name": "Oxford (Kidlington) Airport"
+      }
+    }
+  },
+  "DAL46": {
+    "time": 1796813436.190146,
+    "route": {
+      "callsign": "DAL46",
+      "callsign_icao": "DAL46",
+      "callsign_iata": "DL46",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
       }
     }
   }
