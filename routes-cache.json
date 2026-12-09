@@ -5209,7 +5209,7 @@
     }
   },
   "KLM1010": {
-    "time": 1796660437.738902,
+    "time": 1796832937.0757537,
     "route": {
       "callsign": "KLM1010",
       "callsign_icao": "KLM1010",
@@ -13617,7 +13617,7 @@
     }
   },
   "BAW398": {
-    "time": 1796746235.5686116,
+    "time": 1796832937.0757537,
     "route": {
       "callsign": "BAW398",
       "callsign_icao": "BAW398",
@@ -37805,7 +37805,7 @@
     }
   },
   "BAW42DB": {
-    "time": 1796659259.931004,
+    "time": 1796832937.0757537,
     "route": {
       "callsign": "BAW42DB",
       "callsign_icao": "BAW42DB",
@@ -68340,7 +68340,7 @@
     }
   },
   "SWR8T": {
-    "time": 1796393129.0485222,
+    "time": 1796832937.0757537,
     "route": {
       "callsign": "SWR8T",
       "callsign_icao": "SWR8T",
@@ -100553,7 +100553,7 @@
     }
   },
   "LHX7H": {
-    "time": 1796660137.897433,
+    "time": 1796832937.0757537,
     "route": {
       "callsign": "LHX7H",
       "callsign_icao": "LHX7H",
@@ -105987,7 +105987,7 @@
     }
   },
   "EWG5BT": {
-    "time": 1796661049.5740159,
+    "time": 1796832937.0757537,
     "route": {
       "callsign": "EWG5BT",
       "callsign_icao": "EWG5BT",
@@ -145626,7 +145626,7 @@
     }
   },
   "WUK7665": {
-    "time": 1796314538.0523667,
+    "time": 1796832937.0757537,
     "route": {
       "callsign": "WUK7665",
       "callsign_icao": "WUK7665",
@@ -152271,44 +152271,6 @@
         "longitude": -84.4281,
         "municipality": "Atlanta",
         "name": "Hartsfield Jackson Atlanta International Airport"
-      }
-    }
-  },
-  "CLX13N": {
-    "time": 1796227844.792848,
-    "route": {
-      "callsign": "CLX13N",
-      "callsign_icao": "CLX13N",
-      "callsign_iata": "CV13N",
-      "airline": {
-        "name": "Cargolux",
-        "icao": "CLX",
-        "iata": "CV",
-        "country": "Luxembourg",
-        "country_iso": "LU",
-        "callsign": "CARGOLUX"
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 8,
-        "iata_code": "MIA",
-        "icao_code": "KMIA",
-        "latitude": 25.7932,
-        "longitude": -80.2906,
-        "municipality": "Miami",
-        "name": "Miami International Airport"
-      },
-      "destination": {
-        "country_iso_name": "LU",
-        "country_name": "Luxembourg",
-        "elevation": 1234,
-        "iata_code": "LUX",
-        "icao_code": "ELLX",
-        "latitude": 49.62333,
-        "longitude": 6.20444,
-        "municipality": "Luxembourg",
-        "name": "Luxembourg-Findel International Airport"
       }
     }
   },
@@ -213410,6 +213372,44 @@
         "longitude": 2.07846,
         "municipality": "Barcelona",
         "name": "Josep Tarradellas Barcelona-El Prat Airport"
+      }
+    }
+  },
+  "CLX12V": {
+    "time": 1796832937.0757537,
+    "route": {
+      "callsign": "CLX12V",
+      "callsign_icao": "CLX12V",
+      "callsign_iata": "CV12V",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 152,
+        "iata_code": "ANC",
+        "icao_code": "PANC",
+        "latitude": 61.1744,
+        "longitude": -149.996,
+        "municipality": "Anchorage",
+        "name": "Ted Stevens Anchorage International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
       }
     }
   }
