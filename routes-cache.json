@@ -19424,7 +19424,7 @@
     }
   },
   "BAW755": {
-    "time": 1796728836.0895827,
+    "time": 1796817331.5200582,
     "route": {
       "callsign": "BAW755",
       "callsign_icao": "BAW755",
@@ -26592,7 +26592,7 @@
     }
   },
   "BAW902N": {
-    "time": 1796645438.3888721,
+    "time": 1796817331.5200582,
     "route": {
       "callsign": "BAW902N",
       "callsign_icao": "BAW902N",
@@ -39405,7 +39405,7 @@
     }
   },
   "AUR605Y": {
-    "time": 1796730929.7957604,
+    "time": 1796817331.5200582,
     "route": {
       "callsign": "AUR605Y",
       "callsign_icao": "AUR605Y",
@@ -39519,7 +39519,7 @@
     }
   },
   "BAW2PD": {
-    "time": 1796643328.047184,
+    "time": 1796817331.5200582,
     "route": {
       "callsign": "BAW2PD",
       "callsign_icao": "BAW2PD",
@@ -40721,7 +40721,7 @@
     }
   },
   "TSC123": {
-    "time": 1796645438.3888721,
+    "time": 1796817331.5200582,
     "route": {
       "callsign": "TSC123",
       "callsign_icao": "TSC123",
@@ -64882,7 +64882,7 @@
     }
   },
   "BAW975R": {
-    "time": 1796726435.1961846,
+    "time": 1796817331.5200582,
     "route": {
       "callsign": "BAW975R",
       "callsign_icao": "BAW975R",
@@ -84020,7 +84020,7 @@
     }
   },
   "BAW945": {
-    "time": 1796644235.5741885,
+    "time": 1796817331.5200582,
     "route": {
       "callsign": "BAW945",
       "callsign_icao": "BAW945",
@@ -125984,37 +125984,6 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
-      }
-    }
-  },
-  "LJC2": {
-    "time": 1796212530.8392003,
-    "route": {
-      "callsign": "LJC2",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 270,
-        "iata_code": "OXF",
-        "icao_code": "EGTK",
-        "latitude": 51.8369,
-        "longitude": -1.32,
-        "municipality": "Kidlington",
-        "name": "Oxford (Kidlington) Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 270,
-        "iata_code": "OXF",
-        "icao_code": "EGTK",
-        "latitude": 51.8369,
-        "longitude": -1.32,
-        "municipality": "Kidlington",
-        "name": "Oxford (Kidlington) Airport"
       }
     }
   },
@@ -213351,6 +213320,75 @@
         "longitude": -1.23472,
         "municipality": "Basingstoke",
         "name": "Popham Airfield"
+      }
+    }
+  },
+  "AFR178": {
+    "time": 1796817331.5200582,
+    "route": {
+      "callsign": "AFR178",
+      "callsign_icao": "AFR178",
+      "callsign_iata": "AF178",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "MX",
+        "country_name": "Mexico",
+        "elevation": 7316,
+        "iata_code": "MEX",
+        "icao_code": "MMMX",
+        "latitude": 19.4363,
+        "longitude": -99.0721,
+        "municipality": "Mexico City",
+        "name": "Licenciado Benito Juarez International Airport"
+      }
+    }
+  },
+  "GNWFC": {
+    "time": 1796817331.5200582,
+    "route": {
+      "callsign": "GNWFC",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 159,
+        "iata_code": "HAW",
+        "icao_code": "EGFE",
+        "latitude": 51.8331,
+        "longitude": -4.96111,
+        "municipality": "Haverfordwest",
+        "name": "Haverfordwest Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 1,
+        "iata_code": null,
+        "icao_code": "EGCK",
+        "latitude": 53.10182,
+        "longitude": -4.33761,
+        "municipality": "Caernarfon",
+        "name": "Caernarfon Airport"
       }
     }
   }
