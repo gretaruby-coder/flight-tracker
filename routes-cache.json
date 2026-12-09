@@ -1506,7 +1506,7 @@
     }
   },
   "JBU20": {
-    "time": 1796733634.942503,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "JBU20",
       "callsign_icao": "JBU20",
@@ -36254,7 +36254,7 @@
     }
   },
   "BAW7LN": {
-    "time": 1796734527.7889946,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "BAW7LN",
       "callsign_icao": "BAW7LN",
@@ -40075,7 +40075,7 @@
     }
   },
   "ITY226": {
-    "time": 1796648130.5061197,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "ITY226",
       "callsign_icao": "ITY226",
@@ -41253,7 +41253,7 @@
     }
   },
   "MEA202": {
-    "time": 1796733329.1189766,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "MEA202",
       "callsign_icao": "MEA202",
@@ -49102,7 +49102,7 @@
     }
   },
   "BAW59Z": {
-    "time": 1796649636.893669,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "BAW59Z",
       "callsign_icao": "BAW59Z",
@@ -57814,7 +57814,7 @@
     }
   },
   "EZY64TP": {
-    "time": 1796659259.931004,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "EZY64TP",
       "callsign_icao": "EZY64TP",
@@ -67314,7 +67314,7 @@
     }
   },
   "NSZ4EV": {
-    "time": 1796648729.7971325,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "NSZ4EV",
       "callsign_icao": "NSZ4EV",
@@ -151950,7 +151950,7 @@
     }
   },
   "BAW2067": {
-    "time": 1796479527.172331,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "BAW2067",
       "callsign_icao": "BAW2067",
@@ -158937,7 +158937,7 @@
     }
   },
   "EZY85XF": {
-    "time": 1796297127.9656897,
+    "time": 1796821262.1769273,
     "route": {
       "callsign": "EZY85XF",
       "callsign_icao": "EZY85XF",
@@ -213527,6 +213527,82 @@
         "longitude": 4.48444,
         "municipality": "Brussels",
         "name": "Brussels Airport"
+      }
+    }
+  },
+  "HHN306": {
+    "time": 1796821262.1769273,
+    "route": {
+      "callsign": "HHN306",
+      "callsign_icao": "HHN306",
+      "callsign_iata": "HR306",
+      "airline": {
+        "name": "Hahn Air",
+        "icao": "HHN",
+        "iata": "HR",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "ROOSTER"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1276,
+        "iata_code": "STR",
+        "icao_code": "EDDS",
+        "latitude": 48.6899,
+        "longitude": 9.22196,
+        "municipality": "Stuttgart",
+        "name": "Stuttgart Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 12,
+        "iata_code": "NCE",
+        "icao_code": "LFMN",
+        "latitude": 43.6584,
+        "longitude": 7.21587,
+        "municipality": "Nice",
+        "name": "Nice-C\u00f4te d'Azur Airport"
+      }
+    }
+  },
+  "EFW8RA": {
+    "time": 1796821262.1769273,
+    "route": {
+      "callsign": "EFW8RA",
+      "callsign_icao": "EFW8RA",
+      "callsign_iata": "A08RA",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 239,
+        "iata_code": "VRN",
+        "icao_code": "LIPX",
+        "latitude": 45.3957,
+        "longitude": 10.8885,
+        "municipality": "Verona",
+        "name": "Verona Villafranca Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
