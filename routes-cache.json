@@ -10287,7 +10287,7 @@
     }
   },
   "SWR9AM": {
-    "time": 1796750726.3102016,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "SWR9AM",
       "callsign_icao": "SWR9AM",
@@ -12135,7 +12135,7 @@
     }
   },
   "KLC993": {
-    "time": 1796667337.3453386,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "KLC993",
       "callsign_icao": "KLC993",
@@ -12553,7 +12553,7 @@
     }
   },
   "KLM86N": {
-    "time": 1796667643.6160765,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "KLM86N",
       "callsign_icao": "KLM86N",
@@ -12781,7 +12781,7 @@
     }
   },
   "ETD1VT": {
-    "time": 1796751635.9100606,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "ETD1VT",
       "callsign_icao": "ETD1VT",
@@ -44013,7 +44013,7 @@
     }
   },
   "KLC70A": {
-    "time": 1796408726.937118,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "KLC70A",
       "callsign_icao": "KLC70A",
@@ -63552,7 +63552,7 @@
     }
   },
   "RYR8Z": {
-    "time": 1796668248.622782,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "RYR8Z",
       "callsign_icao": "RYR8Z",
@@ -74382,7 +74382,7 @@
     }
   },
   "AFR31BE": {
-    "time": 1796670328.5005345,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "AFR31BE",
       "callsign_icao": "AFR31BE",
@@ -87053,7 +87053,7 @@
     }
   },
   "RYR24BE": {
-    "time": 1796682928.4754686,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "RYR24BE",
       "callsign_icao": "RYR24BE",
@@ -97399,7 +97399,7 @@
     }
   },
   "RYR91RL": {
-    "time": 1796743236.781599,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "RYR91RL",
       "callsign_icao": "RYR91RL",
@@ -132911,7 +132911,7 @@
     }
   },
   "TVF10YA": {
-    "time": 1796578250.8441982,
+    "time": 1796839836.4563093,
     "route": {
       "callsign": "TVF10YA",
       "callsign_icao": "TVF10YA",
@@ -213113,6 +213113,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "SWR18P": {
+    "time": 1796839836.4563093,
+    "route": {
+      "callsign": "SWR18P",
+      "callsign_icao": "SWR18P",
+      "callsign_iata": "LX18P",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
+      }
+    }
+  },
+  "BOX725": {
+    "time": 1796839836.4563093,
+    "route": {
+      "callsign": "BOX725",
+      "callsign_icao": "BOX725",
+      "callsign_iata": "3S725",
+      "airline": {
+        "name": "AeroLogic",
+        "icao": "BOX",
+        "iata": "3S",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "GERMAN CARGO"
+      },
+      "origin": {
+        "country_iso_name": "BL",
+        "country_name": "Saint Barth\u00e9lem",
+        "elevation": 49,
+        "iata_code": "SBH",
+        "icao_code": "TFFJ",
+        "latitude": 17.9044,
+        "longitude": -62.8436,
+        "municipality": "Gustavia / Saint-Jean",
+        "name": "Saint Barth\u00e9lemy - R\u00e9my de Haenen Airport"
+      },
+      "destination": {
+        "country_iso_name": "GP",
+        "country_name": "Guadeloupe",
+        "elevation": 36,
+        "iata_code": "PTP",
+        "icao_code": "TFFR",
+        "latitude": 16.2653,
+        "longitude": -61.5318,
+        "municipality": "Pointe-\u00e0-Pitre",
+        "name": "Pointe-\u00e0-Pitre Le Raizet International  Airport"
       }
     }
   }
