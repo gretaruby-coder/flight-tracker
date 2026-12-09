@@ -23141,7 +23141,7 @@
     }
   },
   "BAW34": {
-    "time": 1796620537.3581274,
+    "time": 1796793926.2228649,
     "route": {
       "callsign": "BAW34",
       "callsign_icao": "BAW34",
@@ -24129,7 +24129,7 @@
     }
   },
   "BAW40F": {
-    "time": 1796623529.4190683,
+    "time": 1796793926.2228649,
     "route": {
       "callsign": "BAW40F",
       "callsign_icao": "BAW40F",
@@ -24623,7 +24623,7 @@
     }
   },
   "FDX48": {
-    "time": 1796624437.2325666,
+    "time": 1796793926.2228649,
     "route": {
       "callsign": "FDX48",
       "callsign_icao": "FDX48",
@@ -212812,6 +212812,44 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "AUA32X": {
+    "time": 1796793926.2228649,
+    "route": {
+      "callsign": "AUA32X",
+      "callsign_icao": "AUA32X",
+      "callsign_iata": "OS32X",
+      "airline": {
+        "name": "Austrian Airlines",
+        "icao": "AUA",
+        "iata": "OS",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "AUSTRIAN"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      },
+      "destination": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 600,
+        "iata_code": "VIE",
+        "icao_code": "LOWW",
+        "latitude": 48.1103,
+        "longitude": 16.5697,
+        "municipality": "Vienna",
+        "name": "Vienna International Airport"
       }
     }
   }
