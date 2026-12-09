@@ -23293,7 +23293,7 @@
     }
   },
   "CPA251": {
-    "time": 1796706634.2287712,
+    "time": 1796794249.3778932,
     "route": {
       "callsign": "CPA251",
       "callsign_icao": "CPA251",
@@ -23521,7 +23521,7 @@
     }
   },
   "DLH403": {
-    "time": 1796621450.8480437,
+    "time": 1796794249.3778932,
     "route": {
       "callsign": "DLH403",
       "callsign_icao": "DLH403",
@@ -45906,7 +45906,7 @@
     }
   },
   "BCS2696": {
-    "time": 1796707232.565779,
+    "time": 1796794249.3778932,
     "route": {
       "callsign": "BCS2696",
       "callsign_icao": "BCS2696",
@@ -212850,6 +212850,82 @@
         "longitude": 16.5697,
         "municipality": "Vienna",
         "name": "Vienna International Airport"
+      }
+    }
+  },
+  "AUA8K": {
+    "time": 1796794249.3778932,
+    "route": {
+      "callsign": "AUA8K",
+      "callsign_icao": "AUA8K",
+      "callsign_iata": "OS8K",
+      "airline": {
+        "name": "Austrian Airlines",
+        "icao": "AUA",
+        "iata": "OS",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "AUSTRIAN"
+      },
+      "origin": {
+        "country_iso_name": "XK",
+        "country_name": "Kosovo",
+        "elevation": 1789,
+        "iata_code": "PRN",
+        "icao_code": "BKPR",
+        "latitude": 42.5728,
+        "longitude": 21.0358,
+        "municipality": "Prishtina",
+        "name": "Pri\u0161tina Adem Jashari International Airport"
+      },
+      "destination": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 600,
+        "iata_code": "VIE",
+        "icao_code": "LOWW",
+        "latitude": 48.1103,
+        "longitude": 16.5697,
+        "municipality": "Vienna",
+        "name": "Vienna International Airport"
+      }
+    }
+  },
+  "THY6033": {
+    "time": 1796794249.3778932,
+    "route": {
+      "callsign": "THY6033",
+      "callsign_icao": "THY6033",
+      "callsign_iata": "TK6033",
+      "airline": {
+        "name": "Turkish Airlines",
+        "icao": "THY",
+        "iata": "TK",
+        "country": "Turkey",
+        "country_iso": "TR",
+        "callsign": "TURKAIR"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 325,
+        "iata_code": "IST",
+        "icao_code": "LTFM",
+        "latitude": 41.2613,
+        "longitude": 28.74195,
+        "municipality": "Arnavutk\u00f6y, Istanbul",
+        "name": "\u0130stanbul Airport"
+      },
+      "destination": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 179,
+        "iata_code": "HEL",
+        "icao_code": "EFHK",
+        "latitude": 60.3172,
+        "longitude": 24.9633,
+        "municipality": "Helsinki",
+        "name": "Helsinki Vantaa Airport"
       }
     }
   }
