@@ -3423,7 +3423,7 @@
     }
   },
   "SAS532": {
-    "time": 1796826039.3832066,
+    "time": 1796913053.7790027,
     "route": {
       "callsign": "SAS532",
       "callsign_icao": "SAS532",
@@ -5779,7 +5779,7 @@
     }
   },
   "AAL735": {
-    "time": 1796740837.0162983,
+    "time": 1796913053.7790027,
     "route": {
       "callsign": "AAL735",
       "callsign_icao": "AAL735",
@@ -43405,7 +43405,7 @@
     }
   },
   "BAW437Z": {
-    "time": 1796825737.3742635,
+    "time": 1796913053.7790027,
     "route": {
       "callsign": "BAW437Z",
       "callsign_icao": "BAW437Z",
@@ -90611,7 +90611,7 @@
     }
   },
   "RYR66BE": {
-    "time": 1796668529.4457119,
+    "time": 1796913053.7790027,
     "route": {
       "callsign": "RYR66BE",
       "callsign_icao": "RYR66BE",
@@ -99990,7 +99990,7 @@
     }
   },
   "EZY261P": {
-    "time": 1796657127.0319257,
+    "time": 1796913053.7790027,
     "route": {
       "callsign": "EZY261P",
       "callsign_icao": "EZY261P",
@@ -129612,7 +129612,7 @@
     }
   },
   "WZZ98SJ": {
-    "time": 1796568035.9895475,
+    "time": 1796913053.7790027,
     "route": {
       "callsign": "WZZ98SJ",
       "callsign_icao": "WZZ98SJ",
@@ -211483,6 +211483,151 @@
         "longitude": -4.43306,
         "municipality": "Paisley, Renfrewshire",
         "name": "Glasgow International Airport"
+      }
+    }
+  },
+  "FLJ63T": {
+    "time": 1796913053.7790027,
+    "route": {
+      "callsign": "FLJ63T",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 101,
+        "iata_code": "GLO",
+        "icao_code": "EGBJ",
+        "latitude": 51.8942,
+        "longitude": -2.16722,
+        "municipality": "Staverton",
+        "name": "Gloucestershire Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 353,
+        "iata_code": "LIN",
+        "icao_code": "LIML",
+        "latitude": 45.4451,
+        "longitude": 9.27674,
+        "municipality": "Milan",
+        "name": "Milano Linate Airport"
+      }
+    }
+  },
+  "LHX4EF": {
+    "time": 1796913053.7790027,
+    "route": {
+      "callsign": "LHX4EF",
+      "callsign_icao": "LHX4EF",
+      "callsign_iata": "VL4EF",
+      "airline": {
+        "name": "City Airlines",
+        "icao": "LHX",
+        "iata": "VL",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "EZS95PR": {
+    "time": 1796913053.7790027,
+    "route": {
+      "callsign": "EZS95PR",
+      "callsign_icao": "EZS95PR",
+      "callsign_iata": "DS95PR",
+      "airline": {
+        "name": "Easyjet Switzerland",
+        "icao": "EZS",
+        "iata": "DS",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "TOM538": {
+    "time": 1796913053.7790027,
+    "route": {
+      "callsign": "TOM538",
+      "callsign_icao": "TOM538",
+      "callsign_iata": "BY538",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 250,
+        "iata_code": "AGA",
+        "icao_code": "GMAD",
+        "latitude": 30.32248,
+        "longitude": -9.412,
+        "municipality": "Agadir (Temsia)",
+        "name": "Al Massira Airport"
       }
     }
   }
