@@ -3689,7 +3689,7 @@
     }
   },
   "AAL173": {
-    "time": 1796737836.2576418,
+    "time": 1796910638.3955796,
     "route": {
       "callsign": "AAL173",
       "callsign_icao": "AAL173",
@@ -49475,7 +49475,7 @@
     }
   },
   "BAW769": {
-    "time": 1796733634.942503,
+    "time": 1796910638.3955796,
     "route": {
       "callsign": "BAW769",
       "callsign_icao": "BAW769",
@@ -63704,7 +63704,7 @@
     }
   },
   "EZY87VB": {
-    "time": 1796819729.9318168,
+    "time": 1796910638.3955796,
     "route": {
       "callsign": "EZY87VB",
       "callsign_icao": "EZY87VB",
@@ -115207,7 +115207,7 @@
     }
   },
   "AIC42F": {
-    "time": 1796739035.7063816,
+    "time": 1796910638.3955796,
     "route": {
       "callsign": "AIC42F",
       "callsign_icao": "AIC42F",
@@ -211673,6 +211673,82 @@
         "longitude": -1.32,
         "municipality": "Kidlington",
         "name": "Oxford (Kidlington) Airport"
+      }
+    }
+  },
+  "EJU4639": {
+    "time": 1796910638.3955796,
+    "route": {
+      "callsign": "EJU4639",
+      "callsign_icao": "EJU4639",
+      "callsign_iata": "EC4639",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      }
+    }
+  },
+  "BAW39P": {
+    "time": 1796910638.3955796,
+    "route": {
+      "callsign": "BAW39P",
+      "callsign_icao": "BAW39P",
+      "callsign_iata": "BA39P",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 12,
+        "iata_code": "NCE",
+        "icao_code": "LFMN",
+        "latitude": 43.6584,
+        "longitude": 7.21587,
+        "municipality": "Nice",
+        "name": "Nice-C\u00f4te d'Azur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
