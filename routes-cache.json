@@ -3240,7 +3240,7 @@
     }
   },
   "EIN9AL": {
-    "time": 1796825130.8290272,
+    "time": 1796998537.0963876,
     "route": {
       "callsign": "EIN9AL",
       "callsign_icao": "EIN9AL",
@@ -3461,7 +3461,7 @@
     }
   },
   "BAW556Q": {
-    "time": 1796910043.135234,
+    "time": 1796998537.0963876,
     "route": {
       "callsign": "BAW556Q",
       "callsign_icao": "BAW556Q",
@@ -3765,7 +3765,7 @@
     }
   },
   "SAS52C": {
-    "time": 1796825438.8091848,
+    "time": 1796998537.0963876,
     "route": {
       "callsign": "SAS52C",
       "callsign_icao": "SAS52C",
@@ -70240,7 +70240,7 @@
     }
   },
   "VLG6SY": {
-    "time": 1796826039.3832066,
+    "time": 1796998537.0963876,
     "route": {
       "callsign": "VLG6SY",
       "callsign_icao": "VLG6SY",
@@ -84317,7 +84317,7 @@
     }
   },
   "EWG7XR": {
-    "time": 1796826654.0042655,
+    "time": 1796998537.0963876,
     "route": {
       "callsign": "EWG7XR",
       "callsign_icao": "EWG7XR",
@@ -119649,7 +119649,7 @@
     }
   },
   "EZY97GJ": {
-    "time": 1796911837.395415,
+    "time": 1796998537.0963876,
     "route": {
       "callsign": "EZY97GJ",
       "callsign_icao": "EZY97GJ",
@@ -196604,7 +196604,7 @@
     }
   },
   "EZY52MG": {
-    "time": 1796837728.310501,
+    "time": 1796998537.0963876,
     "route": {
       "callsign": "EZY52MG",
       "callsign_icao": "EZY52MG",
@@ -209592,6 +209592,82 @@
         "longitude": 2.73881,
         "municipality": "Palma De Mallorca",
         "name": "Palma de Mallorca Airport"
+      }
+    }
+  },
+  "BOX445": {
+    "time": 1796998537.0963876,
+    "route": {
+      "callsign": "BOX445",
+      "callsign_icao": "BOX445",
+      "callsign_iata": "3S445",
+      "airline": {
+        "name": "AeroLogic",
+        "icao": "BOX",
+        "iata": "3S",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "GERMAN CARGO"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "UAL85": {
+    "time": 1796998537.0963876,
+    "route": {
+      "callsign": "UAL85",
+      "callsign_icao": "UAL85",
+      "callsign_iata": "UA85",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
       }
     }
   }
