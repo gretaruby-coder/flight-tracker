@@ -1544,7 +1544,7 @@
     }
   },
   "TAP52TP": {
-    "time": 1796905527.80316,
+    "time": 1796992253.5714822,
     "route": {
       "callsign": "TAP52TP",
       "callsign_icao": "TAP52TP",
@@ -6653,7 +6653,7 @@
     }
   },
   "SHT9B": {
-    "time": 1796817666.073762,
+    "time": 1796992253.5714822,
     "route": {
       "callsign": "SHT9B",
       "callsign_icao": null,
@@ -38071,7 +38071,7 @@
     }
   },
   "AAL136": {
-    "time": 1796905852.4380398,
+    "time": 1796992253.5714822,
     "route": {
       "callsign": "AAL136",
       "callsign_icao": "AAL136",
@@ -38824,7 +38824,7 @@
     }
   },
   "EIN159": {
-    "time": 1796819128.9279552,
+    "time": 1796992253.5714822,
     "route": {
       "callsign": "EIN159",
       "callsign_icao": "EIN159",
@@ -39128,7 +39128,7 @@
     }
   },
   "LHX2H": {
-    "time": 1796820035.9442008,
+    "time": 1796992253.5714822,
     "route": {
       "callsign": "LHX2H",
       "callsign_icao": "LHX2H",
@@ -83373,44 +83373,6 @@
       }
     }
   },
-  "UAL53": {
-    "time": 1796387451.21546,
-    "route": {
-      "callsign": "UAL53",
-      "callsign_icao": "UAL53",
-      "callsign_iata": "UA53",
-      "airline": {
-        "name": "United Airlines",
-        "icao": "UAL",
-        "iata": "UA",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "UNITED"
-      },
-      "origin": {
-        "country_iso_name": "CH",
-        "country_name": "Switzerland",
-        "elevation": 1417,
-        "iata_code": "ZRH",
-        "icao_code": "LSZH",
-        "latitude": 47.45806,
-        "longitude": 8.54806,
-        "municipality": "Zurich",
-        "name": "Z\u00fcrich Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 312,
-        "iata_code": "IAD",
-        "icao_code": "KIAD",
-        "latitude": 38.9445,
-        "longitude": -77.4558,
-        "municipality": "Washington",
-        "name": "Washington Dulles International Airport"
-      }
-    }
-  },
   "KLM1078": {
     "time": 1796988927.8231518,
     "route": {
@@ -104512,7 +104474,7 @@
     }
   },
   "RUK68CK": {
-    "time": 1796770525.405786,
+    "time": 1796992253.5714822,
     "route": {
       "callsign": "RUK68CK",
       "callsign_icao": "RUK68CK",
@@ -210580,6 +210542,44 @@
         "longitude": -1.03194,
         "municipality": "Leicester",
         "name": "Leicester Airport"
+      }
+    }
+  },
+  "UAL195": {
+    "time": 1796992253.5714822,
+    "route": {
+      "callsign": "UAL195",
+      "callsign_icao": "UAL195",
+      "callsign_iata": "UA195",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1487,
+        "iata_code": "MUC",
+        "icao_code": "EDDM",
+        "latitude": 48.3538,
+        "longitude": 11.7861,
+        "municipality": "Munich",
+        "name": "Munich Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "SFO",
+        "icao_code": "KSFO",
+        "latitude": 37.619,
+        "longitude": -122.375,
+        "municipality": "San Francisco",
+        "name": "San Francisco International Airport"
       }
     }
   }
