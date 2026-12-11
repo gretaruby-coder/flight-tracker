@@ -2335,7 +2335,7 @@
     }
   },
   "SWR29K": {
-    "time": 1796823328.4331188,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "SWR29K",
       "callsign_icao": "SWR29K",
@@ -4829,7 +4829,7 @@
     }
   },
   "EIN164": {
-    "time": 1796908236.9121099,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "EIN164",
       "callsign_icao": "EIN164",
@@ -38482,7 +38482,7 @@
     }
   },
   "KLM767": {
-    "time": 1796825130.8290272,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "KLM767",
       "callsign_icao": "KLM767",
@@ -41367,7 +41367,7 @@
     }
   },
   "ICE451": {
-    "time": 1796905527.80316,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "ICE451",
       "callsign_icao": "ICE451",
@@ -46563,7 +46563,7 @@
     }
   },
   "BAW758": {
-    "time": 1796820635.865776,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "BAW758",
       "callsign_icao": "BAW758",
@@ -53748,7 +53748,7 @@
     }
   },
   "BAW696": {
-    "time": 1796908236.9121099,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "BAW696",
       "callsign_icao": "BAW696",
@@ -69936,7 +69936,7 @@
     }
   },
   "RYR36LM": {
-    "time": 1796566542.0024521,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "RYR36LM",
       "callsign_icao": "RYR36LM",
@@ -139108,7 +139108,7 @@
     }
   },
   "EXS81FY": {
-    "time": 1796649034.8445108,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "EXS81FY",
       "callsign_icao": "EXS81FY",
@@ -139626,7 +139626,7 @@
     }
   },
   "EXS42CK": {
-    "time": 1796658035.9541967,
+    "time": 1796994937.520213,
     "route": {
       "callsign": "EXS42CK",
       "callsign_icao": "EXS42CK",
@@ -210041,6 +210041,82 @@
         "longitude": -1.74803,
         "municipality": "Birmingham",
         "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "EWG6NU": {
+    "time": 1796994937.520213,
+    "route": {
+      "callsign": "EWG6NU",
+      "callsign_icao": "EWG6NU",
+      "callsign_iata": "EW6NU",
+      "airline": {
+        "name": "Eurowings",
+        "icao": "EWG",
+        "iata": "EW",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "EUROWINGS"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 147,
+        "iata_code": "DUS",
+        "icao_code": "EDDL",
+        "latitude": 51.2895,
+        "longitude": 6.76678,
+        "municipality": "D\u00fcsseldorf",
+        "name": "D\u00fcsseldorf Airport"
+      },
+      "destination": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      }
+    }
+  },
+  "ACA7297": {
+    "time": 1796994937.520213,
+    "route": {
+      "callsign": "ACA7297",
+      "callsign_icao": "ACA7297",
+      "callsign_iata": "AC7297",
+      "airline": {
+        "name": "Air Canada",
+        "icao": "ACA",
+        "iata": "AC",
+        "country": "Canada",
+        "country_iso": "CA",
+        "callsign": "AIR CANADA"
+      },
+      "origin": {
+        "country_iso_name": "MX",
+        "country_name": "Mexico",
+        "elevation": 5016,
+        "iata_code": "GDL",
+        "icao_code": "MMGL",
+        "latitude": 20.5218,
+        "longitude": -103.311,
+        "municipality": "Guadalajara",
+        "name": "Don Miguel Hidalgo Y Costilla International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 569,
+        "iata_code": "YYZ",
+        "icao_code": "CYYZ",
+        "latitude": 43.6772,
+        "longitude": -79.6306,
+        "municipality": "Toronto",
+        "name": "Lester B. Pearson International Airport"
       }
     }
   }
