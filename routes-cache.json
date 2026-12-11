@@ -4601,7 +4601,7 @@
     }
   },
   "DAH2056": {
-    "time": 1796822136.5475228,
+    "time": 1797000037.7787623,
     "route": {
       "callsign": "DAH2056",
       "callsign_icao": "DAH2056",
@@ -5779,7 +5779,7 @@
     }
   },
   "AAL735": {
-    "time": 1796913053.7790027,
+    "time": 1797000037.7787623,
     "route": {
       "callsign": "AAL735",
       "callsign_icao": "AAL735",
@@ -9489,7 +9489,7 @@
     }
   },
   "BAW22B": {
-    "time": 1796912139.6116354,
+    "time": 1797000037.7787623,
     "route": {
       "callsign": "BAW22B",
       "callsign_icao": "BAW22B",
@@ -41443,7 +41443,7 @@
     }
   },
   "VIR208": {
-    "time": 1796827837.00569,
+    "time": 1797000037.7787623,
     "route": {
       "callsign": "VIR208",
       "callsign_icao": "VIR208",
@@ -42500,7 +42500,7 @@
     }
   },
   "ANA215": {
-    "time": 1796911263.2818215,
+    "time": 1797000037.7787623,
     "route": {
       "callsign": "ANA215",
       "callsign_icao": "ANA215",
@@ -66174,7 +66174,7 @@
     }
   },
   "BAW593": {
-    "time": 1796910336.7651439,
+    "time": 1797000037.7787623,
     "route": {
       "callsign": "BAW593",
       "callsign_icao": "BAW593",
@@ -89136,7 +89136,7 @@
     }
   },
   "BAW740H": {
-    "time": 1796826929.1193838,
+    "time": 1797000037.7787623,
     "route": {
       "callsign": "BAW740H",
       "callsign_icao": "BAW740H",
@@ -111452,7 +111452,7 @@
     }
   },
   "MSR770": {
-    "time": 1796910930.0947862,
+    "time": 1797000037.7787623,
     "route": {
       "callsign": "MSR770",
       "callsign_icao": "MSR770",
@@ -153615,44 +153615,6 @@
         "longitude": -16.7745,
         "municipality": "Funchal",
         "name": "Madeira International Airport Cristiano Ronaldo"
-      }
-    }
-  },
-  "LGL4734": {
-    "time": 1796395235.7854638,
-    "route": {
-      "callsign": "LGL4734",
-      "callsign_icao": "LGL4734",
-      "callsign_iata": "LG4734",
-      "airline": {
-        "name": "Luxair",
-        "icao": "LGL",
-        "iata": "LG",
-        "country": "Luxembourg",
-        "country_iso": "LU",
-        "callsign": "LUXAIR"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 135,
-        "iata_code": "EDI",
-        "icao_code": "EGPH",
-        "latitude": 55.95015,
-        "longitude": -3.37229,
-        "municipality": "Edinburgh",
-        "name": "Edinburgh Airport"
-      },
-      "destination": {
-        "country_iso_name": "LU",
-        "country_name": "Luxembourg",
-        "elevation": 1234,
-        "iata_code": "LUX",
-        "icao_code": "ELLX",
-        "latitude": 49.62333,
-        "longitude": 6.20444,
-        "municipality": "Luxembourg",
-        "name": "Luxembourg-Findel International Airport"
       }
     }
   },
@@ -209326,6 +209288,75 @@
         "longitude": 29.3092,
         "municipality": "Pendik, Istanbul",
         "name": "Istanbul Sabiha G\u00f6k\u00e7en International Airport"
+      }
+    }
+  },
+  "PJZ600": {
+    "time": 1797000037.7787623,
+    "route": {
+      "callsign": "PJZ600",
+      "callsign_icao": "PJZ600",
+      "callsign_iata": "0J600",
+      "airline": {
+        "name": "Premium Jet",
+        "icao": "PJZ",
+        "iata": "0J",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "PRIMEJET"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 9,
+        "iata_code": "TEB",
+        "icao_code": "KTEB",
+        "latitude": 40.8501,
+        "longitude": -74.0608,
+        "municipality": "Teterboro",
+        "name": "Teterboro Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      }
+    }
+  },
+  "FRF501": {
+    "time": 1797000037.7787623,
+    "route": {
+      "callsign": "FRF501",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 157,
+        "iata_code": "BER",
+        "icao_code": "EDDB",
+        "latitude": 52.35139,
+        "longitude": 13.49389,
+        "municipality": "Berlin",
+        "name": "Berlin Brandenburg Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
       }
     }
   }
