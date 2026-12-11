@@ -722,7 +722,7 @@
     }
   },
   "BAW308": {
-    "time": 1796818241.5270016,
+    "time": 1796991037.9986823,
     "route": {
       "callsign": "BAW308",
       "callsign_icao": "BAW308",
@@ -1848,7 +1848,7 @@
     }
   },
   "AAL733": {
-    "time": 1796819128.9279552,
+    "time": 1796991037.9986823,
     "route": {
       "callsign": "AAL733",
       "callsign_icao": "AAL733",
@@ -2297,7 +2297,7 @@
     }
   },
   "AAL78": {
-    "time": 1796902261.5085883,
+    "time": 1796991037.9986823,
     "route": {
       "callsign": "AAL78",
       "callsign_icao": "AAL78",
@@ -27870,7 +27870,7 @@
     }
   },
   "BAW339": {
-    "time": 1796473853.6047683,
+    "time": 1796991037.9986823,
     "route": {
       "callsign": "BAW339",
       "callsign_icao": "BAW339",
@@ -89820,7 +89820,7 @@
     }
   },
   "RYR354G": {
-    "time": 1796587834.8801696,
+    "time": 1796991037.9986823,
     "route": {
       "callsign": "RYR354G",
       "callsign_icao": "RYR354G",
@@ -153687,44 +153687,6 @@
       }
     }
   },
-  "TFL361": {
-    "time": 1796386235.2397628,
-    "route": {
-      "callsign": "TFL361",
-      "callsign_icao": "TFL361",
-      "callsign_iata": "OR361",
-      "airline": {
-        "name": "Arkefly",
-        "icao": "TFL",
-        "iata": "OR",
-        "country": "Netherlands",
-        "country_iso": "NL",
-        "callsign": "ARKEFLY"
-      },
-      "origin": {
-        "country_iso_name": "AW",
-        "country_name": "Aruba",
-        "elevation": 60,
-        "iata_code": "AUA",
-        "icao_code": "TNCA",
-        "latitude": 12.5014,
-        "longitude": -70.0152,
-        "municipality": "Oranjestad",
-        "name": "Queen Beatrix International Airport"
-      },
-      "destination": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      }
-    }
-  },
   "SVA061": {
     "time": 1796732437.0656707,
     "route": {
@@ -210739,6 +210701,44 @@
         "longitude": -1.18222,
         "municipality": "Sandown",
         "name": "Isle of Wight / Sandown Airport"
+      }
+    }
+  },
+  "CFG016": {
+    "time": 1796991037.9986823,
+    "route": {
+      "callsign": "CFG16",
+      "callsign_icao": "CFG16",
+      "callsign_iata": "DE16",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 177,
+        "iata_code": "AYT",
+        "icao_code": "LTAI",
+        "latitude": 36.8987,
+        "longitude": 30.8005,
+        "municipality": "Antalya",
+        "name": "Antalya International Airport"
       }
     }
   }
