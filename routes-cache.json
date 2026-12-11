@@ -7558,7 +7558,7 @@
     }
   },
   "EFW3XB": {
-    "time": 1796936462.922825,
+    "time": 1797024654.020465,
     "route": {
       "callsign": "EFW3XB",
       "callsign_icao": "EFW3XB",
@@ -19272,7 +19272,7 @@
     }
   },
   "SAS1501": {
-    "time": 1796937340.771348,
+    "time": 1797024654.020465,
     "route": {
       "callsign": "SAS1501",
       "callsign_icao": "SAS1501",
@@ -19462,7 +19462,7 @@
     }
   },
   "SWR24C": {
-    "time": 1796937639.526978,
+    "time": 1797024654.020465,
     "route": {
       "callsign": "SWR24C",
       "callsign_icao": "SWR24C",
@@ -50076,7 +50076,7 @@
     }
   },
   "EFW8CQ": {
-    "time": 1796854840.4604993,
+    "time": 1797024654.020465,
     "route": {
       "callsign": "EFW8CQ",
       "callsign_icao": "EFW8CQ",
@@ -77726,7 +77726,7 @@
     }
   },
   "BAW19EW": {
-    "time": 1796934928.5504758,
+    "time": 1797024654.020465,
     "route": {
       "callsign": "BAW19EW",
       "callsign_icao": "BAW19EW",
@@ -78144,7 +78144,7 @@
     }
   },
   "BAW404": {
-    "time": 1796937039.9284482,
+    "time": 1797024654.020465,
     "route": {
       "callsign": "BAW404",
       "callsign_icao": "BAW404",
@@ -100636,7 +100636,7 @@
     }
   },
   "LHX2483": {
-    "time": 1796936737.3282478,
+    "time": 1797024654.020465,
     "route": {
       "callsign": "LHX2483",
       "callsign_icao": "LHX2483",
@@ -100750,7 +100750,7 @@
     }
   },
   "WMT9723": {
-    "time": 1796849433.753338,
+    "time": 1797024654.020465,
     "route": {
       "callsign": "WMT9723",
       "callsign_icao": "WMT9723",
@@ -144834,44 +144834,6 @@
         "longitude": 5.44322,
         "municipality": "Li\u00e8ge",
         "name": "Li\u00e8ge Airport"
-      }
-    }
-  },
-  "WUK457": {
-    "time": 1796419850.406727,
-    "route": {
-      "callsign": "WUK457",
-      "callsign_icao": "WUK457",
-      "callsign_iata": "W9457",
-      "airline": {
-        "name": "Wizz Air UK",
-        "icao": "WUK",
-        "iata": "W9",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "AL",
-        "country_name": "Albania",
-        "elevation": 126,
-        "iata_code": "TIA",
-        "icao_code": "LATI",
-        "latitude": 41.4147,
-        "longitude": 19.7206,
-        "municipality": "Tirana",
-        "name": "Tirana International Airport Mother Teresa"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
       }
     }
   },
@@ -209166,6 +209128,82 @@
         "longitude": -4.43306,
         "municipality": "Paisley, Renfrewshire",
         "name": "Glasgow International Airport"
+      }
+    }
+  },
+  "RYR8DF": {
+    "time": 1797024654.020465,
+    "route": {
+      "callsign": "RYR8DF",
+      "callsign_icao": "RYR8DF",
+      "callsign_iata": "FR8DF",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 506,
+        "iata_code": "GOT",
+        "icao_code": "ESGG",
+        "latitude": 57.6628,
+        "longitude": 12.2798,
+        "municipality": "Gothenburg",
+        "name": "Gothenburg-Landvetter Airport"
+      },
+      "destination": {
+        "country_iso_name": "BA",
+        "country_name": "Bosnia and Herzegovina",
+        "elevation": 400,
+        "iata_code": "BNX",
+        "icao_code": "LQBK",
+        "latitude": 44.9414,
+        "longitude": 17.2975,
+        "municipality": "Banja Luka",
+        "name": "Banja Luka International Airport"
+      }
+    }
+  },
+  "RYR14CW": {
+    "time": 1797024654.020465,
+    "route": {
+      "callsign": "RYR14CW",
+      "callsign_icao": "RYR14CW",
+      "callsign_iata": "FR14CW",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
       }
     }
   }
