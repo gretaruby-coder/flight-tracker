@@ -2639,7 +2639,7 @@
     }
   },
   "SHT3P": {
-    "time": 1796895637.1011226,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "SHT3P",
       "callsign_icao": null,
@@ -7558,7 +7558,7 @@
     }
   },
   "IBE07AA": {
-    "time": 1796897437.030971,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "IBE07AA",
       "callsign_icao": "IBE07AA",
@@ -32720,7 +32720,7 @@
     }
   },
   "BAW879": {
-    "time": 1796811927.4853694,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "BAW879",
       "callsign_icao": "BAW879",
@@ -35000,7 +35000,7 @@
     }
   },
   "SIA305": {
-    "time": 1796897132.6408145,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "SIA305",
       "callsign_icao": "SIA305",
@@ -50722,7 +50722,7 @@
     }
   },
   "VIR359": {
-    "time": 1796897132.6408145,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "VIR359",
       "callsign_icao": "VIR359",
@@ -53140,7 +53140,7 @@
     }
   },
   "KLM787": {
-    "time": 1796819449.986102,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "KLM787",
       "callsign_icao": "KLM787",
@@ -58764,7 +58764,7 @@
     }
   },
   "EZY359Z": {
-    "time": 1796719838.1081924,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "EZY359Z",
       "callsign_icao": "EZY359Z",
@@ -82804,7 +82804,7 @@
     }
   },
   "ACA833": {
-    "time": 1796896527.8487167,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "ACA833",
       "callsign_icao": "ACA833",
@@ -118698,44 +118698,6 @@
       }
     }
   },
-  "TFL393": {
-    "time": 1796379336.7450726,
-    "route": {
-      "callsign": "TFL393",
-      "callsign_icao": "TFL393",
-      "callsign_iata": "OR393",
-      "airline": {
-        "name": "Arkefly",
-        "icao": "TFL",
-        "iata": "OR",
-        "country": "Netherlands",
-        "country_iso": "NL",
-        "callsign": "ARKEFLY"
-      },
-      "origin": {
-        "country_iso_name": "CW",
-        "country_name": "Cura\u00e7ao",
-        "elevation": 29,
-        "iata_code": "CUR",
-        "icao_code": "TNCC",
-        "latitude": 12.1889,
-        "longitude": -68.9598,
-        "municipality": "Willemstad",
-        "name": "Hato International Airport"
-      },
-      "destination": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      }
-    }
-  },
   "LHX2516": {
     "time": 1796547660.0308967,
     "route": {
@@ -126790,7 +126752,7 @@
     }
   },
   "OCN81": {
-    "time": 1796379926.1085289,
+    "time": 1796984143.6398427,
     "route": {
       "callsign": "OCN81",
       "callsign_icao": "OCN81",
@@ -211420,6 +211382,75 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "EXS16KR": {
+    "time": 1796984143.6398427,
+    "route": {
+      "callsign": "EXS16KR",
+      "callsign_icao": "EXS16KR",
+      "callsign_iata": "LS16KR",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      },
+      "destination": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 866,
+        "iata_code": "KAO",
+        "icao_code": "EFKS",
+        "latitude": 65.9876,
+        "longitude": 29.2394,
+        "municipality": "Kuusamo",
+        "name": "Kuusamo Airport"
+      }
+    }
+  },
+  "GTIPR": {
+    "time": 1796984143.6398427,
+    "route": {
+      "callsign": "GTIPR",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 24,
+        "iata_code": null,
+        "icao_code": "EGLD",
+        "latitude": 51.5883,
+        "longitude": -0.51306,
+        "municipality": "Gerrards Cross",
+        "name": "Denham Aerodrome"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 24,
+        "iata_code": null,
+        "icao_code": "EGLD",
+        "latitude": 51.5883,
+        "longitude": -0.51306,
+        "municipality": "Gerrards Cross",
+        "name": "Denham Aerodrome"
       }
     }
   }
