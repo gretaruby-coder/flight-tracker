@@ -4069,7 +4069,7 @@
     }
   },
   "ACA865": {
-    "time": 1796822436.545683,
+    "time": 1796996128.5002801,
     "route": {
       "callsign": "ACA865",
       "callsign_icao": "ACA865",
@@ -5551,7 +5551,7 @@
     }
   },
   "BAW82P": {
-    "time": 1796822731.9576988,
+    "time": 1796996128.5002801,
     "route": {
       "callsign": "BAW82P",
       "callsign_icao": "BAW82P",
@@ -12477,7 +12477,7 @@
     }
   },
   "BAW867": {
-    "time": 1796824862.0051825,
+    "time": 1796996128.5002801,
     "route": {
       "callsign": "BAW867",
       "callsign_icao": "BAW867",
@@ -20298,7 +20298,7 @@
     }
   },
   "BAW423": {
-    "time": 1796825130.8290272,
+    "time": 1796996128.5002801,
     "route": {
       "callsign": "BAW423",
       "callsign_icao": "BAW423",
@@ -40189,7 +40189,7 @@
     }
   },
   "NOZ81R": {
-    "time": 1796822731.9576988,
+    "time": 1796996128.5002801,
     "route": {
       "callsign": "NOZ81R",
       "callsign_icao": "NOZ81R",
@@ -42759,7 +42759,7 @@
     }
   },
   "BAW47C": {
-    "time": 1796822731.9576988,
+    "time": 1796996128.5002801,
     "route": {
       "callsign": "BAW47C",
       "callsign_icao": "BAW47C",
@@ -67504,7 +67504,7 @@
     }
   },
   "RUK3EV": {
-    "time": 1796850059.3390539,
+    "time": 1796996128.5002801,
     "route": {
       "callsign": "RUK3EV",
       "callsign_icao": "RUK3EV",
@@ -126917,44 +126917,6 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
-      }
-    }
-  },
-  "WUK7KL": {
-    "time": 1796391328.0612316,
-    "route": {
-      "callsign": "WUK7KL",
-      "callsign_icao": "WUK7KL",
-      "callsign_iata": "W97KL",
-      "airline": {
-        "name": "Wizz Air UK",
-        "icao": "WUK",
-        "iata": "W9",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 526,
-        "iata_code": "LTN",
-        "icao_code": "EGGW",
-        "latitude": 51.8747,
-        "longitude": -0.36833,
-        "municipality": "London",
-        "name": "London Luton Airport"
-      },
-      "destination": {
-        "country_iso_name": "EG",
-        "country_name": "Egypt",
-        "elevation": 32,
-        "iata_code": "HRG",
-        "icao_code": "HEGN",
-        "latitude": 27.18033,
-        "longitude": 33.80729,
-        "municipality": "Hurghada",
-        "name": "Hurghada International Airport"
       }
     }
   },
@@ -210110,6 +210072,82 @@
         "longitude": 98.3169,
         "municipality": "Phuket",
         "name": "Phuket International Airport"
+      }
+    }
+  },
+  "NGN7120": {
+    "time": 1796996128.5002801,
+    "route": {
+      "callsign": "NGN7120",
+      "callsign_icao": "NGN7120",
+      "callsign_iata": "7120",
+      "airline": {
+        "name": "LEAV Aviation",
+        "icao": "NGN",
+        "iata": null,
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "YODA"
+      },
+      "origin": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 1411,
+        "iata_code": "SZG",
+        "icao_code": "LOWS",
+        "latitude": 47.7933,
+        "longitude": 13.0043,
+        "municipality": "Salzburg",
+        "name": "Salzburg Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 1998,
+        "iata_code": "MAD",
+        "icao_code": "LEMD",
+        "latitude": 40.47193,
+        "longitude": -3.56264,
+        "municipality": "Madrid",
+        "name": "Adolfo Su\u00e1rez Madrid\u2013Barajas Airport"
+      }
+    }
+  },
+  "RYR69PU": {
+    "time": 1796996128.5002801,
+    "route": {
+      "callsign": "RYR69PU",
+      "callsign_icao": "RYR69PU",
+      "callsign_iata": "FR69PU",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "HU",
+        "country_name": "Hungary",
+        "elevation": 495,
+        "iata_code": "BUD",
+        "icao_code": "LHBP",
+        "latitude": 47.42976,
+        "longitude": 19.26109,
+        "municipality": "Budapest",
+        "name": "Budapest Liszt Ferenc International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 46,
+        "iata_code": "SNN",
+        "icao_code": "EINN",
+        "latitude": 52.702,
+        "longitude": -8.92482,
+        "municipality": "Shannon",
+        "name": "Shannon Airport"
       }
     }
   }
