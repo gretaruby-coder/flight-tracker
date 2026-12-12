@@ -5589,7 +5589,7 @@
     }
   },
   "TAP764": {
-    "time": 1796915739.6958904,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "TAP764",
       "callsign_icao": "TAP764",
@@ -8052,7 +8052,7 @@
     }
   },
   "BAW5E": {
-    "time": 1797002729.101514,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "BAW5E",
       "callsign_icao": "BAW5E",
@@ -39215,7 +39215,7 @@
     }
   },
   "BAW74E": {
-    "time": 1797002438.5120208,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "BAW74E",
       "callsign_icao": "BAW74E",
@@ -66934,7 +66934,7 @@
     }
   },
   "BAW595": {
-    "time": 1796918464.9514103,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "BAW595",
       "callsign_icao": "BAW595",
@@ -78859,7 +78859,7 @@
     }
   },
   "EZY52NA": {
-    "time": 1796935838.5194063,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "EZY52NA",
       "callsign_icao": "EZY52NA",
@@ -87471,7 +87471,7 @@
     }
   },
   "EZY12WZ": {
-    "time": 1796745927.3458889,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "EZY12WZ",
       "callsign_icao": "EZY12WZ",
@@ -108267,7 +108267,7 @@
     }
   },
   "WUK26PR": {
-    "time": 1796916929.6614234,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "WUK26PR",
       "callsign_icao": "WUK26PR",
@@ -114067,7 +114067,7 @@
     }
   },
   "EZY16NL": {
-    "time": 1796735736.692073,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "EZY16NL",
       "callsign_icao": "EZY16NL",
@@ -116692,7 +116692,7 @@
     }
   },
   "EFW221B": {
-    "time": 1796753736.5929744,
+    "time": 1797089726.8165789,
     "route": {
       "callsign": "EFW221B",
       "callsign_icao": "EFW221B",
@@ -211415,6 +211415,120 @@
         "longitude": 34.8867,
         "municipality": "Tel Aviv",
         "name": "Ben Gurion International Airport"
+      }
+    }
+  },
+  "CLX51B": {
+    "time": 1797089726.8165789,
+    "route": {
+      "callsign": "CLX51B",
+      "callsign_icao": "CLX51B",
+      "callsign_iata": "CV51B",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
+      }
+    }
+  },
+  "TUA428": {
+    "time": 1797089726.8165789,
+    "route": {
+      "callsign": "TUA428",
+      "callsign_icao": "TUA428",
+      "callsign_iata": "T5428",
+      "airline": {
+        "name": "Turkmenistan Airlines",
+        "icao": "TUA",
+        "iata": "T5",
+        "country": "Turkmenistan",
+        "country_iso": "TM",
+        "callsign": "TURKMENISTAN"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "TM",
+        "country_name": "Turkmenistan",
+        "elevation": 692,
+        "iata_code": "ASB",
+        "icao_code": "UTAA",
+        "latitude": 37.9868,
+        "longitude": 58.361,
+        "municipality": "Ashgabat",
+        "name": "Ashgabat International Airport"
+      }
+    }
+  },
+  "KAC107": {
+    "time": 1797089726.8165789,
+    "route": {
+      "callsign": "KAC107",
+      "callsign_icao": "KAC107",
+      "callsign_iata": "KU107",
+      "airline": {
+        "name": "Kuwait Airways",
+        "icao": "KAC",
+        "iata": "KU",
+        "country": "Kuwait",
+        "country_iso": "KW",
+        "callsign": "KUWAITI"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
