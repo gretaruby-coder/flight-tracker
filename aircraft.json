@@ -1,80 +1,9 @@
 {
-  "updated": "2026-12-12T03:25:26.128553+00:00",
+  "updated": "2026-12-12T03:30:47.987207+00:00",
   "center": {
     "lat": 51.4496,
     "lon": -0.4089
   },
   "radius_nm": 27,
-  "aircraft": [
-    {
-      "hex": "346319",
-      "type": "adsb_icao",
-      "flight": "BCS19U  ",
-      "r": "EC-NIV",
-      "t": "B752",
-      "desc": "BOEING 757-200",
-      "alt_baro": 9825,
-      "alt_geom": 10025,
-      "gs": 249.7,
-      "ias": 237,
-      "tas": 274,
-      "mach": 0.428,
-      "wd": 348,
-      "ws": 25,
-      "oat": -3,
-      "tat": 7,
-      "track": 339.61,
-      "track_rate": -0.03,
-      "roll": -0.18,
-      "mag_heading": 339.08,
-      "true_heading": 340.34,
-      "baro_rate": -2176,
-      "geom_rate": -2176,
-      "squawk": "5754",
-      "emergency": "none",
-      "category": "A4",
-      "nav_qnh": 1020.8,
-      "nav_altitude_mcp": 6016,
-      "nav_heading": 338.91,
-      "nav_modes": [
-        "tcas"
-      ],
-      "lat": 51.633834,
-      "lon": -0.038681,
-      "nic": 8,
-      "rc": 186,
-      "seen_pos": 0.444,
-      "version": 2,
-      "nic_baro": 1,
-      "nac_p": 9,
-      "nac_v": 1,
-      "sil": 3,
-      "sil_type": "perhour",
-      "gva": 2,
-      "sda": 2,
-      "alert": 0,
-      "spi": 0,
-      "mlat": [],
-      "tisb": [],
-      "messages": 330959,
-      "seen": 0.0,
-      "rssi": -14.0,
-      "dst": 17.689,
-      "dir": 51.2,
-      "registered_owner": "Swiftair",
-      "registered_owner_operator_flag_code": "SWT",
-      "origin": {
-        "iata": "LEJ",
-        "icao": "EDDP",
-        "name": "Leipzig/Halle Airport"
-      },
-      "destination": {
-        "iata": "LTN",
-        "icao": "EGGW",
-        "name": "London Luton Airport"
-      },
-      "airline_name": "European Air Transport",
-      "airline_iata": "QY"
-    }
-  ]
+  "aircraft": []
 }
