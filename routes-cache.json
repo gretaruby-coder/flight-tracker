@@ -22837,7 +22837,7 @@
     }
   },
   "VIR92MC": {
-    "time": 1796894446.0806704,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "VIR92MC",
       "callsign_icao": "VIR92MC",
@@ -27345,7 +27345,7 @@
     }
   },
   "SIA306": {
-    "time": 1796976330.9187398,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "SIA306",
       "callsign_icao": "SIA306",
@@ -32682,7 +32682,7 @@
     }
   },
   "BAW70Q": {
-    "time": 1796893266.8850145,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "BAW70Q",
       "callsign_icao": "BAW70Q",
@@ -36368,7 +36368,7 @@
     }
   },
   "BAW828Y": {
-    "time": 1796979331.6075993,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "BAW828Y",
       "callsign_icao": "BAW828Y",
@@ -38938,7 +38938,7 @@
     }
   },
   "BAW3VH": {
-    "time": 1796979041.1297991,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "BAW3VH",
       "callsign_icao": "BAW3VH",
@@ -46525,7 +46525,7 @@
     }
   },
   "SIA23": {
-    "time": 1796979041.1297991,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "SIA23",
       "callsign_icao": "SIA23",
@@ -48608,7 +48608,7 @@
     }
   },
   "NSZ3535": {
-    "time": 1796892928.8971,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "NSZ3535",
       "callsign_icao": "NSZ3535",
@@ -58802,7 +58802,7 @@
     }
   },
   "EZY21XM": {
-    "time": 1796977850.4442317,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "EZY21XM",
       "callsign_icao": "EZY21XM",
@@ -65832,7 +65832,7 @@
     }
   },
   "RYR64AN": {
-    "time": 1796798437.7345154,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "RYR64AN",
       "callsign_icao": "RYR64AN",
@@ -66136,7 +66136,7 @@
     }
   },
   "EZY64PQ": {
-    "time": 1796646658.4719732,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "EZY64PQ",
       "callsign_icao": "EZY64PQ",
@@ -116989,7 +116989,7 @@
     }
   },
   "BCS2885": {
-    "time": 1796461259.4070647,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "BCS2885",
       "callsign_icao": "BCS2885",
@@ -154806,37 +154806,6 @@
       }
     }
   },
-  "LTC501": {
-    "time": 1796460927.5590591,
-    "route": {
-      "callsign": "LTC501",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "DE",
-        "country_name": "Germany",
-        "elevation": 364,
-        "iata_code": "FRA",
-        "icao_code": "EDDF",
-        "latitude": 50.03333,
-        "longitude": 8.57056,
-        "municipality": "Frankfurt am Main",
-        "name": "Frankfurt am Main Airport"
-      },
-      "destination": {
-        "country_iso_name": "CY",
-        "country_name": "Cyprus",
-        "elevation": 8,
-        "iata_code": "LCA",
-        "icao_code": "LCLK",
-        "latitude": 34.8751,
-        "longitude": 33.6249,
-        "municipality": "Larnaca",
-        "name": "Larnaca International Airport"
-      }
-    }
-  },
   "ITY637": {
     "time": 1796891730.1577425,
     "route": {
@@ -164357,7 +164326,7 @@
     }
   },
   "RYR68BT": {
-    "time": 1796541927.5503867,
+    "time": 1797066058.8030403,
     "route": {
       "callsign": "RYR68BT",
       "callsign_icao": "RYR68BT",
@@ -210275,6 +210244,44 @@
         "longitude": -2.71909,
         "municipality": "Bristol",
         "name": "Bristol Airport"
+      }
+    }
+  },
+  "JTD501": {
+    "time": 1797066058.8030403,
+    "route": {
+      "callsign": "JTD501",
+      "callsign_icao": "JTD501",
+      "callsign_iata": "501",
+      "airline": {
+        "name": "Jet Time",
+        "icao": "JTD",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 247,
+        "iata_code": "BLL",
+        "icao_code": "EKBI",
+        "latitude": 55.7403,
+        "longitude": 9.15178,
+        "municipality": "Billund",
+        "name": "Billund Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
       }
     }
   }
