@@ -2411,7 +2411,7 @@
     }
   },
   "BAW9SW": {
-    "time": 1796905852.4380398,
+    "time": 1797089127.3549488,
     "route": {
       "callsign": "BAW9SW",
       "callsign_icao": "BAW9SW",
@@ -7406,7 +7406,7 @@
     }
   },
   "EFW3TW": {
-    "time": 1796916327.9397557,
+    "time": 1797089127.3549488,
     "route": {
       "callsign": "EFW3TW",
       "callsign_icao": "EFW3TW",
@@ -29200,7 +29200,7 @@
     }
   },
   "VIR91U": {
-    "time": 1797002438.5120208,
+    "time": 1797089127.3549488,
     "route": {
       "callsign": "VIR91U",
       "callsign_icao": "VIR91U",
@@ -70696,7 +70696,7 @@
     }
   },
   "EZY64FX": {
-    "time": 1796920531.5356395,
+    "time": 1797089127.3549488,
     "route": {
       "callsign": "EZY64FX",
       "callsign_icao": "EZY64FX",
@@ -123035,7 +123035,7 @@
     }
   },
   "WZZ94": {
-    "time": 1796917838.2504575,
+    "time": 1797089127.3549488,
     "route": {
       "callsign": "WZZ94",
       "callsign_icao": "WZZ94",
@@ -130676,7 +130676,7 @@
     }
   },
   "BAW41YA": {
-    "time": 1796920254.2719097,
+    "time": 1797089127.3549488,
     "route": {
       "callsign": "BAW41YA",
       "callsign_icao": "BAW41YA",
@@ -139007,44 +139007,6 @@
         "longitude": -1.74803,
         "municipality": "Birmingham",
         "name": "Birmingham International Airport"
-      }
-    }
-  },
-  "KLM43Y": {
-    "time": 1796484035.5727546,
-    "route": {
-      "callsign": "KLM43Y",
-      "callsign_icao": "KLM43Y",
-      "callsign_iata": "KL43Y",
-      "airline": {
-        "name": "KLM Royal Dutch Airlines",
-        "icao": "KLM",
-        "iata": "KL",
-        "country": "Netherlands",
-        "country_iso": "NL",
-        "callsign": "KLM"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "PT",
-        "country_name": "Portugal",
-        "elevation": 228,
-        "iata_code": "OPO",
-        "icao_code": "LPPR",
-        "latitude": 41.2481,
-        "longitude": -8.68139,
-        "municipality": "Porto",
-        "name": "Francisco de S\u00e1 Carneiro Airport"
       }
     }
   },
@@ -211460,6 +211422,75 @@
         "longitude": -2.27952,
         "municipality": "Manchester",
         "name": "Manchester Airport"
+      }
+    }
+  },
+  "EZS42NT": {
+    "time": 1797089127.3549488,
+    "route": {
+      "callsign": "EZS42NT",
+      "callsign_icao": "EZS42NT",
+      "callsign_iata": "DS42NT",
+      "airline": {
+        "name": "Easyjet Switzerland",
+        "icao": "EZS",
+        "iata": "DS",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "N604DT": {
+    "time": 1797089127.3549488,
+    "route": {
+      "callsign": "N604DT",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
       }
     }
   }
