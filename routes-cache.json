@@ -25680,7 +25680,7 @@
     }
   },
   "BAW850T": {
-    "time": 1796929274.225784,
+    "time": 1797101728.083622,
     "route": {
       "callsign": "BAW850T",
       "callsign_icao": "BAW850T",
@@ -96950,7 +96950,7 @@
     }
   },
   "RYR66KC": {
-    "time": 1796801454.7148268,
+    "time": 1797101728.083622,
     "route": {
       "callsign": "RYR66KC",
       "callsign_icao": "RYR66KC",
@@ -116616,7 +116616,7 @@
     }
   },
   "RYR96QC": {
-    "time": 1796496925.0640364,
+    "time": 1797101728.083622,
     "route": {
       "callsign": "RYR96QC",
       "callsign_icao": "RYR96QC",
@@ -155728,44 +155728,6 @@
       }
     }
   },
-  "LTG8516": {
-    "time": 1796496925.0640364,
-    "route": {
-      "callsign": "LTG8516",
-      "callsign_icao": "LTG8516",
-      "callsign_iata": "8516",
-      "airline": {
-        "name": "LATAM Cargo Brasil",
-        "icao": "LTG",
-        "iata": null,
-        "country": "Brazil",
-        "country_iso": "BR",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "BR",
-        "country_name": "Brazil",
-        "elevation": 2988,
-        "iata_code": "CWB",
-        "icao_code": "SBCT",
-        "latitude": -25.5285,
-        "longitude": -49.1758,
-        "municipality": "Curitiba",
-        "name": "Afonso Pena Airport"
-      },
-      "destination": {
-        "country_iso_name": "BR",
-        "country_name": "Brazil",
-        "elevation": 2170,
-        "iata_code": "VCP",
-        "icao_code": "SBKP",
-        "latitude": -23.0074,
-        "longitude": -47.1345,
-        "municipality": "Campinas",
-        "name": "Viracopos International Airport"
-      }
-    }
-  },
   "TOM9PG": {
     "time": 1797099642.2904074,
     "route": {
@@ -156185,7 +156147,7 @@
     }
   },
   "AJT8621": {
-    "time": 1796501435.435637,
+    "time": 1797101728.083622,
     "route": {
       "callsign": "AJT8621",
       "callsign_icao": "AJT8621",
@@ -212873,6 +212835,120 @@
         "longitude": 2.07846,
         "municipality": "Barcelona",
         "name": "Josep Tarradellas Barcelona-El Prat Airport"
+      }
+    }
+  },
+  "UAE42": {
+    "time": 1797101728.083622,
+    "route": {
+      "callsign": "UAE42",
+      "callsign_icao": "UAE42",
+      "callsign_iata": "EK42",
+      "airline": {
+        "name": "Emirates",
+        "icao": "UAE",
+        "iata": "EK",
+        "country": "United Arab Emirates",
+        "country_iso": "AE",
+        "callsign": "EMIRATES"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "AE",
+        "country_name": "United Arab Emirates",
+        "elevation": 62,
+        "iata_code": "DXB",
+        "icao_code": "OMDB",
+        "latitude": 25.2528,
+        "longitude": 55.3644,
+        "municipality": "Dubai",
+        "name": "Dubai International Airport"
+      }
+    }
+  },
+  "TOM23A": {
+    "time": 1797101728.083622,
+    "route": {
+      "callsign": "TOM23A",
+      "callsign_icao": "TOM23A",
+      "callsign_iata": "BY23A",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "RYR59MF": {
+    "time": 1797101728.083622,
+    "route": {
+      "callsign": "RYR59MF",
+      "callsign_icao": "RYR59MF",
+      "callsign_iata": "FR59MF",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "LT",
+        "country_name": "Lithuania",
+        "elevation": 256,
+        "iata_code": "KUN",
+        "icao_code": "EYKA",
+        "latitude": 54.9639,
+        "longitude": 24.0848,
+        "municipality": "Kaunas",
+        "name": "Kaunas International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
       }
     }
   }
