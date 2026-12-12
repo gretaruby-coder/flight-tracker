@@ -1,9 +1,81 @@
 {
-  "updated": "2026-12-12T02:40:40.496632+00:00",
+  "updated": "2026-12-12T02:45:35.110309+00:00",
   "center": {
     "lat": 51.4496,
     "lon": -0.4089
   },
   "radius_nm": 27,
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "440bca",
+      "type": "adsb_icao",
+      "flight": "BCS008P ",
+      "r": "OE-LNQ",
+      "t": "B752",
+      "desc": "BOEING 757-200",
+      "alt_baro": 33700,
+      "alt_geom": 33850,
+      "gs": 502.0,
+      "ias": 276,
+      "tas": 456,
+      "mach": 0.792,
+      "wd": 302,
+      "ws": 46,
+      "oat": -55,
+      "tat": -27,
+      "track": 125.43,
+      "track_rate": -0.03,
+      "roll": 0.35,
+      "mag_heading": 124.63,
+      "true_heading": 125.81,
+      "baro_rate": 2496,
+      "geom_rate": 2528,
+      "squawk": "2003",
+      "emergency": "none",
+      "category": "A4",
+      "nav_qnh": 1013.6,
+      "nav_altitude_mcp": 39008,
+      "nav_heading": 125.16,
+      "nav_modes": [
+        "vnav",
+        "tcas"
+      ],
+      "lat": 51.851624,
+      "lon": -0.162568,
+      "nic": 7,
+      "rc": 371,
+      "seen_pos": 0.0,
+      "version": 2,
+      "nic_baro": 1,
+      "nac_p": 9,
+      "nac_v": 1,
+      "sil": 3,
+      "sil_type": "perhour",
+      "gva": 2,
+      "sda": 2,
+      "alert": 0,
+      "spi": 0,
+      "mlat": [],
+      "tisb": [],
+      "messages": 76588,
+      "seen": 0.0,
+      "rssi": -17.8,
+      "dst": 25.861,
+      "dir": 20.6,
+      "registered_owner": "DHL Air Austria",
+      "registered_owner_operator_flag_code": "DHA",
+      "origin": {
+        "iata": "KTW",
+        "icao": "EPKT",
+        "name": "Katowice International Airport"
+      },
+      "destination": {
+        "iata": "BUD",
+        "icao": "LHBP",
+        "name": "Budapest Liszt Ferenc International Airport"
+      },
+      "airline_name": "European Air Transport",
+      "airline_iata": "QY"
+    }
+  ]
 }
