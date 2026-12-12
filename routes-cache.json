@@ -19196,7 +19196,7 @@
     }
   },
   "OMA102": {
-    "time": 1797022235.7586575,
+    "time": 1797108926.1963215,
     "route": {
       "callsign": "OMA102",
       "callsign_icao": "OMA102",
@@ -21165,7 +21165,7 @@
     }
   },
   "KLM49W": {
-    "time": 1796939437.838078,
+    "time": 1797108926.1963215,
     "route": {
       "callsign": "KLM49W",
       "callsign_icao": "KLM49W",
@@ -77498,7 +77498,7 @@
     }
   },
   "AFR38TY": {
-    "time": 1796940058.636041,
+    "time": 1797108926.1963215,
     "route": {
       "callsign": "AFR38TY",
       "callsign_icao": "AFR38TY",
@@ -111369,7 +111369,7 @@
     }
   },
   "WUK929": {
-    "time": 1796833852.1866941,
+    "time": 1797108926.1963215,
     "route": {
       "callsign": "WUK929",
       "callsign_icao": "WUK929",
@@ -123035,7 +123035,7 @@
     }
   },
   "GEC8160": {
-    "time": 1796588437.2238204,
+    "time": 1797108926.1963215,
     "route": {
       "callsign": "GEC8160",
       "callsign_icao": "GEC8160",
@@ -132099,7 +132099,7 @@
     }
   },
   "SVA129": {
-    "time": 1796590863.4090247,
+    "time": 1797108926.1963215,
     "route": {
       "callsign": "SVA129",
       "callsign_icao": "SVA129",
@@ -173278,7 +173278,7 @@
     }
   },
   "EFW8MJ": {
-    "time": 1797021329.6412926,
+    "time": 1797108926.1963215,
     "route": {
       "callsign": "EFW8MJ",
       "callsign_icao": "EFW8MJ",
@@ -213550,6 +213550,120 @@
         "longitude": 8.57056,
         "municipality": "Frankfurt am Main",
         "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "NOZ9033": {
+    "time": 1797108926.1963215,
+    "route": {
+      "callsign": "NOZ9033",
+      "callsign_icao": "NOZ9033",
+      "callsign_iata": "9033",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 46,
+        "iata_code": "ACE",
+        "icao_code": "GCRR",
+        "latitude": 28.9455,
+        "longitude": -13.6052,
+        "municipality": "Lanzarote Island",
+        "name": "C\u00e9sar Manrique-Lanzarote Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      }
+    }
+  },
+  "EFW17EA": {
+    "time": 1797108926.1963215,
+    "route": {
+      "callsign": "EFW17EA",
+      "callsign_icao": "EFW17EA",
+      "callsign_iata": "A017EA",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "MT",
+        "country_name": "Malta",
+        "elevation": 300,
+        "iata_code": "MLA",
+        "icao_code": "LMML",
+        "latitude": 35.8575,
+        "longitude": 14.4775,
+        "municipality": "Valletta",
+        "name": "Malta International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "THY7HK": {
+    "time": 1797108926.1963215,
+    "route": {
+      "callsign": "THY7HK",
+      "callsign_icao": "THY7HK",
+      "callsign_iata": "TK7HK",
+      "airline": {
+        "name": "Turkish Airlines",
+        "icao": "THY",
+        "iata": "TK",
+        "country": "Turkey",
+        "country_iso": "TR",
+        "callsign": "TURKAIR"
+      },
+      "origin": {
+        "country_iso_name": "MD",
+        "country_name": "Moldova",
+        "elevation": 399,
+        "iata_code": "RMO",
+        "icao_code": "LUKK",
+        "latitude": 46.9277,
+        "longitude": 28.931,
+        "municipality": "Chi\u015fin\u0103u",
+        "name": "Chi\u015fin\u0103u International Airport"
+      },
+      "destination": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 325,
+        "iata_code": "IST",
+        "icao_code": "LTFM",
+        "latitude": 41.2613,
+        "longitude": 28.74195,
+        "municipality": "Arnavutk\u00f6y, Istanbul",
+        "name": "\u0130stanbul Airport"
       }
     }
   }
