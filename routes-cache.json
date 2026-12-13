@@ -3765,7 +3765,7 @@
     }
   },
   "SAS52C": {
-    "time": 1796998537.0963876,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "SAS52C",
       "callsign_icao": "SAS52C",
@@ -39505,7 +39505,7 @@
     }
   },
   "BAW950M": {
-    "time": 1796995853.3364675,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "BAW950M",
       "callsign_icao": "BAW950M",
@@ -47779,7 +47779,7 @@
     }
   },
   "VIR358": {
-    "time": 1797079836.1824691,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "VIR358",
       "callsign_icao": "VIR358",
@@ -51710,7 +51710,7 @@
     }
   },
   "GWOFM": {
-    "time": 1796979940.2932396,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "GWOFM",
       "callsign_icao": null,
@@ -69214,7 +69214,7 @@
     }
   },
   "RYR36LM": {
-    "time": 1796994937.520213,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "RYR36LM",
       "callsign_icao": "RYR36LM",
@@ -83298,7 +83298,7 @@
     }
   },
   "SHT7D": {
-    "time": 1797082249.872696,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "SHT7D",
       "callsign_icao": null,
@@ -88977,7 +88977,7 @@
     }
   },
   "EZY43LC": {
-    "time": 1796976639.7183716,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "EZY43LC",
       "callsign_icao": "EZY43LC",
@@ -105835,7 +105835,7 @@
     }
   },
   "EZY24MX": {
-    "time": 1796942435.5816054,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "EZY24MX",
       "callsign_icao": "EZY24MX",
@@ -128023,7 +128023,7 @@
     }
   },
   "EXS92CX": {
-    "time": 1796907928.6995208,
+    "time": 1797170124.9792497,
     "route": {
       "callsign": "EXS92CX",
       "callsign_icao": "EXS92CX",
@@ -213080,6 +213080,82 @@
         "longitude": 34.395,
         "municipality": "Sharm el-Sheikh",
         "name": "Sharm El Sheikh International Airport"
+      }
+    }
+  },
+  "SVA109": {
+    "time": 1797170124.9792497,
+    "route": {
+      "callsign": "SVA109",
+      "callsign_icao": "SVA109",
+      "callsign_iata": "SV109",
+      "airline": {
+        "name": "Saudi Arabian Airlines",
+        "icao": "SVA",
+        "iata": "SV",
+        "country": "Saudi Arabia",
+        "country_iso": "SA",
+        "callsign": "SAUDIA"
+      },
+      "origin": {
+        "country_iso_name": "SA",
+        "country_name": "Saudi Arabia",
+        "elevation": 2049,
+        "iata_code": "RUH",
+        "icao_code": "OERK",
+        "latitude": 24.9576,
+        "longitude": 46.6988,
+        "municipality": "Riyadh",
+        "name": "King Khaled International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "SWR35G": {
+    "time": 1797170124.9792497,
+    "route": {
+      "callsign": "SWR35G",
+      "callsign_icao": "SWR35G",
+      "callsign_iata": "LX35G",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "SFO",
+        "icao_code": "KSFO",
+        "latitude": 37.619,
+        "longitude": -122.375,
+        "municipality": "San Francisco",
+        "name": "San Francisco International Airport"
       }
     }
   }
