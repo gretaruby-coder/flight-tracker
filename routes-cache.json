@@ -22951,7 +22951,7 @@
     }
   },
   "BAW16": {
-    "time": 1796968234.4530303,
+    "time": 1797140434.3555708,
     "route": {
       "callsign": "BAW16",
       "callsign_icao": "BAW16",
@@ -151027,44 +151027,6 @@
       }
     }
   },
-  "UAE3MX": {
-    "time": 1796535633.5446477,
-    "route": {
-      "callsign": "UAE3MX",
-      "callsign_icao": "UAE3MX",
-      "callsign_iata": "EK3MX",
-      "airline": {
-        "name": "Emirates",
-        "icao": "UAE",
-        "iata": "EK",
-        "country": "United Arab Emirates",
-        "country_iso": "AE",
-        "callsign": "EMIRATES"
-      },
-      "origin": {
-        "country_iso_name": "AE",
-        "country_name": "United Arab Emirates",
-        "elevation": 62,
-        "iata_code": "DXB",
-        "icao_code": "OMDB",
-        "latitude": 25.2528,
-        "longitude": 55.3644,
-        "municipality": "Dubai",
-        "name": "Dubai International Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 312,
-        "iata_code": "IAD",
-        "icao_code": "KIAD",
-        "latitude": 38.9445,
-        "longitude": -77.4558,
-        "municipality": "Washington",
-        "name": "Washington Dulles International Airport"
-      }
-    }
-  },
   "RCH444": {
     "time": 1796901040.921379,
     "route": {
@@ -213937,6 +213899,44 @@
         "longitude": 6.76678,
         "municipality": "D\u00fcsseldorf",
         "name": "D\u00fcsseldorf Airport"
+      }
+    }
+  },
+  "CLX18C": {
+    "time": 1797140434.3555708,
+    "route": {
+      "callsign": "CLX18C",
+      "callsign_icao": "CLX18C",
+      "callsign_iata": "CV18C",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 152,
+        "iata_code": "ANC",
+        "icao_code": "PANC",
+        "latitude": 61.1744,
+        "longitude": -149.996,
+        "municipality": "Anchorage",
+        "name": "Ted Stevens Anchorage International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
       }
     }
   }
