@@ -9527,7 +9527,7 @@
     }
   },
   "BAW189": {
-    "time": 1797014133.4154885,
+    "time": 1797189336.745173,
     "route": {
       "callsign": "BAW189",
       "callsign_icao": "BAW189",
@@ -19120,7 +19120,7 @@
     }
   },
   "EWG474": {
-    "time": 1797015929.37258,
+    "time": 1797189336.745173,
     "route": {
       "callsign": "EWG474",
       "callsign_icao": "EWG474",
@@ -74496,7 +74496,7 @@
     }
   },
   "BAW680": {
-    "time": 1797015667.481492,
+    "time": 1797189336.745173,
     "route": {
       "callsign": "BAW680",
       "callsign_icao": "BAW680",
@@ -74724,7 +74724,7 @@
     }
   },
   "VIR300": {
-    "time": 1797102934.8918884,
+    "time": 1797189336.745173,
     "route": {
       "callsign": "VIR300",
       "callsign_icao": "VIR300",
@@ -74762,7 +74762,7 @@
     }
   },
   "EWG33H": {
-    "time": 1796930728.3429656,
+    "time": 1797189336.745173,
     "route": {
       "callsign": "EWG33H",
       "callsign_icao": "EWG33H",
@@ -102239,7 +102239,7 @@
     }
   },
   "WUK7603": {
-    "time": 1796929837.103197,
+    "time": 1797189336.745173,
     "route": {
       "callsign": "WUK7603",
       "callsign_icao": "WUK7603",
@@ -106450,7 +106450,7 @@
     }
   },
   "WMT3K": {
-    "time": 1797018929.104203,
+    "time": 1797189336.745173,
     "route": {
       "callsign": "WMT3K",
       "callsign_icao": "WMT3K",
@@ -139422,7 +139422,7 @@
     }
   },
   "EXS74U": {
-    "time": 1796673656.6430135,
+    "time": 1797189336.745173,
     "route": {
       "callsign": "EXS74U",
       "callsign_icao": "EXS74U",
@@ -155908,44 +155908,6 @@
         "longitude": 12.2798,
         "municipality": "Gothenburg",
         "name": "Gothenburg-Landvetter Airport"
-      }
-    }
-  },
-  "RYR47DV": {
-    "time": 1796584238.2401907,
-    "route": {
-      "callsign": "RYR47DV",
-      "callsign_icao": "RYR47DV",
-      "callsign_iata": "FR47DV",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 242,
-        "iata_code": "DUB",
-        "icao_code": "EIDW",
-        "latitude": 53.4213,
-        "longitude": -6.27007,
-        "municipality": "Dublin",
-        "name": "Dublin Airport"
       }
     }
   },
@@ -211975,6 +211937,82 @@
         "longitude": -3.34333,
         "municipality": "Cardiff",
         "name": "Cardiff International Airport"
+      }
+    }
+  },
+  "UZB204": {
+    "time": 1797189336.745173,
+    "route": {
+      "callsign": "UZB204",
+      "callsign_icao": "UZB204",
+      "callsign_iata": "HY204",
+      "airline": {
+        "name": "Uzbekistan Airways",
+        "icao": "UZB",
+        "iata": "HY",
+        "country": "Uzbekistan",
+        "country_iso": "UZ",
+        "callsign": "UZBEK"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "UZ",
+        "country_name": "Uzbekistan",
+        "elevation": 1417,
+        "iata_code": "TAS",
+        "icao_code": "UTTT",
+        "latitude": 41.2579,
+        "longitude": 69.2812,
+        "municipality": "Tashkent",
+        "name": "Tashkent International Airport"
+      }
+    }
+  },
+  "AUR620": {
+    "time": 1797189336.745173,
+    "route": {
+      "callsign": "AUR620",
+      "callsign_icao": "AUR620",
+      "callsign_iata": "GR620",
+      "airline": {
+        "name": "Aurigny Air Services",
+        "icao": "AUR",
+        "iata": "GR",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "AYLINE"
+      },
+      "origin": {
+        "country_iso_name": "GG",
+        "country_name": "Guernsey",
+        "elevation": 336,
+        "iata_code": "GCI",
+        "icao_code": "EGJB",
+        "latitude": 49.435,
+        "longitude": -2.60197,
+        "municipality": "Saint Peter Port",
+        "name": "Guernsey Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
