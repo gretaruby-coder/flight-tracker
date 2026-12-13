@@ -1133,7 +1133,7 @@
     }
   },
   "BAW5CA": {
-    "time": 1797054334.413181,
+    "time": 1797141034.0983691,
     "route": {
       "callsign": "BAW5CA",
       "callsign_icao": "BAW5CA",
@@ -156032,44 +156032,6 @@
       }
     }
   },
-  "SVA036": {
-    "time": 1796535934.453852,
-    "route": {
-      "callsign": "SVA36",
-      "callsign_icao": "SVA36",
-      "callsign_iata": "SV36",
-      "airline": {
-        "name": "Saudi Arabian Airlines",
-        "icao": "SVA",
-        "iata": "SV",
-        "country": "Saudi Arabia",
-        "country_iso": "SA",
-        "callsign": "SAUDIA"
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 312,
-        "iata_code": "IAD",
-        "icao_code": "KIAD",
-        "latitude": 38.9445,
-        "longitude": -77.4558,
-        "municipality": "Washington",
-        "name": "Washington Dulles International Airport"
-      },
-      "destination": {
-        "country_iso_name": "SA",
-        "country_name": "Saudi Arabia",
-        "elevation": 48,
-        "iata_code": "JED",
-        "icao_code": "OEJN",
-        "latitude": 21.6796,
-        "longitude": 39.1565,
-        "municipality": "Jeddah",
-        "name": "King Abdulaziz International Airport"
-      }
-    }
-  },
   "UAL57": {
     "time": 1796793336.0133617,
     "route": {
@@ -213937,6 +213899,37 @@
         "longitude": -87.9048,
         "municipality": "Chicago",
         "name": "Chicago O'Hare International Airport"
+      }
+    }
+  },
+  "VJT929": {
+    "time": 1797141034.0983691,
+    "route": {
+      "callsign": "VJT929",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "JP",
+        "country_name": "Japan",
+        "elevation": 35,
+        "iata_code": "HND",
+        "icao_code": "RJTT",
+        "latitude": 35.5523,
+        "longitude": 139.78,
+        "municipality": "Tokyo",
+        "name": "Tokyo Haneda International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 802,
+        "iata_code": "VNY",
+        "icao_code": "KVNY",
+        "latitude": 34.2098,
+        "longitude": -118.49,
+        "municipality": "Van Nuys",
+        "name": "Van Nuys Airport"
       }
     }
   }
