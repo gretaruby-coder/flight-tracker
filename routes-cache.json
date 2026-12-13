@@ -155804,82 +155804,6 @@
       }
     }
   },
-  "UPS222": {
-    "time": 1796531130.1077394,
-    "route": {
-      "callsign": "UPS222",
-      "callsign_icao": "UPS222",
-      "callsign_iata": "5X222",
-      "airline": {
-        "name": "United Parcel Service",
-        "icao": "UPS",
-        "iata": "5X",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "UPS"
-      },
-      "origin": {
-        "country_iso_name": "DE",
-        "country_name": "Germany",
-        "elevation": 302,
-        "iata_code": "CGN",
-        "icao_code": "EDDK",
-        "latitude": 50.8659,
-        "longitude": 7.14274,
-        "municipality": "Cologne",
-        "name": "Cologne Bonn Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 501,
-        "iata_code": "SDF",
-        "icao_code": "KSDF",
-        "latitude": 38.1744,
-        "longitude": -85.736,
-        "municipality": "Louisville",
-        "name": "Louisville Muhammad Ali International Airport"
-      }
-    }
-  },
-  "ITY609": {
-    "time": 1796531447.682622,
-    "route": {
-      "callsign": "ITY609",
-      "callsign_icao": "ITY609",
-      "callsign_iata": "AZ609",
-      "airline": {
-        "name": "ITA Airways",
-        "icao": "ITY",
-        "iata": "AZ",
-        "country": "Italy",
-        "country_iso": "IT",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 13,
-        "iata_code": "JFK",
-        "icao_code": "KJFK",
-        "latitude": 40.6398,
-        "longitude": -73.7789,
-        "municipality": "New York",
-        "name": "John F Kennedy International Airport"
-      },
-      "destination": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 13,
-        "iata_code": "FCO",
-        "icao_code": "LIRF",
-        "latitude": 41.80453,
-        "longitude": 12.252,
-        "municipality": "Rome",
-        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
-      }
-    }
-  },
   "AAL42": {
     "time": 1797051036.5102239,
     "route": {
@@ -214082,6 +214006,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "DLH409": {
+    "time": 1797136251.153878,
+    "route": {
+      "callsign": "DLH409",
+      "callsign_icao": "DLH409",
+      "callsign_iata": "LH409",
+      "airline": {
+        "name": "Lufthansa",
+        "icao": "DLH",
+        "iata": "LH",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "LUFTHANSA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 435,
+        "iata_code": "RDU",
+        "icao_code": "KRDU",
+        "latitude": 35.8776,
+        "longitude": -78.7875,
+        "municipality": "Raleigh/Durham",
+        "name": "Raleigh Durham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "VIR415": {
+    "time": 1797136251.153878,
+    "route": {
+      "callsign": "VIR415",
+      "callsign_icao": "VIR415",
+      "callsign_iata": "VS415",
+      "airline": {
+        "name": "Virgin Atlantic Airways",
+        "icao": "VIR",
+        "iata": "VS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "VIRGIN"
+      },
+      "origin": {
+        "country_iso_name": "ZA",
+        "country_name": "South Africa",
+        "elevation": 151,
+        "iata_code": "CPT",
+        "icao_code": "FACT",
+        "latitude": -33.9648,
+        "longitude": 18.6017,
+        "municipality": "Cape Town",
+        "name": "Cape Town International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
