@@ -3879,7 +3879,7 @@
     }
   },
   "BAW347N": {
-    "time": 1797017450.3494234,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "BAW347N",
       "callsign_icao": "BAW347N",
@@ -13503,7 +13503,7 @@
     }
   },
   "BAW178": {
-    "time": 1797103526.6510336,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "BAW178",
       "callsign_icao": "BAW178",
@@ -14377,7 +14377,7 @@
     }
   },
   "ETH729": {
-    "time": 1797015667.481492,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "ETH729",
       "callsign_icao": "ETH729",
@@ -16574,7 +16574,7 @@
     }
   },
   "BAW56EC": {
-    "time": 1797018638.5623107,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "BAW56EC",
       "callsign_icao": "BAW56EC",
@@ -16992,7 +16992,7 @@
     }
   },
   "SWR122C": {
-    "time": 1797017129.9843745,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "SWR122C",
       "callsign_icao": "SWR122C",
@@ -75294,7 +75294,7 @@
     }
   },
   "EZY315E": {
-    "time": 1796929837.103197,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "EZY315E",
       "callsign_icao": "EZY315E",
@@ -75332,7 +75332,7 @@
     }
   },
   "EJU78WM": {
-    "time": 1797015667.481492,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "EJU78WM",
       "callsign_icao": "EJU78WM",
@@ -75370,7 +75370,7 @@
     }
   },
   "WUK302": {
-    "time": 1797019835.5440104,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "WUK302",
       "callsign_icao": "WUK302",
@@ -103075,7 +103075,7 @@
     }
   },
   "RYR18PV": {
-    "time": 1797021936.7415597,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "RYR18PV",
       "callsign_icao": "RYR18PV",
@@ -104702,7 +104702,7 @@
     }
   },
   "RYR29GT": {
-    "time": 1797091836.1850812,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "RYR29GT",
       "callsign_icao": "RYR29GT",
@@ -155911,37 +155911,6 @@
       }
     }
   },
-  "LXJ95": {
-    "time": 1796584837.2011378,
-    "route": {
-      "callsign": "LXJ95",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 439,
-        "iata_code": "HPN",
-        "icao_code": "KHPN",
-        "latitude": 41.067,
-        "longitude": -73.7076,
-        "municipality": "White Plains",
-        "name": "Westchester County Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 238,
-        "iata_code": "FAB",
-        "icao_code": "EGLF",
-        "latitude": 51.2758,
-        "longitude": -0.77633,
-        "municipality": "Farnborough",
-        "name": "Farnborough Airport"
-      }
-    }
-  },
   "RYR9009": {
     "time": 1796585131.5136929,
     "route": {
@@ -163130,7 +163099,7 @@
     }
   },
   "AUR41LC": {
-    "time": 1796930728.3429656,
+    "time": 1797189927.97172,
     "route": {
       "callsign": "AUR41LC",
       "callsign_icao": "AUR41LC",
@@ -212051,6 +212020,44 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "BAW413": {
+    "time": 1797189927.97172,
+    "route": {
+      "callsign": "BAW413",
+      "callsign_icao": "BAW413",
+      "callsign_iata": "BA413",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
