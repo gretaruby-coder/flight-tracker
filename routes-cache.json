@@ -6760,7 +6760,7 @@
     }
   },
   "EIN168": {
-    "time": 1797174937.3905542,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "EIN168",
       "callsign_icao": "EIN168",
@@ -40873,7 +40873,7 @@
     }
   },
   "BAW82": {
-    "time": 1797170457.5391655,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "BAW82",
       "callsign_icao": "BAW82",
@@ -42310,7 +42310,7 @@
     }
   },
   "SHT9K": {
-    "time": 1797005129.3688982,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "SHT9K",
       "callsign_icao": null,
@@ -66402,7 +66402,7 @@
     }
   },
   "BAW595": {
-    "time": 1797089726.8165789,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "BAW595",
       "callsign_icao": "BAW595",
@@ -94373,7 +94373,7 @@
     }
   },
   "EJU43LD": {
-    "time": 1796934326.4637136,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "EJU43LD",
       "callsign_icao": "EJU43LD",
@@ -110996,7 +110996,7 @@
     }
   },
   "VLG39GR": {
-    "time": 1796745336.0072536,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "VLG39GR",
       "callsign_icao": "VLG39GR",
@@ -128948,7 +128948,7 @@
     }
   },
   "EXS34P": {
-    "time": 1796972462.555708,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "EXS34P",
       "callsign_icao": "EXS34P",
@@ -137100,7 +137100,7 @@
     }
   },
   "AFR027": {
-    "time": 1797085851.836136,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "AFR27",
       "callsign_icao": "AFR27",
@@ -137176,7 +137176,7 @@
     }
   },
   "EJU89MD": {
-    "time": 1797154247.8911722,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "EJU89MD",
       "callsign_icao": "EJU89MD",
@@ -154462,46 +154462,8 @@
       }
     }
   },
-  "EXS6459": {
-    "time": 1796656536.4954543,
-    "route": {
-      "callsign": "EXS6459",
-      "callsign_icao": "EXS6459",
-      "callsign_iata": "LS6459",
-      "airline": {
-        "name": "Jet2.com",
-        "icao": "EXS",
-        "iata": "LS",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "CHANNEX"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      },
-      "destination": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 13,
-        "iata_code": "FCO",
-        "icao_code": "LIRF",
-        "latitude": 41.80453,
-        "longitude": 12.252,
-        "municipality": "Rome",
-        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
-      }
-    }
-  },
   "EXS42XC": {
-    "time": 1796656835.5352852,
+    "time": 1797261347.3168468,
     "route": {
       "callsign": "EXS42XC",
       "callsign_icao": "EXS42XC",
@@ -211816,6 +211778,44 @@
         "longitude": 14.5703,
         "municipality": "Rijeka",
         "name": "Rijeka Airport"
+      }
+    }
+  },
+  "ETH710": {
+    "time": 1797261347.3168468,
+    "route": {
+      "callsign": "ETH710",
+      "callsign_icao": "ETH710",
+      "callsign_iata": "ET710",
+      "airline": {
+        "name": "Ethiopian Airlines",
+        "icao": "ETH",
+        "iata": "ET",
+        "country": "Ethiopia",
+        "country_iso": "ET",
+        "callsign": "ETHIOPIAN"
+      },
+      "origin": {
+        "country_iso_name": "ET",
+        "country_name": "Ethiopia",
+        "elevation": 7630,
+        "iata_code": "ADD",
+        "icao_code": "HAAB",
+        "latitude": 8.97789,
+        "longitude": 38.7993,
+        "municipality": "Addis Ababa",
+        "name": "Addis Ababa Bole International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
