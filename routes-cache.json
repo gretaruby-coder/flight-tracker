@@ -25528,7 +25528,7 @@
     }
   },
   "BAW63H": {
-    "time": 1797063035.7157884,
+    "time": 1797232536.7011464,
     "route": {
       "callsign": "BAW63H",
       "callsign_icao": "BAW63H",
@@ -25756,7 +25756,7 @@
     }
   },
   "BAW18B": {
-    "time": 1796975730.6421812,
+    "time": 1797232536.7011464,
     "route": {
       "callsign": "BAW18B",
       "callsign_icao": "BAW18B",
@@ -26478,7 +26478,7 @@
     }
   },
   "KLM31A": {
-    "time": 1797146133.9719708,
+    "time": 1797232536.7011464,
     "route": {
       "callsign": "KLM31A",
       "callsign_icao": "KLM31A",
@@ -61158,7 +61158,7 @@
     }
   },
   "RYR54NT": {
-    "time": 1797098463.7671638,
+    "time": 1797232536.7011464,
     "route": {
       "callsign": "RYR54NT",
       "callsign_icao": "RYR54NT",
@@ -96121,7 +96121,7 @@
     }
   },
   "EJU37UT": {
-    "time": 1796974534.3518205,
+    "time": 1797232536.7011464,
     "route": {
       "callsign": "EJU37UT",
       "callsign_icao": "EJU37UT",
@@ -126430,7 +126430,7 @@
     }
   },
   "EZY38ZN": {
-    "time": 1797011142.1996412,
+    "time": 1797232536.7011464,
     "route": {
       "callsign": "EZY38ZN",
       "callsign_icao": "EZY38ZN",
@@ -190252,7 +190252,7 @@
     }
   },
   "EFW8JD": {
-    "time": 1797064835.5245352,
+    "time": 1797232536.7011464,
     "route": {
       "callsign": "EFW8JD",
       "callsign_icao": "EFW8JD",
@@ -212376,6 +212376,82 @@
         "longitude": -6.27007,
         "municipality": "Dublin",
         "name": "Dublin Airport"
+      }
+    }
+  },
+  "AWC52W": {
+    "time": 1797232536.7011464,
+    "route": {
+      "callsign": "AWC52W",
+      "callsign_icao": "AWC52W",
+      "callsign_iata": "ZT52W",
+      "airline": {
+        "name": "Titan Airways",
+        "icao": "AWC",
+        "iata": "ZT",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "ZAP"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 135,
+        "iata_code": "EDI",
+        "icao_code": "EGPH",
+        "latitude": 55.95015,
+        "longitude": -3.37229,
+        "municipality": "Edinburgh",
+        "name": "Edinburgh Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      }
+    }
+  },
+  "RYR1KG": {
+    "time": 1797232536.7011464,
+    "route": {
+      "callsign": "RYR1KG",
+      "callsign_icao": "RYR1KG",
+      "callsign_iata": "FR1KG",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "PL",
+        "country_name": "Poland",
+        "elevation": 791,
+        "iata_code": "KRK",
+        "icao_code": "EPKK",
+        "latitude": 50.0777,
+        "longitude": 19.7848,
+        "municipality": "Krak\u00f3w",
+        "name": "Krak\u00f3w John Paul II International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 306,
+        "iata_code": "EMA",
+        "icao_code": "EGNX",
+        "latitude": 52.8311,
+        "longitude": -1.32806,
+        "municipality": "Nottingham",
+        "name": "East Midlands Airport"
       }
     }
   }
