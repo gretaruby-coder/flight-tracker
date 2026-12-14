@@ -15966,7 +15966,7 @@
     }
   },
   "JAL44": {
-    "time": 1797189034.1629076,
+    "time": 1797275436.3675795,
     "route": {
       "callsign": "JAL44",
       "callsign_icao": "JAL44",
@@ -53558,7 +53558,7 @@
     }
   },
   "LHX2482": {
-    "time": 1797189034.1629076,
+    "time": 1797275436.3675795,
     "route": {
       "callsign": "LHX2482",
       "callsign_icao": "LHX2482",
@@ -59410,7 +59410,7 @@
     }
   },
   "RYR77YZ": {
-    "time": 1797152458.4701896,
+    "time": 1797275436.3675795,
     "route": {
       "callsign": "RYR77YZ",
       "callsign_icao": "RYR77YZ",
@@ -93917,7 +93917,7 @@
     }
   },
   "CFG2CD": {
-    "time": 1797106542.8430715,
+    "time": 1797275436.3675795,
     "route": {
       "callsign": "CFG2CD",
       "callsign_icao": "CFG2CD",
@@ -98287,7 +98287,7 @@
     }
   },
   "SWR8EA": {
-    "time": 1797105037.8728962,
+    "time": 1797275436.3675795,
     "route": {
       "callsign": "SWR8EA",
       "callsign_icao": "SWR8EA",
@@ -173737,7 +173737,7 @@
     }
   },
   "QTR64C": {
-    "time": 1797106542.8430715,
+    "time": 1797275436.3675795,
     "route": {
       "callsign": "QTR64C",
       "callsign_icao": "QTR64C",
@@ -211536,6 +211536,82 @@
         "longitude": 12.252,
         "municipality": "Rome",
         "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
+      }
+    }
+  },
+  "AFR018": {
+    "time": 1797275436.3675795,
+    "route": {
+      "callsign": "AFR18",
+      "callsign_icao": "AFR18",
+      "callsign_iata": "AF18",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "PF",
+        "country_name": "French Polynesia",
+        "elevation": 5,
+        "iata_code": "PPT",
+        "icao_code": "NTAA",
+        "latitude": -17.5537,
+        "longitude": -149.607,
+        "municipality": "Papeete",
+        "name": "Faa'a International Airport"
+      }
+    }
+  },
+  "EXS92XN": {
+    "time": 1797275436.3675795,
+    "route": {
+      "callsign": "EXS92XN",
+      "callsign_icao": "EXS92XN",
+      "callsign_iata": "LS92XN",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 600,
+        "iata_code": "VIE",
+        "icao_code": "LOWW",
+        "latitude": 48.1103,
+        "longitude": 16.5697,
+        "municipality": "Vienna",
+        "name": "Vienna International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
