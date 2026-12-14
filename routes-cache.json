@@ -1354,7 +1354,7 @@
     }
   },
   "BAW173A": {
-    "time": 1797161727.1246934,
+    "time": 1797248736.2203362,
     "route": {
       "callsign": "BAW173A",
       "callsign_icao": "BAW173A",
@@ -63932,7 +63932,7 @@
     }
   },
   "AFR61WT": {
-    "time": 1797076527.240944,
+    "time": 1797248736.2203362,
     "route": {
       "callsign": "AFR61WT",
       "callsign_icao": "AFR61WT",
@@ -63970,7 +63970,7 @@
     }
   },
   "ASL32Y": {
-    "time": 1797077131.0287583,
+    "time": 1797248736.2203362,
     "route": {
       "callsign": "ASL32Y",
       "callsign_icao": "ASL32Y",
@@ -211913,6 +211913,120 @@
         "longitude": -2.27952,
         "municipality": "Manchester",
         "name": "Manchester Airport"
+      }
+    }
+  },
+  "EXS39E": {
+    "time": 1797248736.2203362,
+    "route": {
+      "callsign": "EXS39E",
+      "callsign_icao": "EXS39E",
+      "callsign_iata": "LS39E",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 120,
+        "iata_code": "MME",
+        "icao_code": "EGNV",
+        "latitude": 54.5092,
+        "longitude": -1.42941,
+        "municipality": "Darlington, Durham",
+        "name": "Teesside International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "EZY19ZT": {
+    "time": 1797248736.2203362,
+    "route": {
+      "callsign": "EZY19ZT",
+      "callsign_icao": "EZY19ZT",
+      "callsign_iata": "U219ZT",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1046,
+        "iata_code": "NUE",
+        "icao_code": "EDDN",
+        "latitude": 49.4987,
+        "longitude": 11.07806,
+        "municipality": "Nuremberg",
+        "name": "Nuremberg Airport"
+      }
+    }
+  },
+  "TOM752": {
+    "time": 1797248736.2203362,
+    "route": {
+      "callsign": "TOM752",
+      "callsign_icao": "TOM752",
+      "callsign_iata": "BY752",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "SN",
+        "country_name": "Senegal",
+        "elevation": 290,
+        "iata_code": "DSS",
+        "icao_code": "GOBD",
+        "latitude": 14.67,
+        "longitude": -17.07333,
+        "municipality": "Dakar",
+        "name": "Blaise Diagne International Airport"
       }
     }
   }
