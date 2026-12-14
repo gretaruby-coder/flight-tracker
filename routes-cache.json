@@ -2000,7 +2000,7 @@
     }
   },
   "BAW7W": {
-    "time": 1797167127.143699,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "BAW7W",
       "callsign_icao": "BAW7W",
@@ -5817,7 +5817,7 @@
     }
   },
   "LGL452C": {
-    "time": 1796985329.8061013,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "LGL452C",
       "callsign_icao": "LGL452C",
@@ -42341,7 +42341,7 @@
     }
   },
   "BAW47C": {
-    "time": 1797084328.0961952,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "BAW47C",
       "callsign_icao": "BAW47C",
@@ -53178,7 +53178,7 @@
     }
   },
   "BAW947L": {
-    "time": 1797168325.883204,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "BAW947L",
       "callsign_icao": "BAW947L",
@@ -68340,7 +68340,7 @@
     }
   },
   "EZY38GR": {
-    "time": 1797087928.3886976,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "EZY38GR",
       "callsign_icao": "EZY38GR",
@@ -100339,7 +100339,7 @@
     }
   },
   "CFE635": {
-    "time": 1796822731.9576988,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "CFE635",
       "callsign_icao": "CFE635",
@@ -102467,7 +102467,7 @@
     }
   },
   "EJU45CZ": {
-    "time": 1797155726.048273,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "EJU45CZ",
       "callsign_icao": "EJU45CZ",
@@ -128651,7 +128651,7 @@
     }
   },
   "NSZ2773": {
-    "time": 1796817666.073762,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "NSZ2773",
       "callsign_icao": "NSZ2773",
@@ -128765,7 +128765,7 @@
     }
   },
   "EXS39TC": {
-    "time": 1796999455.6713903,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "EXS39TC",
       "callsign_icao": "EXS39TC",
@@ -151476,7 +151476,7 @@
     }
   },
   "EJU51HX": {
-    "time": 1796930728.3429656,
+    "time": 1797255648.1657667,
     "route": {
       "callsign": "EJU51HX",
       "callsign_icao": "EJU51HX",
@@ -211982,6 +211982,75 @@
         "longitude": -68.8281,
         "municipality": "Bangor",
         "name": "Bangor International Airport"
+      }
+    }
+  },
+  "NSZ2CP": {
+    "time": 1797255648.1657667,
+    "route": {
+      "callsign": "NSZ2CP",
+      "callsign_icao": "NSZ2CP",
+      "callsign_iata": "D82CP",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
+      }
+    }
+  },
+  "ECA2JP": {
+    "time": 1797255648.1657667,
+    "route": {
+      "callsign": "ECA2JP",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 220,
+        "iata_code": "CWL",
+        "icao_code": "EGFF",
+        "latitude": 51.3967,
+        "longitude": -3.34333,
+        "municipality": "Cardiff",
+        "name": "Cardiff International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 27,
+        "iata_code": "PMI",
+        "icao_code": "LEPA",
+        "latitude": 39.5517,
+        "longitude": 2.73881,
+        "municipality": "Palma De Mallorca",
+        "name": "Palma de Mallorca Airport"
       }
     }
   }
