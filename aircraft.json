@@ -1,85 +1,9 @@
 {
-  "updated": "2026-12-14T03:15:37.846967+00:00",
+  "updated": "2026-12-14T03:20:36.943521+00:00",
   "center": {
     "lat": 51.4496,
     "lon": -0.4089
   },
   "radius_nm": 27,
-  "aircraft": [
-    {
-      "hex": "a11bc8",
-      "type": "adsb_icao",
-      "flight": "UAL84   ",
-      "r": "N17017",
-      "t": "B78X",
-      "desc": "BOEING 787-10 Dreamliner",
-      "ownOp": "UNITED AIRLINES INC",
-      "year": "2022",
-      "alt_baro": 35000,
-      "alt_geom": 35875,
-      "gs": 520.5,
-      "ias": 292,
-      "tas": 492,
-      "mach": 0.852,
-      "wd": 332,
-      "ws": 47,
-      "oat": -54,
-      "tat": -22,
-      "track": 101.53,
-      "track_rate": 0.0,
-      "roll": 0.18,
-      "mag_heading": 96.33,
-      "true_heading": 97.35,
-      "baro_rate": 0,
-      "geom_rate": 0,
-      "squawk": "1172",
-      "emergency": "none",
-      "category": "A5",
-      "nav_qnh": 1012.8,
-      "nav_altitude_mcp": 35008,
-      "nav_heading": 97.73,
-      "nav_modes": [
-        "autopilot",
-        "vnav",
-        "lnav",
-        "tcas"
-      ],
-      "lat": 51.578483,
-      "lon": -0.726471,
-      "nic": 8,
-      "rc": 186,
-      "seen_pos": 0.547,
-      "version": 2,
-      "nic_baro": 1,
-      "nac_p": 9,
-      "nac_v": 2,
-      "sil": 3,
-      "sil_type": "perhour",
-      "gva": 2,
-      "sda": 2,
-      "alert": 0,
-      "spi": 0,
-      "mlat": [],
-      "tisb": [],
-      "messages": 215257,
-      "seen": 0.0,
-      "rssi": -8.5,
-      "dst": 14.149,
-      "dir": 303.2,
-      "registered_owner": "United Airlines",
-      "registered_owner_operator_flag_code": "UAL",
-      "origin": {
-        "iata": "EWR",
-        "icao": "KEWR",
-        "name": "Newark Liberty International Airport"
-      },
-      "destination": {
-        "iata": "TLV",
-        "icao": "LLBG",
-        "name": "Ben Gurion International Airport"
-      },
-      "airline_name": "United Airlines",
-      "airline_iata": "UA"
-    }
-  ]
+  "aircraft": []
 }
