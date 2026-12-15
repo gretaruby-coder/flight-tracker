@@ -3575,7 +3575,7 @@
     }
   },
   "BAW873": {
-    "time": 1797078042.4765434,
+    "time": 1797357044.457017,
     "route": {
       "callsign": "BAW873",
       "callsign_icao": "BAW873",
@@ -10591,7 +10591,7 @@
     }
   },
   "SAS86Y": {
-    "time": 1797270043.014383,
+    "time": 1797357044.457017,
     "route": {
       "callsign": "SAS86Y",
       "callsign_icao": "SAS86Y",
@@ -13389,7 +13389,7 @@
     }
   },
   "SWR3F": {
-    "time": 1797184526.7046826,
+    "time": 1797357044.457017,
     "route": {
       "callsign": "SWR3F",
       "callsign_icao": "SWR3F",
@@ -13769,7 +13769,7 @@
     }
   },
   "EIN173": {
-    "time": 1797186389.7752898,
+    "time": 1797357044.457017,
     "route": {
       "callsign": "EIN173",
       "callsign_icao": "EIN173",
@@ -88825,7 +88825,7 @@
     }
   },
   "AFR49ZB": {
-    "time": 1797270640.388275,
+    "time": 1797357044.457017,
     "route": {
       "callsign": "AFR49ZB",
       "callsign_icao": "AFR49ZB",
@@ -116601,44 +116601,6 @@
       }
     }
   },
-  "TOM39X": {
-    "time": 1796752234.9993696,
-    "route": {
-      "callsign": "TOM39X",
-      "callsign_icao": "TOM39X",
-      "callsign_iata": "BY39X",
-      "airline": {
-        "name": "TUI Airways",
-        "icao": "TOM",
-        "iata": "BY",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "TOMJET"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 117,
-        "iata_code": "NWI",
-        "icao_code": "EGSH",
-        "latitude": 52.6758,
-        "longitude": 1.28278,
-        "municipality": "Norwich",
-        "name": "Norwich International Airport"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 209,
-        "iata_code": "TFS",
-        "icao_code": "GCTS",
-        "latitude": 28.0445,
-        "longitude": -16.5725,
-        "municipality": "Tenerife",
-        "name": "Tenerife Sur Airport"
-      }
-    }
-  },
   "EIN6KR": {
     "time": 1797273637.4181,
     "route": {
@@ -120409,7 +120371,7 @@
     }
   },
   "EZY21CT": {
-    "time": 1797270346.2950878,
+    "time": 1797357044.457017,
     "route": {
       "callsign": "EZY21CT",
       "callsign_icao": "EZY21CT",
@@ -154870,7 +154832,7 @@
     }
   },
   "RUK4NF": {
-    "time": 1796753139.802237,
+    "time": 1797357044.457017,
     "route": {
       "callsign": "RUK4NF",
       "callsign_icao": "RUK4NF",
@@ -158928,7 +158890,7 @@
     }
   },
   "VJT453": {
-    "time": 1797262836.7856662,
+    "time": 1797357044.457017,
     "route": {
       "callsign": "VJT453",
       "callsign_icao": null,
@@ -212075,6 +212037,82 @@
         "longitude": 0.235,
         "municipality": "London",
         "name": "London Stansted Airport"
+      }
+    }
+  },
+  "VKG553": {
+    "time": 1797357044.457017,
+    "route": {
+      "callsign": "VKG553",
+      "callsign_icao": "VKG553",
+      "callsign_iata": "553",
+      "airline": {
+        "name": "SunClass Airlines",
+        "icao": "VKG",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": "VIKING"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      }
+    }
+  },
+  "CLX226": {
+    "time": 1797357044.457017,
+    "route": {
+      "callsign": "CLX226",
+      "callsign_icao": "CLX226",
+      "callsign_iata": "CV226",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "HK",
+        "country_name": "Hong Kong",
+        "elevation": 28,
+        "iata_code": "HKG",
+        "icao_code": "VHHH",
+        "latitude": 22.3089,
+        "longitude": 113.915,
+        "municipality": "Hong Kong",
+        "name": "Hong Kong International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 152,
+        "iata_code": "ANC",
+        "icao_code": "PANC",
+        "latitude": 61.1744,
+        "longitude": -149.996,
+        "municipality": "Anchorage",
+        "name": "Ted Stevens Anchorage International Airport"
       }
     }
   }
