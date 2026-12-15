@@ -3088,7 +3088,7 @@
     }
   },
   "LOG39D": {
-    "time": 1797267666.123619,
+    "time": 1797354330.4946887,
     "route": {
       "callsign": "LOG39D",
       "callsign_icao": "LOG39D",
@@ -9527,7 +9527,7 @@
     }
   },
   "BAW189": {
-    "time": 1797189336.745173,
+    "time": 1797354330.4946887,
     "route": {
       "callsign": "BAW189",
       "callsign_icao": "BAW189",
@@ -13199,7 +13199,7 @@
     }
   },
   "BAW6NC": {
-    "time": 1797183049.4195616,
+    "time": 1797354330.4946887,
     "route": {
       "callsign": "BAW6NC",
       "callsign_icao": "BAW6NC",
@@ -19956,7 +19956,7 @@
     }
   },
   "RYR3QN": {
-    "time": 1797249668.6055863,
+    "time": 1797354330.4946887,
     "route": {
       "callsign": "RYR3QN",
       "callsign_icao": "RYR3QN",
@@ -83747,7 +83747,7 @@
     }
   },
   "ELY210": {
-    "time": 1797267666.123619,
+    "time": 1797354330.4946887,
     "route": {
       "callsign": "ELY210",
       "callsign_icao": "ELY210",
@@ -102733,7 +102733,7 @@
     }
   },
   "AFR41YM": {
-    "time": 1797011727.0877976,
+    "time": 1797354330.4946887,
     "route": {
       "callsign": "AFR41YM",
       "callsign_icao": "AFR41YM",
@@ -211999,6 +211999,75 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "FIN55L": {
+    "time": 1797354330.4946887,
+    "route": {
+      "callsign": "FIN55L",
+      "callsign_icao": "FIN55L",
+      "callsign_iata": "AY55L",
+      "airline": {
+        "name": "Finnair",
+        "icao": "FIN",
+        "iata": "AY",
+        "country": "Finland",
+        "country_iso": "FI",
+        "callsign": "FINNAIR"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      },
+      "destination": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 179,
+        "iata_code": "HEL",
+        "icao_code": "EFHK",
+        "latitude": 60.3172,
+        "longitude": 24.9633,
+        "municipality": "Helsinki",
+        "name": "Helsinki Vantaa Airport"
+      }
+    }
+  },
+  "4XCNZ": {
+    "time": 1797354330.4946887,
+    "route": {
+      "callsign": "4XCNZ",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "IL",
+        "country_name": "Israel",
+        "elevation": 135,
+        "iata_code": "TLV",
+        "icao_code": "LLBG",
+        "latitude": 32.0114,
+        "longitude": 34.8867,
+        "municipality": "Tel Aviv",
+        "name": "Ben Gurion International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 27,
+        "iata_code": "PMI",
+        "icao_code": "LEPA",
+        "latitude": 39.5517,
+        "longitude": 2.73881,
+        "municipality": "Palma De Mallorca",
+        "name": "Palma de Mallorca Airport"
       }
     }
   }
