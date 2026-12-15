@@ -988,7 +988,7 @@
     }
   },
   "SSP22": {
-    "time": 1797243345.22763,
+    "time": 1797331841.480616,
     "route": {
       "callsign": "SSP22",
       "callsign_icao": null,
@@ -35304,7 +35304,7 @@
     }
   },
   "EIN15C": {
-    "time": 1797160235.7978852,
+    "time": 1797331841.480616,
     "route": {
       "callsign": "EIN15C",
       "callsign_icao": "EIN15C",
@@ -36558,7 +36558,7 @@
     }
   },
   "SWR8PZ": {
-    "time": 1797160535.2176442,
+    "time": 1797331841.480616,
     "route": {
       "callsign": "SWR8PZ",
       "callsign_icao": "SWR8PZ",
@@ -62488,7 +62488,7 @@
     }
   },
   "BAW69WL": {
-    "time": 1797244252.8848436,
+    "time": 1797331841.480616,
     "route": {
       "callsign": "BAW69WL",
       "callsign_icao": "BAW69WL",
@@ -106678,7 +106678,7 @@
     }
   },
   "ETH719": {
-    "time": 1797244841.0166497,
+    "time": 1797331841.480616,
     "route": {
       "callsign": "ETH719",
       "callsign_icao": "ETH719",
@@ -130278,7 +130278,7 @@
     }
   },
   "EXS42MN": {
-    "time": 1797231669.2584953,
+    "time": 1797331841.480616,
     "route": {
       "callsign": "EXS42MN",
       "callsign_icao": "EXS42MN",
@@ -154870,37 +154870,6 @@
         "longitude": 34.395,
         "municipality": "Sharm el-Sheikh",
         "name": "Sharm El Sheikh International Airport"
-      }
-    }
-  },
-  "GRVAB": {
-    "time": 1796727036.3672802,
-    "route": {
-      "callsign": "GRVAB",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 811,
-        "iata_code": null,
-        "icao_code": "EGHA",
-        "latitude": 50.9672,
-        "longitude": -2.15361,
-        "municipality": "Shaftesbury",
-        "name": "Compton Abbas Aerodrome"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 811,
-        "iata_code": null,
-        "icao_code": "EGHA",
-        "latitude": 50.9672,
-        "longitude": -2.15361,
-        "municipality": "Shaftesbury",
-        "name": "Compton Abbas Aerodrome"
       }
     }
   },
@@ -211533,6 +211502,44 @@
         "longitude": 14.4775,
         "municipality": "Valletta",
         "name": "Malta International Airport"
+      }
+    }
+  },
+  "AFR30J": {
+    "time": 1797331841.480616,
+    "route": {
+      "callsign": "AFR30J",
+      "callsign_icao": "AFR30J",
+      "callsign_iata": "AF30J",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1026,
+        "iata_code": "ATL",
+        "icao_code": "KATL",
+        "latitude": 33.6367,
+        "longitude": -84.4281,
+        "municipality": "Atlanta",
+        "name": "Hartsfield Jackson Atlanta International Airport"
       }
     }
   }
