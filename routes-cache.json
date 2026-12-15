@@ -3537,7 +3537,7 @@
     }
   },
   "UAE62T": {
-    "time": 1797255332.7233043,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "UAE62T",
       "callsign_icao": "UAE62T",
@@ -3841,7 +3841,7 @@
     }
   },
   "BAW6RB": {
-    "time": 1797172528.8461738,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "BAW6RB",
       "callsign_icao": "BAW6RB",
@@ -4943,7 +4943,7 @@
     }
   },
   "RJA111": {
-    "time": 1797170457.5391655,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "RJA111",
       "callsign_icao": "RJA111",
@@ -12401,7 +12401,7 @@
     }
   },
   "BAW867": {
-    "time": 1797255054.1940072,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "BAW867",
       "callsign_icao": "BAW867",
@@ -40569,7 +40569,7 @@
     }
   },
   "VIR129R": {
-    "time": 1797256243.241956,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "VIR129R",
       "callsign_icao": "VIR129R",
@@ -65528,7 +65528,7 @@
     }
   },
   "AUA3NX": {
-    "time": 1797256243.241956,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "AUA3NX",
       "callsign_icao": "AUA3NX",
@@ -75484,7 +75484,7 @@
     }
   },
   "RYR8LD": {
-    "time": 1797189034.1629076,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "RYR8LD",
       "callsign_icao": "RYR8LD",
@@ -92929,7 +92929,7 @@
     }
   },
   "EZY49CG": {
-    "time": 1797179726.9590847,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "EZY49CG",
       "callsign_icao": "EZY49CG",
@@ -195980,7 +195980,7 @@
     }
   },
   "QTR33R": {
-    "time": 1797168033.5820868,
+    "time": 1797342930.7725067,
     "route": {
       "callsign": "QTR33R",
       "callsign_icao": "QTR33R",
@@ -211702,6 +211702,82 @@
         "longitude": 4.76389,
         "municipality": "Amsterdam",
         "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "CFG3759": {
+    "time": 1797342930.7725067,
+    "route": {
+      "callsign": "CFG3759",
+      "callsign_icao": "CFG3759",
+      "callsign_iata": "DE3759",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "JM",
+        "country_name": "Jamaica",
+        "elevation": 4,
+        "iata_code": "MBJ",
+        "icao_code": "MKJS",
+        "latitude": 18.5037,
+        "longitude": -77.9134,
+        "municipality": "Montego Bay",
+        "name": "Sangster International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "D84456": {
+    "time": 1797342930.7725067,
+    "route": {
+      "callsign": "D84456",
+      "callsign_icao": "NSZ4456",
+      "callsign_iata": "D84456",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
       }
     }
   }
