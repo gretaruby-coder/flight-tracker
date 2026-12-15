@@ -16916,7 +16916,7 @@
     }
   },
   "ROU2080": {
-    "time": 1797279931.093055,
+    "time": 1797376539.7998145,
     "route": {
       "callsign": "ROU2080",
       "callsign_icao": "ROU2080",
@@ -212272,6 +212272,44 @@
         "longitude": 31.4056,
         "municipality": "Cairo",
         "name": "Cairo International Airport"
+      }
+    }
+  },
+  "EZY19LY": {
+    "time": 1797376539.7998145,
+    "route": {
+      "callsign": "EZY19LY",
+      "callsign_icao": "EZY19LY",
+      "callsign_iata": "U219LY",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 20,
+        "iata_code": "DLM",
+        "icao_code": "LTBS",
+        "latitude": 36.7131,
+        "longitude": 28.7925,
+        "municipality": "Dalaman",
+        "name": "Dalaman International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
