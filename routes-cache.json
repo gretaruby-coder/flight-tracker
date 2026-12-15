@@ -6273,7 +6273,7 @@
     }
   },
   "DAL37": {
-    "time": 1797265534.1388366,
+    "time": 1797355536.6153984,
     "route": {
       "callsign": "DAL37",
       "callsign_icao": "DAL37",
@@ -13465,7 +13465,7 @@
     }
   },
   "KLM40J": {
-    "time": 1797269132.5954607,
+    "time": 1797355536.6153984,
     "route": {
       "callsign": "KLM40J",
       "callsign_icao": "KLM40J",
@@ -72406,7 +72406,7 @@
     }
   },
   "DLH1CK": {
-    "time": 1797269132.5954607,
+    "time": 1797355536.6153984,
     "route": {
       "callsign": "DLH1CK",
       "callsign_icao": "DLH1CK",
@@ -73356,7 +73356,7 @@
     }
   },
   "NSZ4458": {
-    "time": 1797186389.7752898,
+    "time": 1797355536.6153984,
     "route": {
       "callsign": "NSZ4458",
       "callsign_icao": "NSZ4458",
@@ -114768,7 +114768,7 @@
     }
   },
   "ETD47": {
-    "time": 1797096927.7795038,
+    "time": 1797355536.6153984,
     "route": {
       "callsign": "ETD47",
       "callsign_icao": "ETD47",
@@ -124917,7 +124917,7 @@
     }
   },
   "AAL141": {
-    "time": 1797183328.4631922,
+    "time": 1797355536.6153984,
     "route": {
       "callsign": "AAL141",
       "callsign_icao": "AAL141",
@@ -144347,7 +144347,7 @@
     }
   },
   "FDX38": {
-    "time": 1797106542.8430715,
+    "time": 1797355536.6153984,
     "route": {
       "callsign": "FDX38",
       "callsign_icao": "FDX38",
@@ -154790,37 +154790,6 @@
         "longitude": 9.15178,
         "municipality": "Billund",
         "name": "Billund Airport"
-      }
-    }
-  },
-  "NJE8NJ": {
-    "time": 1796750726.3102016,
-    "route": {
-      "callsign": "NJE8NJ",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 36,
-        "iata_code": "PHL",
-        "icao_code": "KPHL",
-        "latitude": 39.8719,
-        "longitude": -75.2411,
-        "municipality": "Philadelphia",
-        "name": "Philadelphia International Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 54,
-        "iata_code": "HYA",
-        "icao_code": "KHYA",
-        "latitude": 41.6693,
-        "longitude": -70.2804,
-        "municipality": "Hyannis",
-        "name": "Barnstable Municipal Boardman Polando Field"
       }
     }
   },
@@ -212068,6 +212037,82 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
+      }
+    }
+  },
+  "EJU46UM": {
+    "time": 1797355536.6153984,
+    "route": {
+      "callsign": "EJU46UM",
+      "callsign_icao": "EJU46UM",
+      "callsign_iata": "EC46UM",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 768,
+        "iata_code": "MXP",
+        "icao_code": "LIMC",
+        "latitude": 45.6306,
+        "longitude": 8.72811,
+        "municipality": "Milan",
+        "name": "Malpensa International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CZ",
+        "country_name": "Czech Republic",
+        "elevation": 1247,
+        "iata_code": "PRG",
+        "icao_code": "LKPR",
+        "latitude": 50.1008,
+        "longitude": 14.26,
+        "municipality": "Prague",
+        "name": "V\u00e1clav Havel Airport Prague"
+      }
+    }
+  },
+  "WUK405": {
+    "time": 1797355536.6153984,
+    "route": {
+      "callsign": "WUK405",
+      "callsign_icao": "WUK405",
+      "callsign_iata": "W9405",
+      "airline": {
+        "name": "Wizz Air UK",
+        "icao": "WUK",
+        "iata": "W9",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
