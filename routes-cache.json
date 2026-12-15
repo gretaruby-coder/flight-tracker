@@ -17448,7 +17448,7 @@
     }
   },
   "SWR39L": {
-    "time": 1797195035.994972,
+    "time": 1797366333.511472,
     "route": {
       "callsign": "SWR39L",
       "callsign_icao": "SWR39L",
@@ -43139,7 +43139,7 @@
     }
   },
   "BAW467": {
-    "time": 1797279931.093055,
+    "time": 1797366333.511472,
     "route": {
       "callsign": "BAW467",
       "callsign_icao": "BAW467",
@@ -87122,7 +87122,7 @@
     }
   },
   "VIR384": {
-    "time": 1797194439.0407324,
+    "time": 1797366333.511472,
     "route": {
       "callsign": "VIR384",
       "callsign_icao": "VIR384",
@@ -113119,44 +113119,6 @@
         "longitude": 4.76389,
         "municipality": "Amsterdam",
         "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 526,
-        "iata_code": "LTN",
-        "icao_code": "EGGW",
-        "latitude": 51.8747,
-        "longitude": -0.36833,
-        "municipality": "London",
-        "name": "London Luton Airport"
-      }
-    }
-  },
-  "EZY12ML": {
-    "time": 1796761528.788039,
-    "route": {
-      "callsign": "EZY12ML",
-      "callsign_icao": "EZY12ML",
-      "callsign_iata": "U212ML",
-      "airline": {
-        "name": "easyJet",
-        "icao": "EZY",
-        "iata": "U2",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "EASY"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 135,
-        "iata_code": "EDI",
-        "icao_code": "EGPH",
-        "latitude": 55.95015,
-        "longitude": -3.37229,
-        "municipality": "Edinburgh",
-        "name": "Edinburgh Airport"
       },
       "destination": {
         "country_iso_name": "GB",
@@ -154763,7 +154725,7 @@
     }
   },
   "EZS68ZC": {
-    "time": 1797279037.2084446,
+    "time": 1797366333.511472,
     "route": {
       "callsign": "EZS68ZC",
       "callsign_icao": "EZS68ZC",
@@ -212089,6 +212051,113 @@
         "longitude": 0.235,
         "municipality": "London",
         "name": "London Stansted Airport"
+      }
+    }
+  },
+  "DLH9901": {
+    "time": 1797366333.511472,
+    "route": {
+      "callsign": "DLH9901",
+      "callsign_icao": "DLH9901",
+      "callsign_iata": "LH9901",
+      "airline": {
+        "name": "Lufthansa",
+        "icao": "DLH",
+        "iata": "LH",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "LUFTHANSA"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 123,
+        "iata_code": "BLQ",
+        "icao_code": "LIPE",
+        "latitude": 44.5354,
+        "longitude": 11.2887,
+        "municipality": "Bologna",
+        "name": "Bologna Guglielmo Marconi Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "EZY65GN": {
+    "time": 1797366333.511472,
+    "route": {
+      "callsign": "EZY65GN",
+      "callsign_icao": "EZY65GN",
+      "callsign_iata": "U265GN",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "NJE7JD": {
+    "time": 1797366333.511472,
+    "route": {
+      "callsign": "NJE7JD",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 46,
+        "iata_code": "SNN",
+        "icao_code": "EINN",
+        "latitude": 52.702,
+        "longitude": -8.92482,
+        "municipality": "Shannon",
+        "name": "Shannon Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 598,
+        "iata_code": "BQH",
+        "icao_code": "EGKB",
+        "latitude": 51.3308,
+        "longitude": 0.0325,
+        "municipality": "London",
+        "name": "London Biggin Hill Airport"
       }
     }
   }
