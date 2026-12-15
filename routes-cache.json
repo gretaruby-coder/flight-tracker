@@ -18360,7 +18360,7 @@
     }
   },
   "KLM61T": {
-    "time": 1797195035.994972,
+    "time": 1797367837.672443,
     "route": {
       "callsign": "KLM61T",
       "callsign_icao": "KLM61T",
@@ -18436,7 +18436,7 @@
     }
   },
   "CCA938": {
-    "time": 1797194738.1751,
+    "time": 1797367837.672443,
     "route": {
       "callsign": "CCA938",
       "callsign_icao": "CCA938",
@@ -20184,7 +20184,7 @@
     }
   },
   "UAL122": {
-    "time": 1797199836.4508116,
+    "time": 1797367837.672443,
     "route": {
       "callsign": "UAL122",
       "callsign_icao": "UAL122",
@@ -81436,7 +81436,7 @@
     }
   },
   "EZY94CU": {
-    "time": 1797243345.22763,
+    "time": 1797367837.672443,
     "route": {
       "callsign": "EZY94CU",
       "callsign_icao": "EZY94CU",
@@ -101517,7 +101517,7 @@
     }
   },
   "BAW105": {
-    "time": 1797280253.4915924,
+    "time": 1797367837.672443,
     "route": {
       "callsign": "BAW105",
       "callsign_icao": "BAW105",
@@ -130969,7 +130969,7 @@
     }
   },
   "TOM259": {
-    "time": 1796764535.5343788,
+    "time": 1797367837.672443,
     "route": {
       "callsign": "TOM259",
       "callsign_icao": "TOM259",
@@ -135373,7 +135373,7 @@
     }
   },
   "RYR70EB": {
-    "time": 1797104434.4750786,
+    "time": 1797367837.672443,
     "route": {
       "callsign": "RYR70EB",
       "callsign_icao": "RYR70EB",
@@ -142468,7 +142468,7 @@
     }
   },
   "EZY41MZ": {
-    "time": 1797074436.9655607,
+    "time": 1797367837.672443,
     "route": {
       "callsign": "EZY41MZ",
       "callsign_icao": "EZY41MZ",
@@ -212196,6 +212196,82 @@
         "longitude": 0.235,
         "municipality": "London",
         "name": "London Stansted Airport"
+      }
+    }
+  },
+  "NSZ3701": {
+    "time": 1797367837.672443,
+    "route": {
+      "callsign": "NSZ3701",
+      "callsign_icao": "NSZ3701",
+      "callsign_iata": "D83701",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 10,
+        "iata_code": "AAL",
+        "icao_code": "EKYT",
+        "latitude": 57.09276,
+        "longitude": 9.84924,
+        "municipality": "Aalborg",
+        "name": "Aalborg Airport"
+      }
+    }
+  },
+  "TOM479": {
+    "time": 1797367837.672443,
+    "route": {
+      "callsign": "TOM479",
+      "callsign_icao": "TOM479",
+      "callsign_iata": "BY479",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 33,
+        "iata_code": "MLB",
+        "icao_code": "KMLB",
+        "latitude": 28.1028,
+        "longitude": -80.6453,
+        "municipality": "Melbourne",
+        "name": "Melbourne Orlando International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 135,
+        "iata_code": "EDI",
+        "icao_code": "EGPH",
+        "latitude": 55.95015,
+        "longitude": -3.37229,
+        "municipality": "Edinburgh",
+        "name": "Edinburgh Airport"
       }
     }
   }
