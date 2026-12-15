@@ -22077,7 +22077,7 @@
     }
   },
   "BAW83": {
-    "time": 1797289267.7682211,
+    "time": 1797375931.1330943,
     "route": {
       "callsign": "BAW83",
       "callsign_icao": "BAW83",
@@ -22343,7 +22343,7 @@
     }
   },
   "VIR411Y": {
-    "time": 1797289267.7682211,
+    "time": 1797375931.1330943,
     "route": {
       "callsign": "VIR411Y",
       "callsign_icao": "VIR411Y",
@@ -154800,44 +154800,6 @@
       }
     }
   },
-  "EFW9755": {
-    "time": 1796771128.9484065,
-    "route": {
-      "callsign": "EFW9755",
-      "callsign_icao": "EFW9755",
-      "callsign_iata": "A09755",
-      "airline": {
-        "name": "BA Euroflyer",
-        "icao": "EFW",
-        "iata": "A0",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "Griffin"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 327,
-        "iata_code": "BHX",
-        "icao_code": "EGBB",
-        "latitude": 52.4539,
-        "longitude": -1.74803,
-        "municipality": "Birmingham",
-        "name": "Birmingham International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      }
-    }
-  },
   "BCS528": {
     "time": 1796772328.2370563,
     "route": {
@@ -212272,6 +212234,44 @@
         "longitude": 9.70417,
         "municipality": "Milan",
         "name": "Milan Bergamo Airport"
+      }
+    }
+  },
+  "MSR982": {
+    "time": 1797375931.1330943,
+    "route": {
+      "callsign": "MSR982",
+      "callsign_icao": "MSR982",
+      "callsign_iata": "MS982",
+      "airline": {
+        "name": "Egyptair",
+        "icao": "MSR",
+        "iata": "MS",
+        "country": "Egypt",
+        "country_iso": "EG",
+        "callsign": "EGYPTAIR"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 312,
+        "iata_code": "IAD",
+        "icao_code": "KIAD",
+        "latitude": 38.9445,
+        "longitude": -77.4558,
+        "municipality": "Washington",
+        "name": "Washington Dulles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "EG",
+        "country_name": "Egypt",
+        "elevation": 382,
+        "iata_code": "CAI",
+        "icao_code": "HECA",
+        "latitude": 30.1219,
+        "longitude": 31.4056,
+        "municipality": "Cairo",
+        "name": "Cairo International Airport"
       }
     }
   }
