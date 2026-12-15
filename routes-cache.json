@@ -34848,7 +34848,7 @@
     }
   },
   "ACA851": {
-    "time": 1797170727.7797196,
+    "time": 1797342044.06176,
     "route": {
       "callsign": "ACA851",
       "callsign_icao": "ACA851",
@@ -66934,7 +66934,7 @@
     }
   },
   "SWR8T": {
-    "time": 1796832937.0757537,
+    "time": 1797342044.06176,
     "route": {
       "callsign": "SWR8T",
       "callsign_icao": "SWR8T",
@@ -111262,7 +111262,7 @@
     }
   },
   "BAW22G": {
-    "time": 1797170457.5391655,
+    "time": 1797342044.06176,
     "route": {
       "callsign": "BAW22G",
       "callsign_icao": "BAW22G",
@@ -112837,7 +112837,7 @@
     }
   },
   "EZY51YF": {
-    "time": 1797255332.7233043,
+    "time": 1797342044.06176,
     "route": {
       "callsign": "EZY51YF",
       "callsign_icao": "EZY51YF",
@@ -148505,44 +148505,6 @@
         "longitude": -15.3866,
         "municipality": "Gran Canaria Island",
         "name": "Gran Canaria Airport"
-      }
-    }
-  },
-  "UAL906": {
-    "time": 1796737235.292598,
-    "route": {
-      "callsign": "UAL906",
-      "callsign_icao": "UAL906",
-      "callsign_iata": "UA906",
-      "airline": {
-        "name": "United Airlines",
-        "icao": "UAL",
-        "iata": "UA",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "UNITED"
-      },
-      "origin": {
-        "country_iso_name": "DE",
-        "country_name": "Germany",
-        "elevation": 364,
-        "iata_code": "FRA",
-        "icao_code": "EDDF",
-        "latitude": 50.03333,
-        "longitude": 8.57056,
-        "municipality": "Frankfurt am Main",
-        "name": "Frankfurt am Main Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 672,
-        "iata_code": "ORD",
-        "icao_code": "KORD",
-        "latitude": 41.9786,
-        "longitude": -87.9048,
-        "municipality": "Chicago",
-        "name": "Chicago O'Hare International Airport"
       }
     }
   },
@@ -211602,6 +211564,75 @@
         "longitude": 17.9186,
         "municipality": "Stockholm",
         "name": "Stockholm-Arlanda Airport"
+      }
+    }
+  },
+  "MFLYI": {
+    "time": 1797342044.06176,
+    "route": {
+      "callsign": "MFLYI",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 598,
+        "iata_code": "BQH",
+        "icao_code": "EGKB",
+        "latitude": 51.3308,
+        "longitude": 0.0325,
+        "municipality": "London",
+        "name": "London Biggin Hill Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 27,
+        "iata_code": "PMI",
+        "icao_code": "LEPA",
+        "latitude": 39.5517,
+        "longitude": 2.73881,
+        "municipality": "Palma De Mallorca",
+        "name": "Palma de Mallorca Airport"
+      }
+    }
+  },
+  "SWR41G": {
+    "time": 1797342044.06176,
+    "route": {
+      "callsign": "SWR41G",
+      "callsign_icao": "SWR41G",
+      "callsign_iata": "LX41G",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
       }
     }
   }
