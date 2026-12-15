@@ -4107,7 +4107,7 @@
     }
   },
   "DAL20": {
-    "time": 1797243935.6710055,
+    "time": 1797330336.0798411,
     "route": {
       "callsign": "DAL20",
       "callsign_icao": "DAL20",
@@ -34582,7 +34582,7 @@
     }
   },
   "UAL879": {
-    "time": 1797157850.5040214,
+    "time": 1797330336.0798411,
     "route": {
       "callsign": "UAL879",
       "callsign_icao": "UAL879",
@@ -37349,7 +37349,7 @@
     }
   },
   "AAL21": {
-    "time": 1797163833.9850154,
+    "time": 1797330336.0798411,
     "route": {
       "callsign": "AAL21",
       "callsign_icao": "AAL21",
@@ -61576,7 +61576,7 @@
     }
   },
   "DLH7LM": {
-    "time": 1797243935.6710055,
+    "time": 1797330336.0798411,
     "route": {
       "callsign": "DLH7LM",
       "callsign_icao": "DLH7LM",
@@ -61728,7 +61728,7 @@
     }
   },
   "AFR38SJ": {
-    "time": 1797243036.2833405,
+    "time": 1797330336.0798411,
     "route": {
       "callsign": "AFR38SJ",
       "callsign_icao": "AFR38SJ",
@@ -61766,7 +61766,7 @@
     }
   },
   "THY1BE": {
-    "time": 1797159036.7248447,
+    "time": 1797330336.0798411,
     "route": {
       "callsign": "THY1BE",
       "callsign_icao": "THY1BE",
@@ -81360,7 +81360,7 @@
     }
   },
   "AIC13V": {
-    "time": 1797159036.7248447,
+    "time": 1797330336.0798411,
     "route": {
       "callsign": "AIC13V",
       "callsign_icao": "AIC13V",
@@ -204730,7 +204730,7 @@
     }
   },
   "AFR22N": {
-    "time": 1797243645.18071,
+    "time": 1797330336.0798411,
     "route": {
       "callsign": "AFR22N",
       "callsign_icao": "AFR22N",
@@ -211312,6 +211312,75 @@
         "longitude": 33.6249,
         "municipality": "Larnaca",
         "name": "Larnaca International Airport"
+      }
+    }
+  },
+  "JFA62Q": {
+    "time": 1797330336.0798411,
+    "route": {
+      "callsign": "JFA62Q",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 726,
+        "iata_code": "DIJ",
+        "icao_code": "LFSD",
+        "latitude": 47.2689,
+        "longitude": 5.09,
+        "municipality": "Dijon/Longvic",
+        "name": "Dijon-Bourgogne Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 256,
+        "iata_code": "CFR",
+        "icao_code": "LFRK",
+        "latitude": 49.1733,
+        "longitude": -0.45,
+        "municipality": "Caen/Carpiquet",
+        "name": "Caen-Carpiquet Airport"
+      }
+    }
+  },
+  "EFW33LD": {
+    "time": 1797330336.0798411,
+    "route": {
+      "callsign": "EFW33LD",
+      "callsign_icao": "EFW33LD",
+      "callsign_iata": "A033LD",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 162,
+        "iata_code": "BOD",
+        "icao_code": "LFBD",
+        "latitude": 44.8283,
+        "longitude": -0.71556,
+        "municipality": "Bordeaux/M\u00e9rignac",
+        "name": "Bordeaux-M\u00e9rignac Airport"
       }
     }
   }
