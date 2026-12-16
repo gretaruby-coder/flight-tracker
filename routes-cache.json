@@ -76,7 +76,7 @@
     }
   },
   "UAL949": {
-    "time": 1797257129.5224826,
+    "time": 1797429931.6222131,
     "route": {
       "callsign": "UAL949",
       "callsign_icao": "UAL949",
@@ -2784,7 +2784,7 @@
     }
   },
   "EIN52V": {
-    "time": 1797257741.1532593,
+    "time": 1797429931.6222131,
     "route": {
       "callsign": "EIN52V",
       "callsign_icao": "EIN52V",
@@ -53064,7 +53064,7 @@
     }
   },
   "BAW947L": {
-    "time": 1797342345.0727105,
+    "time": 1797429931.6222131,
     "route": {
       "callsign": "BAW947L",
       "callsign_icao": "BAW947L",
@@ -59296,7 +59296,7 @@
     }
   },
   "RYR77YZ": {
-    "time": 1797275436.3675795,
+    "time": 1797429931.6222131,
     "route": {
       "callsign": "RYR77YZ",
       "callsign_icao": "RYR77YZ",
@@ -125290,7 +125290,7 @@
     }
   },
   "EXS44UW": {
-    "time": 1797281139.501763,
+    "time": 1797429931.6222131,
     "route": {
       "callsign": "EXS44UW",
       "callsign_icao": "EXS44UW",
@@ -212486,6 +212486,82 @@
         "longitude": 11.1004,
         "municipality": "Oslo",
         "name": "Oslo Airport, Gardermoen"
+      }
+    }
+  },
+  "EZY27GH": {
+    "time": 1797429931.6222131,
+    "route": {
+      "callsign": "EZY27GH",
+      "callsign_icao": "EZY27GH",
+      "callsign_iata": "U227GH",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 250,
+        "iata_code": "AGA",
+        "icao_code": "GMAD",
+        "latitude": 30.32248,
+        "longitude": -9.412,
+        "municipality": "Agadir (Temsia)",
+        "name": "Al Massira Airport"
+      }
+    }
+  },
+  "RYR94VK": {
+    "time": 1797429931.6222131,
+    "route": {
+      "callsign": "RYR94VK",
+      "callsign_icao": "RYR94VK",
+      "callsign_iata": "FR94VK",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 294,
+        "iata_code": "NAP",
+        "icao_code": "LIRN",
+        "latitude": 40.886,
+        "longitude": 14.2908,
+        "municipality": "N\u00e1poli",
+        "name": "Naples International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
