@@ -8356,7 +8356,7 @@
     }
   },
   "ITY247": {
-    "time": 1797270346.2950878,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "ITY247",
       "callsign_icao": "ITY247",
@@ -12211,7 +12211,7 @@
     }
   },
   "VIR23X": {
-    "time": 1797270640.388275,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "VIR23X",
       "callsign_icao": "VIR23X",
@@ -48266,7 +48266,7 @@
     }
   },
   "EFW12LS": {
-    "time": 1796913937.5180776,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "EFW12LS",
       "callsign_icao": "EFW12LS",
@@ -66782,7 +66782,7 @@
     }
   },
   "EZY39TH": {
-    "time": 1797173434.5798454,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "EZY39TH",
       "callsign_icao": "EZY39TH",
@@ -71836,7 +71836,7 @@
     }
   },
   "THY6VQ": {
-    "time": 1797353440.358189,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "THY6VQ",
       "callsign_icao": "THY6VQ",
@@ -72368,7 +72368,7 @@
     }
   },
   "BAW393R": {
-    "time": 1797354641.7117298,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "BAW393R",
       "callsign_icao": "BAW393R",
@@ -73014,7 +73014,7 @@
     }
   },
   "EZY47CG": {
-    "time": 1797191730.766952,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "EZY47CG",
       "callsign_icao": "EZY47CG",
@@ -73242,7 +73242,7 @@
     }
   },
   "NSZ4458": {
-    "time": 1797355536.6153984,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "NSZ4458",
       "callsign_icao": "NSZ4458",
@@ -92739,7 +92739,7 @@
     }
   },
   "WUK1CG": {
-    "time": 1797180927.3001266,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "WUK1CG",
       "callsign_icao": "WUK1CG",
@@ -93195,7 +93195,7 @@
     }
   },
   "EZY84EB": {
-    "time": 1797354641.7117298,
+    "time": 1797442534.7133605,
     "route": {
       "callsign": "EZY84EB",
       "callsign_icao": "EZY84EB",
@@ -212849,6 +212849,82 @@
         "longitude": 24.9633,
         "municipality": "Helsinki",
         "name": "Helsinki Vantaa Airport"
+      }
+    }
+  },
+  "VKG567": {
+    "time": 1797442534.7133605,
+    "route": {
+      "callsign": "VKG567",
+      "callsign_icao": "VKG567",
+      "callsign_iata": "567",
+      "airline": {
+        "name": "SunClass Airlines",
+        "icao": "VKG",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": "VIKING"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      }
+    }
+  },
+  "EZY23TA": {
+    "time": 1797442534.7133605,
+    "route": {
+      "callsign": "EZY23TA",
+      "callsign_icao": "EZY23TA",
+      "callsign_iata": "U223TA",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 27,
+        "iata_code": "PMI",
+        "icao_code": "LEPA",
+        "latitude": 39.5517,
+        "longitude": 2.73881,
+        "municipality": "Palma De Mallorca",
+        "name": "Palma de Mallorca Airport"
       }
     }
   }
