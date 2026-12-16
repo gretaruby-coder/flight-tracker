@@ -23217,7 +23217,7 @@
     }
   },
   "ACA832": {
-    "time": 1797312651.310422,
+    "time": 1797399636.0302587,
     "route": {
       "callsign": "ACA832",
       "callsign_icao": "ACA832",
@@ -31891,7 +31891,7 @@
     }
   },
   "BAW250": {
-    "time": 1797228061.9981415,
+    "time": 1797399636.0302587,
     "route": {
       "callsign": "BAW250",
       "callsign_icao": "BAW250",
@@ -79543,7 +79543,7 @@
     }
   },
   "BAW64M": {
-    "time": 1797228061.9981415,
+    "time": 1797399636.0302587,
     "route": {
       "callsign": "BAW64M",
       "callsign_icao": "BAW64M",
@@ -211892,6 +211892,82 @@
         "longitude": -157.92423,
         "municipality": "Honolulu",
         "name": "Daniel K Inouye International Airport"
+      }
+    }
+  },
+  "AAL198": {
+    "time": 1797399636.0302587,
+    "route": {
+      "callsign": "AAL198",
+      "callsign_icao": "AAL198",
+      "callsign_iata": "AA198",
+      "airline": {
+        "name": "American Airlines",
+        "icao": "AAL",
+        "iata": "AA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "AMERICAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 768,
+        "iata_code": "MXP",
+        "icao_code": "LIMC",
+        "latitude": 45.6306,
+        "longitude": 8.72811,
+        "municipality": "Milan",
+        "name": "Malpensa International Airport"
+      }
+    }
+  },
+  "GRB388": {
+    "time": 1797399636.0302587,
+    "route": {
+      "callsign": "GRB388",
+      "callsign_icao": "GRB388",
+      "callsign_iata": "388",
+      "airline": {
+        "name": "Phoenix Air",
+        "icao": "GRB",
+        "iata": null,
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 496,
+        "iata_code": "YQX",
+        "icao_code": "CYQX",
+        "latitude": 48.9369,
+        "longitude": -54.5681,
+        "municipality": "Gander",
+        "name": "Gander International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1649,
+        "iata_code": "HHN",
+        "icao_code": "EDFH",
+        "latitude": 49.9487,
+        "longitude": 7.26389,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt-Hahn Airport"
       }
     }
   }
