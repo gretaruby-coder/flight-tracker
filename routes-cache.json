@@ -2974,7 +2974,7 @@
     }
   },
   "ASA100": {
-    "time": 1797250542.238587,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "ASA100",
       "callsign_icao": "ASA100",
@@ -9261,7 +9261,7 @@
     }
   },
   "BAW482P": {
-    "time": 1797258657.6402159,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "BAW482P",
       "callsign_icao": "BAW482P",
@@ -26326,7 +26326,7 @@
     }
   },
   "BAW902N": {
-    "time": 1797249668.6055863,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "BAW902N",
       "callsign_icao": "BAW902N",
@@ -39923,7 +39923,7 @@
     }
   },
   "KLM757": {
-    "time": 1797333042.5303164,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "KLM757",
       "callsign_icao": "KLM757",
@@ -41785,7 +41785,7 @@
     }
   },
   "BAW3KG": {
-    "time": 1797247859.5512817,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "BAW3KG",
       "callsign_icao": "BAW3KG",
@@ -45993,7 +45993,7 @@
     }
   },
   "EZY25UE": {
-    "time": 1797248128.9222765,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "EZY25UE",
       "callsign_icao": "EZY25UE",
@@ -50494,7 +50494,7 @@
     }
   },
   "CFE03C": {
-    "time": 1797334256.9302864,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "CFE03C",
       "callsign_icao": "CFE03C",
@@ -63552,7 +63552,7 @@
     }
   },
   "BAW975R": {
-    "time": 1797332129.9084666,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "BAW975R",
       "callsign_icao": "BAW975R",
@@ -63780,7 +63780,7 @@
     }
   },
   "ASL32Y": {
-    "time": 1797335730.1304474,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "ASL32Y",
       "callsign_icao": "ASL32Y",
@@ -64578,7 +64578,7 @@
     }
   },
   "AAL56": {
-    "time": 1797335730.1304474,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "AAL56",
       "callsign_icao": "AAL56",
@@ -155166,44 +155166,6 @@
       }
     }
   },
-  "AFR178": {
-    "time": 1796817331.5200582,
-    "route": {
-      "callsign": "AFR178",
-      "callsign_icao": "AFR178",
-      "callsign_iata": "AF178",
-      "airline": {
-        "name": "Air France",
-        "icao": "AFR",
-        "iata": "AF",
-        "country": "France",
-        "country_iso": "FR",
-        "callsign": "AIRFRANS"
-      },
-      "origin": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 392,
-        "iata_code": "CDG",
-        "icao_code": "LFPG",
-        "latitude": 49.0128,
-        "longitude": 2.55,
-        "municipality": "Paris",
-        "name": "Charles de Gaulle International Airport"
-      },
-      "destination": {
-        "country_iso_name": "MX",
-        "country_name": "Mexico",
-        "elevation": 7316,
-        "iata_code": "MEX",
-        "icao_code": "MMMX",
-        "latitude": 19.4363,
-        "longitude": -99.0721,
-        "municipality": "Mexico City",
-        "name": "Licenciado Benito Juarez International Airport"
-      }
-    }
-  },
   "GNWFC": {
     "time": 1797168658.1046193,
     "route": {
@@ -178423,7 +178385,7 @@
     }
   },
   "EIN34J": {
-    "time": 1797333343.3855796,
+    "time": 1797422136.044593,
     "route": {
       "callsign": "EIN34J",
       "callsign_icao": "EIN34J",
@@ -212203,6 +212165,44 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "DAL257": {
+    "time": 1797422136.044593,
+    "route": {
+      "callsign": "DAL257",
+      "callsign_icao": "DAL257",
+      "callsign_iata": "DL257",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 20,
+        "iata_code": "BOS",
+        "icao_code": "KBOS",
+        "latitude": 42.3643,
+        "longitude": -71.0052,
+        "municipality": "Boston",
+        "name": "Logan International Airport"
       }
     }
   }
