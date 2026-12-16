@@ -24813,7 +24813,7 @@
     }
   },
   "AAL730": {
-    "time": 1797153036.9470098,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "AAL730",
       "callsign_icao": "AAL730",
@@ -25193,7 +25193,7 @@
     }
   },
   "BAW911U": {
-    "time": 1797321328.501799,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "BAW911U",
       "callsign_icao": "BAW911U",
@@ -58726,7 +58726,7 @@
     }
   },
   "EZY26NC": {
-    "time": 1797258333.4623306,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "EZY26NC",
       "callsign_icao": "EZY26NC",
@@ -59524,7 +59524,7 @@
     }
   },
   "RYR45MB": {
-    "time": 1797115535.526868,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "RYR45MB",
       "callsign_icao": "RYR45MB",
@@ -62944,7 +62944,7 @@
     }
   },
   "RYR2LT": {
-    "time": 1797289841.0859053,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "RYR2LT",
       "callsign_icao": "RYR2LT",
@@ -101973,7 +101973,7 @@
     }
   },
   "WZZ8409": {
-    "time": 1797148858.0604618,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "WZZ8409",
       "callsign_icao": "WZZ8409",
@@ -103410,7 +103410,7 @@
     }
   },
   "EWG9XB": {
-    "time": 1797237053.0756288,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "EWG9XB",
       "callsign_icao": "EWG9XB",
@@ -126468,7 +126468,7 @@
     }
   },
   "WMT656Q": {
-    "time": 1797235530.398022,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "WMT656Q",
       "callsign_icao": "WMT656Q",
@@ -198758,7 +198758,7 @@
     }
   },
   "EZY94FP": {
-    "time": 1797227726.7455285,
+    "time": 1797408940.7623491,
     "route": {
       "callsign": "EZY94FP",
       "callsign_icao": "EZY94FP",
@@ -211726,6 +211726,82 @@
         "longitude": 17.9186,
         "municipality": "Stockholm",
         "name": "Stockholm-Arlanda Airport"
+      }
+    }
+  },
+  "TOM2FG": {
+    "time": 1797408940.7623491,
+    "route": {
+      "callsign": "TOM2FG",
+      "callsign_icao": "TOM2FG",
+      "callsign_iata": "BY2FG",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "EG",
+        "country_name": "Egypt",
+        "elevation": 143,
+        "iata_code": "SSH",
+        "icao_code": "HESH",
+        "latitude": 27.9773,
+        "longitude": 34.395,
+        "municipality": "Sharm el-Sheikh",
+        "name": "Sharm El Sheikh International Airport"
+      }
+    }
+  },
+  "NSZ5336": {
+    "time": 1797408940.7623491,
+    "route": {
+      "callsign": "NSZ5336",
+      "callsign_icao": "NSZ5336",
+      "callsign_iata": "D85336",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 29,
+        "iata_code": "SVG",
+        "icao_code": "ENZV",
+        "latitude": 58.8767,
+        "longitude": 5.63778,
+        "municipality": "Stavanger",
+        "name": "Stavanger Airport, Sola"
       }
     }
   }
