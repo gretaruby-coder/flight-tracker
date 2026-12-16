@@ -22609,7 +22609,7 @@
     }
   },
   "DLH445": {
-    "time": 1797140127.7206511,
+    "time": 1797398733.5699098,
     "route": {
       "callsign": "DLH445",
       "callsign_icao": "DLH445",
@@ -140785,44 +140785,6 @@
       }
     }
   },
-  "AIC119": {
-    "time": 1796793636.4078364,
-    "route": {
-      "callsign": "AIC119",
-      "callsign_icao": "AIC119",
-      "callsign_iata": "AI119",
-      "airline": {
-        "name": "Air India",
-        "icao": "AIC",
-        "iata": "AI",
-        "country": "India",
-        "country_iso": "IN",
-        "callsign": "AIRINDIA"
-      },
-      "origin": {
-        "country_iso_name": "IN",
-        "country_name": "India",
-        "elevation": 39,
-        "iata_code": "BOM",
-        "icao_code": "VABB",
-        "latitude": 19.0887,
-        "longitude": 72.8679,
-        "municipality": "Mumbai",
-        "name": "Chhatrapati Shivaji International Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 13,
-        "iata_code": "JFK",
-        "icao_code": "KJFK",
-        "latitude": 40.6398,
-        "longitude": -73.7789,
-        "municipality": "New York",
-        "name": "John F Kennedy International Airport"
-      }
-    }
-  },
   "RCH444": {
     "time": 1796901040.921379,
     "route": {
@@ -154842,44 +154804,6 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
-      }
-    }
-  },
-  "AUA32X": {
-    "time": 1796793926.2228649,
-    "route": {
-      "callsign": "AUA32X",
-      "callsign_icao": "AUA32X",
-      "callsign_iata": "OS32X",
-      "airline": {
-        "name": "Austrian Airlines",
-        "icao": "AUA",
-        "iata": "OS",
-        "country": "Austria",
-        "country_iso": "AT",
-        "callsign": "AUSTRIAN"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "AT",
-        "country_name": "Austria",
-        "elevation": 600,
-        "iata_code": "VIE",
-        "icao_code": "LOWW",
-        "latitude": 48.1103,
-        "longitude": 16.5697,
-        "municipality": "Vienna",
-        "name": "Vienna International Airport"
       }
     }
   },
@@ -211968,6 +211892,44 @@
         "longitude": 13.49389,
         "municipality": "Berlin",
         "name": "Berlin Brandenburg Airport"
+      }
+    }
+  },
+  "UAL19": {
+    "time": 1797398733.5699098,
+    "route": {
+      "callsign": "UAL19",
+      "callsign_icao": "UAL19",
+      "callsign_iata": "UA19",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "SFO",
+        "icao_code": "KSFO",
+        "latitude": 37.619,
+        "longitude": -122.375,
+        "municipality": "San Francisco",
+        "name": "San Francisco International Airport"
       }
     }
   }
