@@ -32568,7 +32568,7 @@
     }
   },
   "BAW825": {
-    "time": 1797328242.502959,
+    "time": 1797415837.9644413,
     "route": {
       "callsign": "BAW825",
       "callsign_icao": "BAW825",
@@ -34544,7 +34544,7 @@
     }
   },
   "CFE48D": {
-    "time": 1797328529.0132568,
+    "time": 1797415837.9644413,
     "route": {
       "callsign": "CFE48D",
       "callsign_icao": "CFE48D",
@@ -40645,7 +40645,7 @@
     }
   },
   "BAW407": {
-    "time": 1797329135.3452337,
+    "time": 1797415837.9644413,
     "route": {
       "callsign": "BAW407",
       "callsign_icao": "BAW407",
@@ -62032,7 +62032,7 @@
     }
   },
   "VLG86DK": {
-    "time": 1797243345.22763,
+    "time": 1797415837.9644413,
     "route": {
       "callsign": "VLG86DK",
       "callsign_icao": "VLG86DK",
@@ -104740,7 +104740,7 @@
     }
   },
   "AFR27SZ": {
-    "time": 1797244841.0166497,
+    "time": 1797415837.9644413,
     "route": {
       "callsign": "AFR27SZ",
       "callsign_icao": "AFR27SZ",
@@ -131455,44 +131455,6 @@
       }
     }
   },
-  "EXS6MA": {
-    "time": 1796811036.38721,
-    "route": {
-      "callsign": "EXS6MA",
-      "callsign_icao": "EXS6MA",
-      "callsign_iata": "LS6MA",
-      "airline": {
-        "name": "Jet2.com",
-        "icao": "EXS",
-        "iata": "LS",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "CHANNEX"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 348,
-        "iata_code": "STN",
-        "icao_code": "EGSS",
-        "latitude": 51.885,
-        "longitude": 0.235,
-        "municipality": "London",
-        "name": "London Stansted Airport"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 209,
-        "iata_code": "TFS",
-        "icao_code": "GCTS",
-        "latitude": 28.0445,
-        "longitude": -16.5725,
-        "municipality": "Tenerife",
-        "name": "Tenerife Sur Airport"
-      }
-    }
-  },
   "DLH444": {
     "time": 1797159927.5954309,
     "route": {
@@ -153295,7 +153257,7 @@
     }
   },
   "VJT751": {
-    "time": 1797169535.1650887,
+    "time": 1797415837.9644413,
     "route": {
       "callsign": "VJT751",
       "callsign_icao": null,
@@ -211757,6 +211719,82 @@
         "longitude": 12.656,
         "municipality": "Copenhagen",
         "name": "Copenhagen Kastrup Airport"
+      }
+    }
+  },
+  "WIN1201": {
+    "time": 1797415837.9644413,
+    "route": {
+      "callsign": "WIN1201",
+      "callsign_icao": "WIN1201",
+      "callsign_iata": "1201",
+      "airline": {
+        "name": "Winlink",
+        "icao": "WIN",
+        "iata": null,
+        "country": "Saint Lucia",
+        "country_iso": "LC",
+        "callsign": "WINLINK"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 896,
+        "iata_code": "CVG",
+        "icao_code": "KCVG",
+        "latitude": 39.0488,
+        "longitude": -84.6678,
+        "municipality": "Cincinnati / Covington",
+        "name": "Cincinnati Northern Kentucky International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 465,
+        "iata_code": "LEJ",
+        "icao_code": "EDDP",
+        "latitude": 51.42389,
+        "longitude": 12.23639,
+        "municipality": "Leipzig",
+        "name": "Leipzig/Halle Airport"
+      }
+    }
+  },
+  "UAL3014": {
+    "time": 1797415837.9644413,
+    "route": {
+      "callsign": "UAL3014",
+      "callsign_icao": "UAL3014",
+      "callsign_iata": "UA3014",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "SFO",
+        "icao_code": "KSFO",
+        "latitude": 37.619,
+        "longitude": -122.375,
+        "municipality": "San Francisco",
+        "name": "San Francisco International Airport"
       }
     }
   }
