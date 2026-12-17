@@ -11237,7 +11237,7 @@
     }
   },
   "BAW37J": {
-    "time": 1797360341.634811,
+    "time": 1797531637.9000993,
     "route": {
       "callsign": "BAW37J",
       "callsign_icao": "BAW37J",
@@ -43063,7 +43063,7 @@
     }
   },
   "CFE9AJ": {
-    "time": 1797444937.4632108,
+    "time": 1797531637.9000993,
     "route": {
       "callsign": "CFE9AJ",
       "callsign_icao": "CFE9AJ",
@@ -73090,7 +73090,7 @@
     }
   },
   "EZY51ZJ": {
-    "time": 1797443437.6076417,
+    "time": 1797531637.9000993,
     "route": {
       "callsign": "EZY51ZJ",
       "callsign_icao": "EZY51ZJ",
@@ -77263,7 +77263,7 @@
     }
   },
   "RYR88DL": {
-    "time": 1797353731.5368896,
+    "time": 1797531637.9000993,
     "route": {
       "callsign": "RYR88DL",
       "callsign_icao": "RYR88DL",
@@ -100377,7 +100377,7 @@
     }
   },
   "EZY53NC": {
-    "time": 1797442837.9429095,
+    "time": 1797531637.9000993,
     "route": {
       "callsign": "EZY53NC",
       "callsign_icao": "EZY53NC",
@@ -213222,6 +213222,82 @@
         "longitude": 4.76389,
         "municipality": "Amsterdam",
         "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "KAL910": {
+    "time": 1797531637.9000993,
+    "route": {
+      "callsign": "KAL910",
+      "callsign_icao": "KAL910",
+      "callsign_iata": "KE910",
+      "airline": {
+        "name": "Korean Air",
+        "icao": "KAL",
+        "iata": "KE",
+        "country": "South Korea",
+        "country_iso": "KR",
+        "callsign": "KOREANAIR"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "KR",
+        "country_name": "South Korea",
+        "elevation": 23,
+        "iata_code": "ICN",
+        "icao_code": "RKSI",
+        "latitude": 37.4691,
+        "longitude": 126.451,
+        "municipality": "Seoul",
+        "name": "Incheon International Airport"
+      }
+    }
+  },
+  "SWR18P": {
+    "time": 1797531637.9000993,
+    "route": {
+      "callsign": "SWR18P",
+      "callsign_icao": "SWR18P",
+      "callsign_iata": "LX18P",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
       }
     }
   }
