@@ -1,9 +1,72 @@
 {
-  "updated": "2026-12-17T23:25:27.708056+00:00",
+  "updated": "2026-12-17T23:30:52.854015+00:00",
   "center": {
     "lat": 51.4496,
     "lon": -0.4089
   },
   "radius_nm": 27,
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "4082ab",
+      "type": "adsb_icao",
+      "flight": "EZY42UP ",
+      "r": "G-UZML",
+      "t": "A21N",
+      "desc": "AIRBUS A-321neo",
+      "alt_baro": 2475,
+      "alt_geom": 2250,
+      "gs": 156.3,
+      "ias": 161,
+      "tas": 166,
+      "mach": 0.256,
+      "wd": 189,
+      "ws": 27,
+      "track": 258.19,
+      "track_rate": -0.03,
+      "roll": -0.18,
+      "mag_heading": 248.2,
+      "true_heading": 249.5,
+      "baro_rate": -768,
+      "geom_rate": -768,
+      "squawk": "6770",
+      "emergency": "none",
+      "category": "A3",
+      "nav_qnh": 999.2,
+      "nav_altitude_mcp": 3008,
+      "lat": 51.170685,
+      "lon": -0.026093,
+      "nic": 8,
+      "rc": 186,
+      "seen_pos": 0.233,
+      "version": 2,
+      "nic_baro": 1,
+      "nac_p": 11,
+      "nac_v": 2,
+      "sil": 3,
+      "sil_type": "perhour",
+      "gva": 2,
+      "sda": 3,
+      "alert": 0,
+      "spi": 0,
+      "mlat": [],
+      "tisb": [],
+      "messages": 210845,
+      "seen": 0.0,
+      "rssi": -8.7,
+      "dst": 22.058,
+      "dir": 139.2,
+      "origin": {
+        "iata": "MPL",
+        "icao": "LFMT",
+        "name": "Montpellier-M\u00e9diterran\u00e9e Airport"
+      },
+      "destination": {
+        "iata": "LGW",
+        "icao": "EGKK",
+        "name": "London Gatwick Airport"
+      },
+      "airline_name": "easyJet",
+      "airline_iata": "U2"
+    }
+  ]
 }
