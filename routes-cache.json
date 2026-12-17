@@ -9223,7 +9223,7 @@
     }
   },
   "BAW482P": {
-    "time": 1797422136.044593,
+    "time": 1797510040.865183,
     "route": {
       "callsign": "BAW482P",
       "callsign_icao": "BAW482P",
@@ -53520,7 +53520,7 @@
     }
   },
   "RYR892R": {
-    "time": 1797258931.7389064,
+    "time": 1797510040.865183,
     "route": {
       "callsign": "RYR892R",
       "callsign_icao": "RYR892R",
@@ -57890,7 +57890,7 @@
     }
   },
   "RYR733V": {
-    "time": 1797420332.6667635,
+    "time": 1797510040.865183,
     "route": {
       "callsign": "RYR733V",
       "callsign_icao": "RYR733V",
@@ -64730,7 +64730,7 @@
     }
   },
   "EZY59GZ": {
-    "time": 1797423041.686139,
+    "time": 1797510040.865183,
     "route": {
       "callsign": "EZY59GZ",
       "callsign_icao": "EZY59GZ",
@@ -90763,7 +90763,7 @@
     }
   },
   "HOP51BV": {
-    "time": 1797423346.9011464,
+    "time": 1797510040.865183,
     "route": {
       "callsign": "HOP51BV",
       "callsign_icao": "HOP51BV",
@@ -114609,7 +114609,7 @@
     }
   },
   "GEC8161": {
-    "time": 1797251128.2583764,
+    "time": 1797510040.865183,
     "route": {
       "callsign": "GEC8161",
       "callsign_icao": null,
@@ -152390,44 +152390,6 @@
         "longitude": 2.07846,
         "municipality": "Barcelona",
         "name": "Josep Tarradellas Barcelona-El Prat Airport"
-      }
-    }
-  },
-  "EZY9093": {
-    "time": 1796905240.4430835,
-    "route": {
-      "callsign": "EZY9093",
-      "callsign_icao": "EZY9093",
-      "callsign_iata": "U29093",
-      "airline": {
-        "name": "easyJet",
-        "icao": "EZY",
-        "iata": "U2",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "EASY"
-      },
-      "origin": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 768,
-        "iata_code": "MXP",
-        "icao_code": "LIMC",
-        "latitude": 45.6306,
-        "longitude": 8.72811,
-        "municipality": "Milan",
-        "name": "Malpensa International Airport"
-      },
-      "destination": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 355,
-        "iata_code": "VBS",
-        "icao_code": "LIPO",
-        "latitude": 45.4289,
-        "longitude": 10.3306,
-        "municipality": "Montichiari (BS)",
-        "name": "Brescia Airport"
       }
     }
   },
@@ -213160,6 +213122,82 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "NSZ2WK": {
+    "time": 1797510040.865183,
+    "route": {
+      "callsign": "NSZ2WK",
+      "callsign_icao": "NSZ2WK",
+      "callsign_iata": "D82WK",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
+      },
+      "destination": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 374,
+        "iata_code": "LIS",
+        "icao_code": "LPPT",
+        "latitude": 38.7813,
+        "longitude": -9.13592,
+        "municipality": "Lisbon",
+        "name": "Humberto Delgado Airport (Lisbon Portela Airport)"
+      }
+    }
+  },
+  "EJU37TU": {
+    "time": 1797510040.865183,
+    "route": {
+      "callsign": "EJU37TU",
+      "callsign_icao": "EJU37TU",
+      "callsign_iata": "EC37TU",
+      "airline": {
+        "name": "easyJet Europe",
+        "icao": "EJU",
+        "iata": "EC",
+        "country": "Austria",
+        "country_iso": "AT",
+        "callsign": "Alpine"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1487,
+        "iata_code": "MUC",
+        "icao_code": "EDDM",
+        "latitude": 48.3538,
+        "longitude": 11.7861,
+        "municipality": "Munich",
+        "name": "Munich Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 122,
+        "iata_code": "TXL",
+        "icao_code": "EDDT",
+        "latitude": 52.5597,
+        "longitude": 13.2877,
+        "municipality": "Berlin",
+        "name": "Berlin-Tegel Otto Lilienthal Airport"
       }
     }
   }
