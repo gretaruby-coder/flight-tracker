@@ -45917,7 +45917,7 @@
     }
   },
   "BAW35LF": {
-    "time": 1797146438.0792122,
+    "time": 1797489054.700986,
     "route": {
       "callsign": "BAW35LF",
       "callsign_icao": "BAW35LF",
@@ -53976,7 +53976,7 @@
     }
   },
   "EZY46FQ": {
-    "time": 1797230131.1098828,
+    "time": 1797489054.700986,
     "route": {
       "callsign": "EZY46FQ",
       "callsign_icao": "EZY46FQ",
@@ -73812,7 +73812,7 @@
     }
   },
   "RYR7MA": {
-    "time": 1797239740.3490398,
+    "time": 1797489054.700986,
     "route": {
       "callsign": "RYR7MA",
       "callsign_icao": "RYR7MA",
@@ -79353,7 +79353,7 @@
     }
   },
   "QTR39J": {
-    "time": 1797402337.4123807,
+    "time": 1797489054.700986,
     "route": {
       "callsign": "QTR39J",
       "callsign_icao": "QTR39J",
@@ -85647,7 +85647,7 @@
     }
   },
   "WUK4NF": {
-    "time": 1797401740.6700985,
+    "time": 1797489054.700986,
     "route": {
       "callsign": "WUK4NF",
       "callsign_icao": "WUK4NF",
@@ -88065,7 +88065,7 @@
     }
   },
   "WUK694": {
-    "time": 1797060036.751651,
+    "time": 1797489054.700986,
     "route": {
       "callsign": "WUK694",
       "callsign_icao": "WUK694",
@@ -122378,7 +122378,7 @@
     }
   },
   "EXS77MD": {
-    "time": 1797325530.6571543,
+    "time": 1797489054.700986,
     "route": {
       "callsign": "EXS77MD",
       "callsign_icao": "EXS77MD",
@@ -156182,44 +156182,6 @@
         "longitude": 20.6518,
         "municipality": "Warsaw",
         "name": "Modlin Airport"
-      }
-    }
-  },
-  "THY6014": {
-    "time": 1796884251.6781464,
-    "route": {
-      "callsign": "THY6014",
-      "callsign_icao": "THY6014",
-      "callsign_iata": "TK6014",
-      "airline": {
-        "name": "Turkish Airlines",
-        "icao": "THY",
-        "iata": "TK",
-        "country": "Turkey",
-        "country_iso": "TR",
-        "callsign": "TURKAIR"
-      },
-      "origin": {
-        "country_iso_name": "DK",
-        "country_name": "Denmark",
-        "elevation": 247,
-        "iata_code": "BLL",
-        "icao_code": "EKBI",
-        "latitude": 55.7403,
-        "longitude": 9.15178,
-        "municipality": "Billund",
-        "name": "Billund Airport"
-      },
-      "destination": {
-        "country_iso_name": "TR",
-        "country_name": "Turkey",
-        "elevation": 325,
-        "iata_code": "IST",
-        "icao_code": "LTFM",
-        "latitude": 41.2613,
-        "longitude": 28.74195,
-        "municipality": "Arnavutk\u00f6y, Istanbul",
-        "name": "\u0130stanbul Airport"
       }
     }
   },
@@ -213913,6 +213875,82 @@
         "longitude": -0.55816,
         "municipality": "Alicante",
         "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      }
+    }
+  },
+  "NCR807": {
+    "time": 1797489054.700986,
+    "route": {
+      "callsign": "NCR807",
+      "callsign_icao": "NCR807",
+      "callsign_iata": "N8807",
+      "airline": {
+        "name": "National Air Cargo",
+        "icao": "NCR",
+        "iata": "N8",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 659,
+        "iata_code": "LGG",
+        "icao_code": "EBLG",
+        "latitude": 50.6374,
+        "longitude": 5.44322,
+        "municipality": "Li\u00e8ge",
+        "name": "Li\u00e8ge Airport"
+      }
+    }
+  },
+  "TRA5783": {
+    "time": 1797489054.700986,
+    "route": {
+      "callsign": "TRA5783",
+      "callsign_icao": "TRA5783",
+      "callsign_iata": "HV5783",
+      "airline": {
+        "name": "Transavia Holland",
+        "icao": "TRA",
+        "iata": "HV",
+        "country": "Netherlands",
+        "country_iso": "NL",
+        "callsign": "TRANSAVIA"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      },
+      "destination": {
+        "country_iso_name": "CV",
+        "country_name": "Cape Verde",
+        "elevation": 177,
+        "iata_code": "SID",
+        "icao_code": "GVAC",
+        "latitude": 16.7414,
+        "longitude": -22.9494,
+        "municipality": "Espargos",
+        "name": "Am\u00edlcar Cabral International Airport"
       }
     }
   }
