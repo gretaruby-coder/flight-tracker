@@ -23597,7 +23597,7 @@
     }
   },
   "AAL100": {
-    "time": 1797319239.6711257,
+    "time": 1797486635.3256433,
     "route": {
       "callsign": "AAL100",
       "callsign_icao": "AAL100",
@@ -24205,7 +24205,7 @@
     }
   },
   "BAW12": {
-    "time": 1797313241.968921,
+    "time": 1797486635.3256433,
     "route": {
       "callsign": "BAW12",
       "callsign_icao": "BAW12",
@@ -26022,7 +26022,7 @@
     }
   },
   "BAW212": {
-    "time": 1797399332.144847,
+    "time": 1797486635.3256433,
     "route": {
       "callsign": "BAW212",
       "callsign_icao": "BAW212",
@@ -213723,6 +213723,44 @@
         "longitude": 8.57056,
         "municipality": "Frankfurt am Main",
         "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "ETH552": {
+    "time": 1797486635.3256433,
+    "route": {
+      "callsign": "ETH552",
+      "callsign_icao": "ETH552",
+      "callsign_iata": "ET552",
+      "airline": {
+        "name": "Ethiopian Airlines",
+        "icao": "ETH",
+        "iata": "ET",
+        "country": "Ethiopia",
+        "country_iso": "ET",
+        "callsign": "ETHIOPIAN"
+      },
+      "origin": {
+        "country_iso_name": "ET",
+        "country_name": "Ethiopia",
+        "elevation": 7630,
+        "iata_code": "ADD",
+        "icao_code": "HAAB",
+        "latitude": 8.97789,
+        "longitude": 38.7993,
+        "municipality": "Addis Ababa",
+        "name": "Addis Ababa Bole International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
       }
     }
   }
