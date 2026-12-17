@@ -1468,7 +1468,7 @@
     }
   },
   "SVA119": {
-    "time": 1797340841.792095,
+    "time": 1797508863.5719454,
     "route": {
       "callsign": "SVA119",
       "callsign_icao": "SVA119",
@@ -2449,7 +2449,7 @@
     }
   },
   "BAW433": {
-    "time": 1797420660.6974816,
+    "time": 1797508863.5719454,
     "route": {
       "callsign": "BAW433",
       "callsign_icao": "BAW433",
@@ -2974,7 +2974,7 @@
     }
   },
   "ASA100": {
-    "time": 1797422136.044593,
+    "time": 1797508863.5719454,
     "route": {
       "callsign": "ASA100",
       "callsign_icao": "ASA100",
@@ -40227,7 +40227,7 @@
     }
   },
   "TSC123": {
-    "time": 1797339040.7306561,
+    "time": 1797508863.5719454,
     "route": {
       "callsign": "TSC123",
       "callsign_icao": "TSC123",
@@ -63704,7 +63704,7 @@
     }
   },
   "ASL32Y": {
-    "time": 1797422136.044593,
+    "time": 1797508863.5719454,
     "route": {
       "callsign": "ASL32Y",
       "callsign_icao": "ASL32Y",
@@ -64274,7 +64274,7 @@
     }
   },
   "EXS7CU": {
-    "time": 1797164135.1756508,
+    "time": 1797508863.5719454,
     "route": {
       "callsign": "EXS7CU",
       "callsign_icao": "EXS7CU",
@@ -156306,37 +156306,6 @@
       }
     }
   },
-  "CRX8A": {
-    "time": 1796903729.1299834,
-    "route": {
-      "callsign": "CRX8A",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 112,
-        "iata_code": "KIR",
-        "icao_code": "EIKY",
-        "latitude": 52.1809,
-        "longitude": -9.52378,
-        "municipality": "Killarney",
-        "name": "Kerry Airport"
-      },
-      "destination": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 112,
-        "iata_code": "KIR",
-        "icao_code": "EIKY",
-        "latitude": 52.1809,
-        "longitude": -9.52378,
-        "municipality": "Killarney",
-        "name": "Kerry Airport"
-      }
-    }
-  },
   "VJT691": {
     "time": 1797346867.025096,
     "route": {
@@ -213381,6 +213350,44 @@
         "longitude": -75.466,
         "municipality": "Dover",
         "name": "Dover Air Force Base"
+      }
+    }
+  },
+  "KLM60Z": {
+    "time": 1797508863.5719454,
+    "route": {
+      "callsign": "KLM60Z",
+      "callsign_icao": "KLM60Z",
+      "callsign_iata": "KL60Z",
+      "airline": {
+        "name": "KLM Royal Dutch Airlines",
+        "icao": "KLM",
+        "iata": "KL",
+        "country": "Netherlands",
+        "country_iso": "NL",
+        "callsign": "KLM"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 90,
+        "iata_code": "NTE",
+        "icao_code": "LFRS",
+        "latitude": 47.1532,
+        "longitude": -1.61073,
+        "municipality": "Nantes",
+        "name": "Nantes Atlantique Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
       }
     }
   }
