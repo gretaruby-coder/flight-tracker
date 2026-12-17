@@ -10857,7 +10857,7 @@
     }
   },
   "SWR7T": {
-    "time": 1797184239.8542829,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "SWR7T",
       "callsign_icao": "SWR7T",
@@ -11199,7 +11199,7 @@
     }
   },
   "BAW5VY": {
-    "time": 1797357331.113094,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "BAW5VY",
       "callsign_icao": "BAW5VY",
@@ -12515,7 +12515,7 @@
     }
   },
   "BAW293": {
-    "time": 1797441643.0300553,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "BAW293",
       "callsign_icao": "BAW293",
@@ -92663,7 +92663,7 @@
     }
   },
   "EWG8EV": {
-    "time": 1797442837.9429095,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "EWG8EV",
       "callsign_icao": "EWG8EV",
@@ -96691,7 +96691,7 @@
     }
   },
   "EZY31YL": {
-    "time": 1797439839.9584286,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "EZY31YL",
       "callsign_icao": "EZY31YL",
@@ -115960,7 +115960,7 @@
     }
   },
   "EZY49LP": {
-    "time": 1797357932.2335882,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "EZY49LP",
       "callsign_icao": "EZY49LP",
@@ -117777,7 +117777,7 @@
     }
   },
   "GFLXI": {
-    "time": 1797422467.1984928,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "GFLXI",
       "callsign_icao": null,
@@ -126216,7 +126216,7 @@
     }
   },
   "EXS54MW": {
-    "time": 1797441929.592577,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "EXS54MW",
       "callsign_icao": "EXS54MW",
@@ -135401,7 +135401,7 @@
     }
   },
   "EZY72JH": {
-    "time": 1797356741.593919,
+    "time": 1797529537.025584,
     "route": {
       "callsign": "EZY72JH",
       "callsign_icao": "EZY72JH",
@@ -213084,6 +213084,75 @@
         "longitude": 11.1004,
         "municipality": "Oslo",
         "name": "Oslo Airport, Gardermoen"
+      }
+    }
+  },
+  "EXS34MB": {
+    "time": 1797529537.025584,
+    "route": {
+      "callsign": "EXS34MB",
+      "callsign_icao": "EXS34MB",
+      "callsign_iata": "LS34MB",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 681,
+        "iata_code": "LBA",
+        "icao_code": "EGNM",
+        "latitude": 53.8659,
+        "longitude": -1.66057,
+        "municipality": "Leeds",
+        "name": "Leeds Bradford Airport"
+      }
+    }
+  },
+  "MKELY": {
+    "time": 1797529537.025584,
+    "route": {
+      "callsign": "MKELY",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 46,
+        "iata_code": "SNN",
+        "icao_code": "EINN",
+        "latitude": 52.702,
+        "longitude": -8.92482,
+        "municipality": "Shannon",
+        "name": "Shannon Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 360,
+        "iata_code": null,
+        "icao_code": "EGTC",
+        "latitude": 52.0722,
+        "longitude": -0.61667,
+        "municipality": "Cranfield",
+        "name": "Cranfield Airport"
       }
     }
   }
