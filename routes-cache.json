@@ -45070,7 +45070,7 @@
     }
   },
   "BCS428": {
-    "time": 1796949635.527013,
+    "time": 1797467730.015658,
     "route": {
       "callsign": "BCS428",
       "callsign_icao": "BCS428",
@@ -213723,6 +213723,44 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "RUK1CP": {
+    "time": 1797467730.015658,
+    "route": {
+      "callsign": "RUK1CP",
+      "callsign_icao": "RUK1CP",
+      "callsign_iata": "RK1CP",
+      "airline": {
+        "name": "Ryanair UK",
+        "icao": "RUK",
+        "iata": "RK",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 1545,
+        "iata_code": "RAK",
+        "icao_code": "GMMX",
+        "latitude": 31.6069,
+        "longitude": -8.0363,
+        "municipality": "Marrakech",
+        "name": "Menara Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
