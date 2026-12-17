@@ -1,9 +1,76 @@
 {
-  "updated": "2026-12-17T02:20:40.831323+00:00",
+  "updated": "2026-12-17T02:25:27.936787+00:00",
   "center": {
     "lat": 51.4496,
     "lon": -0.4089
   },
   "radius_nm": 27,
-  "aircraft": []
+  "aircraft": [
+    {
+      "hex": "4246a3",
+      "type": "adsb_icao",
+      "flight": "AZG1920 ",
+      "r": "VP-BMU",
+      "t": "B77L",
+      "desc": "BOEING 777-200LR",
+      "alt_baro": 29975,
+      "alt_geom": 29550,
+      "gs": 404.7,
+      "ias": 319,
+      "tas": 488,
+      "mach": 0.84,
+      "wd": 217,
+      "ws": 117,
+      "oat": -51,
+      "tat": -20,
+      "track": 266.6,
+      "roll": 0.0,
+      "mag_heading": 254.88,
+      "true_heading": 256.05,
+      "baro_rate": 0,
+      "geom_rate": 32,
+      "squawk": "4127",
+      "emergency": "none",
+      "category": "A5",
+      "nav_qnh": 1012.8,
+      "nav_altitude_mcp": 30016,
+      "nav_heading": 255.94,
+      "lat": 51.42095,
+      "lon": -0.327301,
+      "nic": 8,
+      "rc": 186,
+      "seen_pos": 0.436,
+      "version": 2,
+      "nic_baro": 1,
+      "nac_p": 10,
+      "nac_v": 2,
+      "sil": 3,
+      "sil_type": "perhour",
+      "gva": 2,
+      "sda": 2,
+      "alert": 0,
+      "spi": 0,
+      "mlat": [],
+      "tisb": [],
+      "messages": 220111,
+      "seen": 0.1,
+      "rssi": -9.1,
+      "dst": 3.5,
+      "dir": 119.4,
+      "registered_owner": "Silk Way West Airlines",
+      "registered_owner_operator_flag_code": "AZG",
+      "origin": {
+        "iata": "LGG",
+        "icao": "EBLG",
+        "name": "Li\u00e8ge Airport"
+      },
+      "destination": {
+        "iata": "MIA",
+        "icao": "KMIA",
+        "name": "Miami International Airport"
+      },
+      "airline_name": "Sakaviaservice",
+      "airline_iata": null
+    }
+  ]
 }
