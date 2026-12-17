@@ -25307,7 +25307,7 @@
     }
   },
   "UAL918": {
-    "time": 1797402044.6126235,
+    "time": 1797507937.3722782,
     "route": {
       "callsign": "UAL918",
       "callsign_icao": "UAL918",
@@ -26554,7 +26554,7 @@
     }
   },
   "BAW812": {
-    "time": 1797338128.2500231,
+    "time": 1797507937.3722782,
     "route": {
       "callsign": "BAW812",
       "callsign_icao": "BAW812",
@@ -36406,7 +36406,7 @@
     }
   },
   "BAW143": {
-    "time": 1797420935.0886352,
+    "time": 1797507937.3722782,
     "route": {
       "callsign": "BAW143",
       "callsign_icao": "BAW143",
@@ -39467,7 +39467,7 @@
     }
   },
   "BAW554R": {
-    "time": 1797336639.9083457,
+    "time": 1797507937.3722782,
     "route": {
       "callsign": "BAW554R",
       "callsign_icao": "BAW554R",
@@ -103144,7 +103144,7 @@
     }
   },
   "BAW401": {
-    "time": 1797336639.9083457,
+    "time": 1797507937.3722782,
     "route": {
       "callsign": "BAW401",
       "callsign_icao": "BAW401",
@@ -129204,7 +129204,7 @@
     }
   },
   "RYR67YR": {
-    "time": 1797355240.0151594,
+    "time": 1797507937.3722782,
     "route": {
       "callsign": "RYR67YR",
       "callsign_icao": "RYR67YR",
@@ -213167,6 +213167,82 @@
         "longitude": -8.92482,
         "municipality": "Shannon",
         "name": "Shannon Airport"
+      }
+    }
+  },
+  "NSZ9BP": {
+    "time": 1797507937.3722782,
+    "route": {
+      "callsign": "NSZ9BP",
+      "callsign_icao": "NSZ9BP",
+      "callsign_iata": "D89BP",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 506,
+        "iata_code": "GOT",
+        "icao_code": "ESGG",
+        "latitude": 57.6628,
+        "longitude": 12.2798,
+        "municipality": "Gothenburg",
+        "name": "Gothenburg-Landvetter Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      }
+    }
+  },
+  "AWC92": {
+    "time": 1797507937.3722782,
+    "route": {
+      "callsign": "AWC92",
+      "callsign_icao": "AWC92",
+      "callsign_iata": "ZT92",
+      "airline": {
+        "name": "Titan Airways",
+        "icao": "AWC",
+        "iata": "ZT",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "ZAP"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1015,
+        "iata_code": "GRK",
+        "icao_code": "KGRK",
+        "latitude": 31.0672,
+        "longitude": -97.8289,
+        "municipality": "Killeen",
+        "name": "Killeen-Fort Hood Regional Airport / Robert Gray Army Air Field"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 100,
+        "iata_code": "PSM",
+        "icao_code": "KPSM",
+        "latitude": 43.0779,
+        "longitude": -70.8233,
+        "municipality": "Portsmouth",
+        "name": "Portsmouth International at Pease Airport"
       }
     }
   }
