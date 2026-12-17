@@ -2297,7 +2297,7 @@
     }
   },
   "AAL78": {
-    "time": 1797340243.6940084,
+    "time": 1797508528.4288528,
     "route": {
       "callsign": "AAL78",
       "callsign_icao": "AAL78",
@@ -26212,7 +26212,7 @@
     }
   },
   "BAW770": {
-    "time": 1797421846.2476318,
+    "time": 1797508528.4288528,
     "route": {
       "callsign": "BAW770",
       "callsign_icao": "BAW770",
@@ -37083,7 +37083,7 @@
     }
   },
   "UAL938": {
-    "time": 1797420935.0886352,
+    "time": 1797508528.4288528,
     "route": {
       "callsign": "UAL938",
       "callsign_icao": "UAL938",
@@ -38520,7 +38520,7 @@
     }
   },
   "BEL8MP": {
-    "time": 1797421846.2476318,
+    "time": 1797508528.4288528,
     "route": {
       "callsign": "BEL8MP",
       "callsign_icao": "BEL8MP",
@@ -49095,7 +49095,7 @@
     }
   },
   "BAW567": {
-    "time": 1797336639.9083457,
+    "time": 1797508528.4288528,
     "route": {
       "callsign": "BAW567",
       "callsign_icao": "BAW567",
@@ -63666,7 +63666,7 @@
     }
   },
   "AFR61WT": {
-    "time": 1797336639.9083457,
+    "time": 1797508528.4288528,
     "route": {
       "callsign": "AFR61WT",
       "callsign_icao": "AFR61WT",
@@ -213281,6 +213281,106 @@
         "longitude": -4.49911,
         "municipality": "M\u00e1laga",
         "name": "M\u00e1laga-Costa del Sol Airport"
+      }
+    }
+  },
+  "GDTCP": {
+    "time": 1797508528.4288528,
+    "route": {
+      "callsign": "GDTCP",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 332,
+        "iata_code": null,
+        "icao_code": "EGTR",
+        "latitude": 51.6558,
+        "longitude": -0.32583,
+        "municipality": "Watford",
+        "name": "Elstree Airfield"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 332,
+        "iata_code": null,
+        "icao_code": "EGTR",
+        "latitude": 51.6558,
+        "longitude": -0.32583,
+        "municipality": "Watford",
+        "name": "Elstree Airfield"
+      }
+    }
+  },
+  "NSZ2767": {
+    "time": 1797508528.4288528,
+    "route": {
+      "callsign": "NSZ2767",
+      "callsign_icao": "NSZ2767",
+      "callsign_iata": "D82767",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 179,
+        "iata_code": "HEL",
+        "icao_code": "EFHK",
+        "latitude": 60.3172,
+        "longitude": 24.9633,
+        "municipality": "Helsinki",
+        "name": "Helsinki Vantaa Airport"
+      }
+    }
+  },
+  "KAF3217": {
+    "time": 1797508528.4288528,
+    "route": {
+      "callsign": "KAF3217",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 312,
+        "iata_code": "IAD",
+        "icao_code": "KIAD",
+        "latitude": 38.9445,
+        "longitude": -77.4558,
+        "municipality": "Washington",
+        "name": "Washington Dulles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 24,
+        "iata_code": "DOV",
+        "icao_code": "KDOV",
+        "latitude": 39.1295,
+        "longitude": -75.466,
+        "municipality": "Dover",
+        "name": "Dover Air Force Base"
       }
     }
   }
