@@ -1544,7 +1544,7 @@
     }
   },
   "TAP52TP": {
-    "time": 1797509749.2934623,
+    "time": 1797602737.8765678,
     "route": {
       "callsign": "TAP52TP",
       "callsign_icao": "TAP52TP",
@@ -7672,7 +7672,7 @@
     }
   },
   "BAW71K": {
-    "time": 1797430541.8558927,
+    "time": 1797602737.8765678,
     "route": {
       "callsign": "BAW71K",
       "callsign_icao": "BAW71K",
@@ -8881,7 +8881,7 @@
     }
   },
   "EFW4LY": {
-    "time": 1797431735.7682886,
+    "time": 1797602737.8765678,
     "route": {
       "callsign": "EFW4LY",
       "callsign_icao": "EFW4LY",
@@ -15548,7 +15548,7 @@
     }
   },
   "BAW845": {
-    "time": 1797431132.3075132,
+    "time": 1797602737.8765678,
     "route": {
       "callsign": "BAW845",
       "callsign_icao": "BAW845",
@@ -90991,7 +90991,7 @@
     }
   },
   "EZY47JM": {
-    "time": 1797425141.425752,
+    "time": 1797602737.8765678,
     "route": {
       "callsign": "EZY47JM",
       "callsign_icao": "EZY47JM",
@@ -91675,7 +91675,7 @@
     }
   },
   "RUK69EJ": {
-    "time": 1797177034.4303987,
+    "time": 1797602737.8765678,
     "route": {
       "callsign": "RUK69EJ",
       "callsign_icao": "RUK69EJ",
@@ -125933,7 +125933,7 @@
     }
   },
   "MMD500": {
-    "time": 1797361527.7547517,
+    "time": 1797602737.8765678,
     "route": {
       "callsign": "MMD500",
       "callsign_icao": "MMD500",
@@ -214739,6 +214739,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "SWR72": {
+    "time": 1797602737.8765678,
+    "route": {
+      "callsign": "SWR72",
+      "callsign_icao": "SWR72",
+      "callsign_iata": "LX72",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 312,
+        "iata_code": "IAD",
+        "icao_code": "KIAD",
+        "latitude": 38.9445,
+        "longitude": -77.4558,
+        "municipality": "Washington",
+        "name": "Washington Dulles International Airport"
+      }
+    }
+  },
+  "UAL55": {
+    "time": 1797602737.8765678,
+    "route": {
+      "callsign": "UAL55",
+      "callsign_icao": "UAL55",
+      "callsign_iata": "UA55",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
       }
     }
   }
