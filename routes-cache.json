@@ -3385,7 +3385,7 @@
     }
   },
   "UAL147": {
-    "time": 1797513041.21872,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "UAL147",
       "callsign_icao": "UAL147",
@@ -10173,7 +10173,7 @@
     }
   },
   "BAW49": {
-    "time": 1797438041.3281407,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "BAW49",
       "callsign_icao": "BAW49",
@@ -14529,7 +14529,7 @@
     }
   },
   "BAW695": {
-    "time": 1797437137.2404063,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "BAW695",
       "callsign_icao": "BAW695",
@@ -14719,7 +14719,7 @@
     }
   },
   "BAW439M": {
-    "time": 1797444636.813761,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "BAW439M",
       "callsign_icao": "BAW439M",
@@ -44348,7 +44348,7 @@
     }
   },
   "EZY82GA": {
-    "time": 1797432928.866161,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "EZY82GA",
       "callsign_icao": "EZY82GA",
@@ -46069,7 +46069,7 @@
     }
   },
   "BAW928": {
-    "time": 1797440129.367468,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "BAW928",
       "callsign_icao": "BAW928",
@@ -92131,7 +92131,7 @@
     }
   },
   "RYR5706": {
-    "time": 1797179449.6640542,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "RYR5706",
       "callsign_icao": "RYR5706",
@@ -117587,7 +117587,7 @@
     }
   },
   "LGL8U": {
-    "time": 1797175849.7852578,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "LGL8U",
       "callsign_icao": "LGL8U",
@@ -156382,44 +156382,6 @@
       }
     }
   },
-  "DAL85": {
-    "time": 1797003330.3465347,
-    "route": {
-      "callsign": "DAL85",
-      "callsign_icao": "DAL85",
-      "callsign_iata": "DL85",
-      "airline": {
-        "name": "Delta Air Lines",
-        "icao": "DAL",
-        "iata": "DL",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "DELTA"
-      },
-      "origin": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 392,
-        "iata_code": "CDG",
-        "icao_code": "LFPG",
-        "latitude": 49.0128,
-        "longitude": 2.55,
-        "municipality": "Paris",
-        "name": "Charles de Gaulle International Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 1026,
-        "iata_code": "ATL",
-        "icao_code": "KATL",
-        "latitude": 33.6367,
-        "longitude": -84.4281,
-        "municipality": "Atlanta",
-        "name": "Hartsfield Jackson Atlanta International Airport"
-      }
-    }
-  },
   "RYR72NY": {
     "time": 1797606961.7053866,
     "route": {
@@ -178278,7 +178240,7 @@
     }
   },
   "AUR7LC": {
-    "time": 1797175849.7852578,
+    "time": 1797608137.0872908,
     "route": {
       "callsign": "AUR7LC",
       "callsign_icao": "AUR7LC",
@@ -215109,6 +215071,82 @@
         "longitude": -73.7408,
         "municipality": "Montr\u00e9al",
         "name": "Montreal / Pierre Elliott Trudeau International Airport"
+      }
+    }
+  },
+  "AFR328X": {
+    "time": 1797608137.0872908,
+    "route": {
+      "callsign": "AFR328X",
+      "callsign_icao": "AFR328X",
+      "callsign_iata": "AF328X",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 374,
+        "iata_code": "YOW",
+        "icao_code": "CYOW",
+        "latitude": 45.3225,
+        "longitude": -75.6692,
+        "municipality": "Ottawa",
+        "name": "Ottawa Macdonald-Cartier International Airport"
+      }
+    }
+  },
+  "EXS47MH": {
+    "time": 1797608137.0872908,
+    "route": {
+      "callsign": "EXS47MH",
+      "callsign_icao": "EXS47MH",
+      "callsign_iata": "LS47MH",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 600,
+        "iata_code": "VIE",
+        "icao_code": "LOWW",
+        "latitude": 48.1103,
+        "longitude": 16.5697,
+        "municipality": "Vienna",
+        "name": "Vienna International Airport"
       }
     }
   }
