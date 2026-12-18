@@ -1430,7 +1430,7 @@
     }
   },
   "ACA860": {
-    "time": 1797421561.217122,
+    "time": 1797593732.8393295,
     "route": {
       "callsign": "ACA860",
       "callsign_icao": "ACA860",
@@ -4601,7 +4601,7 @@
     }
   },
   "BAW8NG": {
-    "time": 1797505838.0376573,
+    "time": 1797593732.8393295,
     "route": {
       "callsign": "BAW8NG",
       "callsign_icao": "BAW8NG",
@@ -18816,7 +18816,7 @@
     }
   },
   "BAW778F": {
-    "time": 1797420660.6974816,
+    "time": 1797593732.8393295,
     "route": {
       "callsign": "BAW778F",
       "callsign_icao": "BAW778F",
@@ -34962,7 +34962,7 @@
     }
   },
   "BAW2X": {
-    "time": 1797507329.981918,
+    "time": 1797593732.8393295,
     "route": {
       "callsign": "BAW2X",
       "callsign_icao": "BAW2X",
@@ -39961,7 +39961,7 @@
     }
   },
   "TAP1329": {
-    "time": 1797504337.9121478,
+    "time": 1797593732.8393295,
     "route": {
       "callsign": "TAP1329",
       "callsign_icao": "TAP1329",
@@ -128869,7 +128869,7 @@
     }
   },
   "WZZ2HJ": {
-    "time": 1797421247.6713285,
+    "time": 1797593732.8393295,
     "route": {
       "callsign": "WZZ2HJ",
       "callsign_icao": "WZZ2HJ",
@@ -130181,44 +130181,6 @@
         "longitude": 30.8005,
         "municipality": "Antalya",
         "name": "Antalya International Airport"
-      }
-    }
-  },
-  "DLH3V": {
-    "time": 1796988927.8231518,
-    "route": {
-      "callsign": "DLH3V",
-      "callsign_icao": "DLH3V",
-      "callsign_iata": "LH3V",
-      "airline": {
-        "name": "Lufthansa",
-        "icao": "DLH",
-        "iata": "LH",
-        "country": "Germany",
-        "country_iso": "DE",
-        "callsign": "LUFTHANSA"
-      },
-      "origin": {
-        "country_iso_name": "DE",
-        "country_name": "Germany",
-        "elevation": 364,
-        "iata_code": "FRA",
-        "icao_code": "EDDF",
-        "latitude": 50.03333,
-        "longitude": 8.57056,
-        "municipality": "Frankfurt am Main",
-        "name": "Frankfurt am Main Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 645,
-        "iata_code": "DTW",
-        "icao_code": "KDTW",
-        "latitude": 42.2124,
-        "longitude": -83.3534,
-        "municipality": "Detroit",
-        "name": "Detroit Metropolitan Wayne County Airport"
       }
     }
   },
@@ -152674,7 +152636,7 @@
     }
   },
   "GPCTW": {
-    "time": 1797003936.6471248,
+    "time": 1797593732.8393295,
     "route": {
       "callsign": "GPCTW",
       "callsign_icao": null,
@@ -213686,6 +213648,82 @@
         "longitude": -4.49911,
         "municipality": "M\u00e1laga",
         "name": "M\u00e1laga-Costa del Sol Airport"
+      }
+    }
+  },
+  "TFL361": {
+    "time": 1797593732.8393295,
+    "route": {
+      "callsign": "TFL361",
+      "callsign_icao": "TFL361",
+      "callsign_iata": "OR361",
+      "airline": {
+        "name": "Arkefly",
+        "icao": "TFL",
+        "iata": "OR",
+        "country": "Netherlands",
+        "country_iso": "NL",
+        "callsign": "ARKEFLY"
+      },
+      "origin": {
+        "country_iso_name": "AW",
+        "country_name": "Aruba",
+        "elevation": 60,
+        "iata_code": "AUA",
+        "icao_code": "TNCA",
+        "latitude": 12.5014,
+        "longitude": -70.0152,
+        "municipality": "Oranjestad",
+        "name": "Queen Beatrix International Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "LHX2517": {
+    "time": 1797593732.8393295,
+    "route": {
+      "callsign": "LHX2517",
+      "callsign_icao": "LHX2517",
+      "callsign_iata": "VL2517",
+      "airline": {
+        "name": "City Airlines",
+        "icao": "LHX",
+        "iata": "VL",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1487,
+        "iata_code": "MUC",
+        "icao_code": "EDDM",
+        "latitude": 48.3538,
+        "longitude": 11.7861,
+        "municipality": "Munich",
+        "name": "Munich Airport"
       }
     }
   }
