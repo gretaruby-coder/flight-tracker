@@ -5057,7 +5057,7 @@
     }
   },
   "AAL91": {
-    "time": 1797440469.1476848,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "AAL91",
       "callsign_icao": "AAL91",
@@ -48411,7 +48411,7 @@
     }
   },
   "BAW769": {
-    "time": 1797426070.0717754,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "BAW769",
       "callsign_icao": "BAW769",
@@ -66516,7 +66516,7 @@
     }
   },
   "HOP78WE": {
-    "time": 1797168927.4948182,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "HOP78WE",
       "callsign_icao": "HOP78WE",
@@ -84545,7 +84545,7 @@
     }
   },
   "RYR2TQ": {
-    "time": 1797288638.2209475,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "RYR2TQ",
       "callsign_icao": "RYR2TQ",
@@ -100643,7 +100643,7 @@
     }
   },
   "RUK68CK": {
-    "time": 1797374128.9595568,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "RUK68CK",
       "callsign_icao": "RUK68CK",
@@ -108792,7 +108792,7 @@
     }
   },
   "EZY34MQ": {
-    "time": 1797493536.8386474,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "EZY34MQ",
       "callsign_icao": "EZY34MQ",
@@ -122779,7 +122779,7 @@
     }
   },
   "EXS8KA": {
-    "time": 1797191135.285331,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "EXS8KA",
       "callsign_icao": "EXS8KA",
@@ -147086,7 +147086,7 @@
     }
   },
   "EZY36DK": {
-    "time": 1797497442.0464368,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "EZY36DK",
       "callsign_icao": "EZY36DK",
@@ -183850,7 +183850,7 @@
     }
   },
   "RYR8996": {
-    "time": 1797204039.9334104,
+    "time": 1797598869.6019506,
     "route": {
       "callsign": "RYR8996",
       "callsign_icao": "RYR8996",
@@ -214242,6 +214242,120 @@
         "longitude": -73.7789,
         "municipality": "New York",
         "name": "John F Kennedy International Airport"
+      }
+    }
+  },
+  "AFR74U": {
+    "time": 1797598869.6019506,
+    "route": {
+      "callsign": "AFR74U",
+      "callsign_icao": "AFR74U",
+      "callsign_iata": "AF74U",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 435,
+        "iata_code": "RDU",
+        "icao_code": "KRDU",
+        "latitude": 35.8776,
+        "longitude": -78.7875,
+        "municipality": "Raleigh/Durham",
+        "name": "Raleigh Durham International Airport"
+      }
+    }
+  },
+  "DAL183": {
+    "time": 1797598869.6019506,
+    "route": {
+      "callsign": "DAL183",
+      "callsign_icao": "DAL183",
+      "callsign_iata": "DL183",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 13,
+        "iata_code": "FCO",
+        "icao_code": "LIRF",
+        "latitude": 41.80453,
+        "longitude": 12.252,
+        "municipality": "Rome",
+        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      }
+    }
+  },
+  "LGL87W": {
+    "time": 1797598869.6019506,
+    "route": {
+      "callsign": "LGL87W",
+      "callsign_icao": "LGL87W",
+      "callsign_iata": "LG87W",
+      "airline": {
+        "name": "Luxair",
+        "icao": "LGL",
+        "iata": "LG",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "LUXAIR"
+      },
+      "origin": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
+      },
+      "destination": {
+        "country_iso_name": "AT",
+        "country_name": "Austria",
+        "elevation": 600,
+        "iata_code": "VIE",
+        "icao_code": "LOWW",
+        "latitude": 48.1103,
+        "longitude": 16.5697,
+        "municipality": "Vienna",
+        "name": "Vienna International Airport"
       }
     }
   }
