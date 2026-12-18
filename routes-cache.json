@@ -22989,7 +22989,7 @@
     }
   },
   "UAL16": {
-    "time": 1797486928.656027,
+    "time": 1797573664.650373,
     "route": {
       "callsign": "UAL16",
       "callsign_icao": "UAL16",
@@ -24737,7 +24737,7 @@
     }
   },
   "AAL730": {
-    "time": 1797408940.7623491,
+    "time": 1797573664.650373,
     "route": {
       "callsign": "AAL730",
       "callsign_icao": "AAL730",
@@ -212922,6 +212922,44 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "GTI8092": {
+    "time": 1797573664.650373,
+    "route": {
+      "callsign": "GTI8092",
+      "callsign_icao": "GTI8092",
+      "callsign_iata": "5Y8092",
+      "airline": {
+        "name": "Atlas Air",
+        "icao": "GTI",
+        "iata": "5Y",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "GIANT"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
       }
     }
   }
