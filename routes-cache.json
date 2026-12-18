@@ -32036,7 +32036,7 @@
     }
   },
   "EIN7HL": {
-    "time": 1797502236.9421666,
+    "time": 1797591042.316676,
     "route": {
       "callsign": "EIN7HL",
       "callsign_icao": "EIN7HL",
@@ -35760,7 +35760,7 @@
     }
   },
   "MEA201": {
-    "time": 1797504636.0600457,
+    "time": 1797591042.316676,
     "route": {
       "callsign": "MEA201",
       "callsign_icao": "MEA201",
@@ -39101,7 +39101,7 @@
     }
   },
   "SHT9Z": {
-    "time": 1797419133.13185,
+    "time": 1797591042.316676,
     "route": {
       "callsign": "SHT9Z",
       "callsign_icao": null,
@@ -39885,7 +39885,7 @@
     }
   },
   "DAL2": {
-    "time": 1797503456.046651,
+    "time": 1797591042.316676,
     "route": {
       "callsign": "DAL2",
       "callsign_icao": "DAL2",
@@ -72216,7 +72216,7 @@
     }
   },
   "EZY95AE": {
-    "time": 1797419133.13185,
+    "time": 1797591042.316676,
     "route": {
       "callsign": "EZY95AE",
       "callsign_icao": "EZY95AE",
@@ -106526,7 +106526,7 @@
     }
   },
   "RYR78MZ": {
-    "time": 1797288638.2209475,
+    "time": 1797591042.316676,
     "route": {
       "callsign": "RYR78MZ",
       "callsign_icao": "RYR78MZ",
@@ -114986,7 +114986,7 @@
     }
   },
   "MSR5530": {
-    "time": 1797419445.9940832,
+    "time": 1797591042.316676,
     "route": {
       "callsign": "MSR5530",
       "callsign_icao": "MSR5530",
@@ -156130,44 +156130,6 @@
       }
     }
   },
-  "ENT509": {
-    "time": 1796986236.686295,
-    "route": {
-      "callsign": "ENT509",
-      "callsign_icao": "ENT509",
-      "callsign_iata": "509",
-      "airline": {
-        "name": "DAT Enterprise Limited",
-        "icao": "ENT",
-        "iata": null,
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "DATENT"
-      },
-      "origin": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 1302,
-        "iata_code": "GNB",
-        "icao_code": "LFLS",
-        "latitude": 45.3629,
-        "longitude": 5.32937,
-        "municipality": "Saint-\u00c9tienne-de-Saint-Geoirs",
-        "name": "Grenoble-Is\u00e8re Airport"
-      },
-      "destination": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 1302,
-        "iata_code": "GNB",
-        "icao_code": "LFLS",
-        "latitude": 45.3629,
-        "longitude": 5.32937,
-        "municipality": "Saint-\u00c9tienne-de-Saint-Geoirs",
-        "name": "Grenoble-Is\u00e8re Airport"
-      }
-    }
-  },
   "GCFKB": {
     "time": 1796986534.3234334,
     "route": {
@@ -193596,7 +193558,7 @@
     }
   },
   "AFR30J": {
-    "time": 1797331841.480616,
+    "time": 1797591042.316676,
     "route": {
       "callsign": "AFR30J",
       "callsign_icao": "AFR30J",
@@ -213406,6 +213368,82 @@
         "longitude": 5.77014,
         "municipality": "Maastricht",
         "name": "Maastricht Aachen Airport"
+      }
+    }
+  },
+  "AFR342G": {
+    "time": 1797591042.316676,
+    "route": {
+      "callsign": "AFR342G",
+      "callsign_icao": "AFR342G",
+      "callsign_iata": "AF342G",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 118,
+        "iata_code": "YUL",
+        "icao_code": "CYUL",
+        "latitude": 45.4706,
+        "longitude": -73.7408,
+        "municipality": "Montr\u00e9al",
+        "name": "Montreal / Pierre Elliott Trudeau International Airport"
+      }
+    }
+  },
+  "LHX9EE": {
+    "time": 1797591042.316676,
+    "route": {
+      "callsign": "LHX9EE",
+      "callsign_icao": "LHX9EE",
+      "callsign_iata": "VL9EE",
+      "airline": {
+        "name": "City Airlines",
+        "icao": "LHX",
+        "iata": "VL",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
