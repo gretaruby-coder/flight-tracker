@@ -10325,7 +10325,7 @@
     }
   },
   "RJA112": {
-    "time": 1797524736.6226184,
+    "time": 1797612343.739147,
     "route": {
       "callsign": "RJA112",
       "callsign_icao": "RJA112",
@@ -41968,7 +41968,7 @@
     }
   },
   "BAW744": {
-    "time": 1797440129.367468,
+    "time": 1797612343.739147,
     "route": {
       "callsign": "BAW744",
       "callsign_icao": "BAW744",
@@ -67732,7 +67732,7 @@
     }
   },
   "EZY37XH": {
-    "time": 1797442837.9429095,
+    "time": 1797612343.739147,
     "route": {
       "callsign": "EZY37XH",
       "callsign_icao": "EZY37XH",
@@ -72406,7 +72406,7 @@
     }
   },
   "RYR42TF": {
-    "time": 1797452443.9069061,
+    "time": 1797612343.739147,
     "route": {
       "callsign": "RYR42TF",
       "callsign_icao": "RYR42TF",
@@ -82835,7 +82835,7 @@
     }
   },
   "EZY18TN": {
-    "time": 1797358539.7749932,
+    "time": 1797612343.739147,
     "route": {
       "callsign": "EZY18TN",
       "callsign_icao": "EZY18TN",
@@ -96159,7 +96159,7 @@
     }
   },
   "BTI6BL": {
-    "time": 1797439546.2629476,
+    "time": 1797612343.739147,
     "route": {
       "callsign": "BTI6BL",
       "callsign_icao": "BTI6BL",
@@ -123045,7 +123045,7 @@
     }
   },
   "EZY76RC": {
-    "time": 1797511538.4444108,
+    "time": 1797612343.739147,
     "route": {
       "callsign": "EZY76RC",
       "callsign_icao": "EZY76RC",
@@ -156410,44 +156410,6 @@
         "longitude": -22.6056,
         "municipality": "Reykjav\u00edk",
         "name": "Keflavik International Airport"
-      }
-    }
-  },
-  "RYR85": {
-    "time": 1797007540.6357,
-    "route": {
-      "callsign": "RYR85",
-      "callsign_icao": "RYR85",
-      "callsign_iata": "FR85",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 266,
-        "iata_code": "NCL",
-        "icao_code": "EGNT",
-        "latitude": 55.0375,
-        "longitude": -1.69167,
-        "municipality": "Newcastle",
-        "name": "Newcastle Airport"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 863,
-        "iata_code": "ZAZ",
-        "icao_code": "LEZG",
-        "latitude": 41.6662,
-        "longitude": -1.04155,
-        "municipality": "Zaragoza",
-        "name": "Zaragoza Airport"
       }
     }
   },
@@ -215071,6 +215033,82 @@
         "longitude": -77.4558,
         "municipality": "Washington",
         "name": "Washington Dulles International Airport"
+      }
+    }
+  },
+  "LOT1281": {
+    "time": 1797612343.739147,
+    "route": {
+      "callsign": "LOT1281",
+      "callsign_icao": "LOT1281",
+      "callsign_iata": "LO1281",
+      "airline": {
+        "name": "LOT Polish Airlines",
+        "icao": "LOT",
+        "iata": "LO",
+        "country": "Poland",
+        "country_iso": "PL",
+        "callsign": "POLLOT"
+      },
+      "origin": {
+        "country_iso_name": "PL",
+        "country_name": "Poland",
+        "elevation": 362,
+        "iata_code": "WAW",
+        "icao_code": "EPWA",
+        "latitude": 52.1657,
+        "longitude": 20.9671,
+        "municipality": "Warsaw",
+        "name": "Warsaw Chopin Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "LHX6HX": {
+    "time": 1797612343.739147,
+    "route": {
+      "callsign": "LHX6HX",
+      "callsign_icao": "LHX6HX",
+      "callsign_iata": "VL6HX",
+      "airline": {
+        "name": "City Airlines",
+        "icao": "LHX",
+        "iata": "VL",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1487,
+        "iata_code": "MUC",
+        "icao_code": "EDDM",
+        "latitude": 48.3538,
+        "longitude": 11.7861,
+        "municipality": "Munich",
+        "name": "Munich Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
