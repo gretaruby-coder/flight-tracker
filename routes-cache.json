@@ -22609,7 +22609,7 @@
     }
   },
   "FDX92": {
-    "time": 1797396035.994631,
+    "time": 1797567942.9143713,
     "route": {
       "callsign": "FDX92",
       "callsign_icao": "FDX92",
@@ -22761,7 +22761,7 @@
     }
   },
   "BAW58L": {
-    "time": 1797395729.3919013,
+    "time": 1797567942.9143713,
     "route": {
       "callsign": "BAW58L",
       "callsign_icao": "BAW58L",
@@ -212801,6 +212801,44 @@
         "longitude": -76.3605,
         "municipality": "Hampton",
         "name": "Langley Air Force Base"
+      }
+    }
+  },
+  "CLX46L": {
+    "time": 1797567942.9143713,
+    "route": {
+      "callsign": "CLX46L",
+      "callsign_icao": "CLX46L",
+      "callsign_iata": "CV46L",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 152,
+        "iata_code": "ANC",
+        "icao_code": "PANC",
+        "latitude": 61.1744,
+        "longitude": -149.996,
+        "municipality": "Anchorage",
+        "name": "Ted Stevens Anchorage International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
       }
     }
   }
