@@ -17638,7 +17638,7 @@
     }
   },
   "MSR779": {
-    "time": 1797539733.2965817,
+    "time": 1797714941.570763,
     "route": {
       "callsign": "MSR779",
       "callsign_icao": "MSR779",
@@ -19234,7 +19234,7 @@
     }
   },
   "ETH701": {
-    "time": 1797541530.4915183,
+    "time": 1797714941.570763,
     "route": {
       "callsign": "ETH701",
       "callsign_icao": "ETH701",
@@ -65832,7 +65832,7 @@
     }
   },
   "RYR3NH": {
-    "time": 1797608745.326299,
+    "time": 1797714941.570763,
     "route": {
       "callsign": "RYR3NH",
       "callsign_icao": "RYR3NH",
@@ -84431,7 +84431,7 @@
     }
   },
   "EZY58DM": {
-    "time": 1797472239.0117123,
+    "time": 1797714941.570763,
     "route": {
       "callsign": "EZY58DM",
       "callsign_icao": "EZY58DM",
@@ -104664,7 +104664,7 @@
     }
   },
   "GCR7966": {
-    "time": 1797456335.8015096,
+    "time": 1797714941.570763,
     "route": {
       "callsign": "GCR7966",
       "callsign_icao": "GCR7966",
@@ -145296,7 +145296,7 @@
     }
   },
   "SWU1933": {
-    "time": 1797614149.5162163,
+    "time": 1797714941.570763,
     "route": {
       "callsign": "SWU1933",
       "callsign_icao": "SWU1933",
@@ -158206,44 +158206,6 @@
         "longitude": -2.27952,
         "municipality": "Manchester",
         "name": "Manchester Airport"
-      }
-    }
-  },
-  "EZY19NL": {
-    "time": 1797110134.8725681,
-    "route": {
-      "callsign": "EZY19NL",
-      "callsign_icao": "EZY19NL",
-      "callsign_iata": "U219NL",
-      "airline": {
-        "name": "easyJet",
-        "icao": "EZY",
-        "iata": "U2",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "EASY"
-      },
-      "origin": {
-        "country_iso_name": "CH",
-        "country_name": "Switzerland",
-        "elevation": 1411,
-        "iata_code": "GVA",
-        "icao_code": "LSGG",
-        "latitude": 46.2381,
-        "longitude": 6.10895,
-        "municipality": "Geneva",
-        "name": "Geneva Cointrin International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
       }
     }
   },
@@ -220663,6 +220625,82 @@
         "longitude": 5.08111,
         "municipality": "Lyon",
         "name": "Lyon Saint-Exup\u00e9ry Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "NOZ9033": {
+    "time": 1797714941.570763,
+    "route": {
+      "callsign": "NOZ9033",
+      "callsign_icao": "NOZ9033",
+      "callsign_iata": "9033",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 46,
+        "iata_code": "ACE",
+        "icao_code": "GCRR",
+        "latitude": 28.9455,
+        "longitude": -13.6052,
+        "municipality": "Lanzarote Island",
+        "name": "C\u00e9sar Manrique-Lanzarote Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      }
+    }
+  },
+  "SWR2464": {
+    "time": 1797714941.570763,
+    "route": {
+      "callsign": "SWR2464",
+      "callsign_icao": "SWR2464",
+      "callsign_iata": "LX2464",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
       },
       "destination": {
         "country_iso_name": "GB",
