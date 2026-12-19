@@ -44120,7 +44120,7 @@
     }
   },
   "CAL082": {
-    "time": 1797630045.3323913,
+    "time": 1797717039.8686833,
     "route": {
       "callsign": "CAL82",
       "callsign_icao": "CAL82",
@@ -49050,7 +49050,7 @@
     }
   },
   "CCA424": {
-    "time": 1797544861.0610929,
+    "time": 1797717039.8686833,
     "route": {
       "callsign": "CCA424",
       "callsign_icao": "CCA424",
@@ -76693,7 +76693,7 @@
     }
   },
   "BAW406": {
-    "time": 1797548729.9780936,
+    "time": 1797717039.8686833,
     "route": {
       "callsign": "BAW406",
       "callsign_icao": "BAW406",
@@ -118727,7 +118727,7 @@
     }
   },
   "EZY3492": {
-    "time": 1797362436.1628337,
+    "time": 1797717039.8686833,
     "route": {
       "callsign": "EZY3492",
       "callsign_icao": "EZY3492",
@@ -158247,44 +158247,6 @@
       }
     }
   },
-  "EZY46EK": {
-    "time": 1797112234.933918,
-    "route": {
-      "callsign": "EZY46EK",
-      "callsign_icao": "EZY46EK",
-      "callsign_iata": "U246EK",
-      "airline": {
-        "name": "easyJet",
-        "icao": "EZY",
-        "iata": "U2",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "EASY"
-      },
-      "origin": {
-        "country_iso_name": "CH",
-        "country_name": "Switzerland",
-        "elevation": 1411,
-        "iata_code": "GVA",
-        "icao_code": "LSGG",
-        "latitude": 46.2381,
-        "longitude": 6.10895,
-        "municipality": "Geneva",
-        "name": "Geneva Cointrin International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      }
-    }
-  },
   "NOZ5RY": {
     "time": 1797113437.5164092,
     "route": {
@@ -169986,7 +169948,7 @@
     }
   },
   "RYR1KG": {
-    "time": 1797537334.824253,
+    "time": 1797717039.8686833,
     "route": {
       "callsign": "RYR1KG",
       "callsign_icao": "RYR1KG",
@@ -220636,6 +220598,82 @@
         "longitude": -8.49111,
         "municipality": "Cork",
         "name": "Cork Airport"
+      }
+    }
+  },
+  "LOT1285": {
+    "time": 1797717039.8686833,
+    "route": {
+      "callsign": "LOT1285",
+      "callsign_icao": "LOT1285",
+      "callsign_iata": "LO1285",
+      "airline": {
+        "name": "LOT Polish Airlines",
+        "icao": "LOT",
+        "iata": "LO",
+        "country": "Poland",
+        "country_iso": "PL",
+        "callsign": "POLLOT"
+      },
+      "origin": {
+        "country_iso_name": "PL",
+        "country_name": "Poland",
+        "elevation": 362,
+        "iata_code": "WAW",
+        "icao_code": "EPWA",
+        "latitude": 52.1657,
+        "longitude": 20.9671,
+        "municipality": "Warsaw",
+        "name": "Warsaw Chopin Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "NOZ8438": {
+    "time": 1797717039.8686833,
+    "route": {
+      "callsign": "NOZ8438",
+      "callsign_icao": "NOZ8438",
+      "callsign_iata": "8438",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 768,
+        "iata_code": "MXP",
+        "icao_code": "LIMC",
+        "latitude": 45.6306,
+        "longitude": 8.72811,
+        "municipality": "Milan",
+        "name": "Malpensa International Airport"
       }
     }
   }
