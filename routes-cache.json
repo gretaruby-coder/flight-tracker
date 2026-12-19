@@ -47544,7 +47544,7 @@
     }
   },
   "EFW5SL": {
-    "time": 1797627333.6308913,
+    "time": 1797717330.0703492,
     "route": {
       "callsign": "EFW5SL",
       "callsign_icao": "EFW5SL",
@@ -76997,7 +76997,7 @@
     }
   },
   "LHX922": {
-    "time": 1797630641.8594992,
+    "time": 1797717330.0703492,
     "route": {
       "callsign": "LHX922",
       "callsign_icao": "LHX922",
@@ -95399,7 +95399,7 @@
     }
   },
   "RYR61VA": {
-    "time": 1797590133.7658482,
+    "time": 1797717330.0703492,
     "route": {
       "callsign": "RYR61VA",
       "callsign_icao": "RYR61VA",
@@ -99503,7 +99503,7 @@
     }
   },
   "RYR99JG": {
-    "time": 1797534642.5251944,
+    "time": 1797717330.0703492,
     "route": {
       "callsign": "RYR99JG",
       "callsign_icao": "RYR99JG",
@@ -134613,44 +134613,6 @@
         "longitude": -2.27952,
         "municipality": "Manchester",
         "name": "Manchester Airport"
-      }
-    }
-  },
-  "BCS6778": {
-    "time": 1797112526.6694777,
-    "route": {
-      "callsign": "BCS6778",
-      "callsign_icao": "BCS6778",
-      "callsign_iata": "QY6778",
-      "airline": {
-        "name": "European Air Transport",
-        "icao": "BCS",
-        "iata": "QY",
-        "country": "Germany",
-        "country_iso": "DE",
-        "callsign": "EUROTRANS"
-      },
-      "origin": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 392,
-        "iata_code": "CDG",
-        "icao_code": "LFPG",
-        "latitude": 49.0128,
-        "longitude": 2.55,
-        "municipality": "Paris",
-        "name": "Charles de Gaulle International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 83,
-        "iata_code": "LHR",
-        "icao_code": "EGLL",
-        "latitude": 51.4706,
-        "longitude": -0.46194,
-        "municipality": "London",
-        "name": "London Heathrow Airport"
       }
     }
   },
@@ -174914,7 +174876,7 @@
     }
   },
   "WZZ12FM": {
-    "time": 1797628546.585738,
+    "time": 1797717330.0703492,
     "route": {
       "callsign": "WZZ12FM",
       "callsign_icao": "WZZ12FM",
@@ -187669,7 +187631,7 @@
     }
   },
   "EZY85JG": {
-    "time": 1797461733.0382261,
+    "time": 1797717330.0703492,
     "route": {
       "callsign": "EZY85JG",
       "callsign_icao": "EZY85JG",
@@ -193619,7 +193581,7 @@
     }
   },
   "MSR796": {
-    "time": 1797545127.7913337,
+    "time": 1797717330.0703492,
     "route": {
       "callsign": "MSR796",
       "callsign_icao": "MSR796",
@@ -220674,6 +220636,82 @@
         "longitude": 8.72811,
         "municipality": "Milan",
         "name": "Malpensa International Airport"
+      }
+    }
+  },
+  "CFE7316": {
+    "time": 1797717330.0703492,
+    "route": {
+      "callsign": "CFE7316",
+      "callsign_icao": "CFE7316",
+      "callsign_iata": "CJ7316",
+      "airline": {
+        "name": "BA CityFlyer",
+        "icao": "CFE",
+        "iata": "CJ",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "FLYER"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 779,
+        "iata_code": "CMF",
+        "icao_code": "LFLB",
+        "latitude": 45.6381,
+        "longitude": 5.88023,
+        "municipality": "Chamb\u00e9ry/Aix-les-Bains",
+        "name": "Chamb\u00e9ry-Savoie Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      }
+    }
+  },
+  "RYR20FL": {
+    "time": 1797717330.0703492,
+    "route": {
+      "callsign": "RYR20FL",
+      "callsign_icao": "RYR20FL",
+      "callsign_iata": "FR20FL",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 65,
+        "iata_code": "PMO",
+        "icao_code": "LICJ",
+        "latitude": 38.176,
+        "longitude": 13.091,
+        "municipality": "Palermo",
+        "name": "Falcone\u2013Borsellino Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 13,
+        "iata_code": "GOA",
+        "icao_code": "LIMJ",
+        "latitude": 44.4133,
+        "longitude": 8.8375,
+        "municipality": "Genova",
+        "name": "Genoa Cristoforo Colombo Airport"
       }
     }
   }
