@@ -20336,7 +20336,7 @@
     }
   },
   "MAS1": {
-    "time": 1797630357.164942,
+    "time": 1797718238.263152,
     "route": {
       "callsign": "MAS1",
       "callsign_icao": "MAS1",
@@ -21583,7 +21583,7 @@
     }
   },
   "AVA121": {
-    "time": 1797630641.8594992,
+    "time": 1797718238.263152,
     "route": {
       "callsign": "AVA121",
       "callsign_icao": "AVA121",
@@ -76396,7 +76396,7 @@
     }
   },
   "EZY64ME": {
-    "time": 1797119140.9304104,
+    "time": 1797718238.263152,
     "route": {
       "callsign": "EZY64ME",
       "callsign_icao": "EZY64ME",
@@ -83709,7 +83709,7 @@
     }
   },
   "EZY86MY": {
-    "time": 1797546649.6294553,
+    "time": 1797718238.263152,
     "route": {
       "callsign": "EZY86MY",
       "callsign_icao": "EZY86MY",
@@ -83861,7 +83861,7 @@
     }
   },
   "EZY78KG": {
-    "time": 1797287461.089384,
+    "time": 1797718238.263152,
     "route": {
       "callsign": "EZY78KG",
       "callsign_icao": "EZY78KG",
@@ -93233,7 +93233,7 @@
     }
   },
   "EZY73MW": {
-    "time": 1797543640.7786512,
+    "time": 1797718238.263152,
     "route": {
       "callsign": "EZY73MW",
       "callsign_icao": "EZY73MW",
@@ -96995,7 +96995,7 @@
     }
   },
   "EZY29XG": {
-    "time": 1797630045.3323913,
+    "time": 1797718238.263152,
     "route": {
       "callsign": "EZY29XG",
       "callsign_icao": "EZY29XG",
@@ -158133,44 +158133,6 @@
       }
     }
   },
-  "NOZ5RY": {
-    "time": 1797113437.5164092,
-    "route": {
-      "callsign": "NOZ5RY",
-      "callsign_icao": "NOZ5RY",
-      "callsign_iata": "5RY",
-      "airline": {
-        "name": "Norwegian Air Shuttle AOC AS",
-        "icao": "NOZ",
-        "iata": null,
-        "country": "Norway",
-        "country_iso": "NO",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 209,
-        "iata_code": "TFS",
-        "icao_code": "GCTS",
-        "latitude": 28.0445,
-        "longitude": -16.5725,
-        "municipality": "Tenerife",
-        "name": "Tenerife Sur Airport"
-      },
-      "destination": {
-        "country_iso_name": "NO",
-        "country_name": "Norway",
-        "elevation": 681,
-        "iata_code": "OSL",
-        "icao_code": "ENGM",
-        "latitude": 60.1939,
-        "longitude": 11.1004,
-        "municipality": "Oslo",
-        "name": "Oslo Airport, Gardermoen"
-      }
-    }
-  },
   "QTR8169": {
     "time": 1797706239.0558784,
     "route": {
@@ -186149,7 +186111,7 @@
     }
   },
   "NOZ9067": {
-    "time": 1797443727.9310768,
+    "time": 1797718238.263152,
     "route": {
       "callsign": "NOZ9067",
       "callsign_icao": "NOZ9067",
@@ -220788,6 +220750,82 @@
         "longitude": 20.8843,
         "municipality": "Zakynthos Island",
         "name": "Zakynthos International Airport \"Dionysios Solomos\""
+      }
+    }
+  },
+  "QTR4L": {
+    "time": 1797718238.263152,
+    "route": {
+      "callsign": "QTR4L",
+      "callsign_icao": "QTR4L",
+      "callsign_iata": "QR4L",
+      "airline": {
+        "name": "Qatar Airways",
+        "icao": "QTR",
+        "iata": "QR",
+        "country": "Qatar",
+        "country_iso": "QA",
+        "callsign": "QATARI"
+      },
+      "origin": {
+        "country_iso_name": "QA",
+        "country_name": "Qatar",
+        "elevation": 13,
+        "iata_code": "DOH",
+        "icao_code": "OTHH",
+        "latitude": 25.27306,
+        "longitude": 51.60806,
+        "municipality": "Doha",
+        "name": "Hamad International Airport"
+      },
+      "destination": {
+        "country_iso_name": "AU",
+        "country_name": "Australia",
+        "elevation": 21,
+        "iata_code": "SYD",
+        "icao_code": "YSSY",
+        "latitude": -33.9461,
+        "longitude": 151.177,
+        "municipality": "Sydney",
+        "name": "Sydney Kingsford Smith International Airport"
+      }
+    }
+  },
+  "BCS6778": {
+    "time": 1797718238.263152,
+    "route": {
+      "callsign": "BCS6778",
+      "callsign_icao": "BCS6778",
+      "callsign_iata": "QY6778",
+      "airline": {
+        "name": "European Air Transport",
+        "icao": "BCS",
+        "iata": "QY",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "EUROTRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
