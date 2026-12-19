@@ -24585,7 +24585,7 @@
     }
   },
   "UAL14": {
-    "time": 1797502236.9421666,
+    "time": 1797666934.0626967,
     "route": {
       "callsign": "UAL14",
       "callsign_icao": "UAL14",
@@ -27003,7 +27003,7 @@
     }
   },
   "EIN1CM": {
-    "time": 1797579332.0153222,
+    "time": 1797666934.0626967,
     "route": {
       "callsign": "EIN1CM",
       "callsign_icao": "EIN1CM",
@@ -29580,7 +29580,7 @@
     }
   },
   "UAL958": {
-    "time": 1797495341.7558293,
+    "time": 1797666934.0626967,
     "route": {
       "callsign": "UAL958",
       "callsign_icao": "UAL958",
@@ -30865,7 +30865,7 @@
     }
   },
   "BAW474K": {
-    "time": 1797407138.787868,
+    "time": 1797666934.0626967,
     "route": {
       "callsign": "BAW474K",
       "callsign_icao": "BAW474K",
@@ -41101,7 +41101,7 @@
     }
   },
   "BAW866H": {
-    "time": 1797495637.2330964,
+    "time": 1797666934.0626967,
     "route": {
       "callsign": "BAW866H",
       "callsign_icao": "BAW866H",
@@ -55838,7 +55838,7 @@
     }
   },
   "LHX2470": {
-    "time": 1797496533.4435573,
+    "time": 1797666934.0626967,
     "route": {
       "callsign": "LHX2470",
       "callsign_icao": "LHX2470",
@@ -79764,7 +79764,7 @@
     }
   },
   "FIN5AU": {
-    "time": 1797579653.5315785,
+    "time": 1797666934.0626967,
     "route": {
       "callsign": "FIN5AU",
       "callsign_icao": "FIN5AU",
@@ -90915,7 +90915,7 @@
     }
   },
   "RYR512G": {
-    "time": 1797425731.58822,
+    "time": 1797666934.0626967,
     "route": {
       "callsign": "RYR512G",
       "callsign_icao": "RYR512G",
@@ -156247,44 +156247,6 @@
       }
     }
   },
-  "NSZ2WP": {
-    "time": 1797062130.655841,
-    "route": {
-      "callsign": "NSZ2WP",
-      "callsign_icao": "NSZ2WP",
-      "callsign_iata": "D82WP",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 142,
-        "iata_code": "ALC",
-        "icao_code": "LEAL",
-        "latitude": 38.2822,
-        "longitude": -0.55816,
-        "municipality": "Alicante",
-        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
-      },
-      "destination": {
-        "country_iso_name": "NO",
-        "country_name": "Norway",
-        "elevation": 86,
-        "iata_code": "HAU",
-        "icao_code": "ENHD",
-        "latitude": 59.3453,
-        "longitude": 5.20836,
-        "municipality": "Karm\u00f8y",
-        "name": "Haugesund Airport, Karm\u00f8y"
-      }
-    }
-  },
   "EFW87VA": {
     "time": 1797666041.8242648,
     "route": {
@@ -215182,6 +215144,82 @@
         "longitude": 4.21865,
         "municipality": "Menorca Island",
         "name": "Menorca Airport"
+      }
+    }
+  },
+  "NSZ3614": {
+    "time": 1797666934.0626967,
+    "route": {
+      "callsign": "NSZ3614",
+      "callsign_icao": "NSZ3614",
+      "callsign_iata": "D83614",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
+      },
+      "destination": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 192,
+        "iata_code": "FNC",
+        "icao_code": "LPMA",
+        "latitude": 32.6979,
+        "longitude": -16.7745,
+        "municipality": "Funchal",
+        "name": "Madeira International Airport Cristiano Ronaldo"
+      }
+    }
+  },
+  "TOM7EN": {
+    "time": 1797666934.0626967,
+    "route": {
+      "callsign": "TOM7EN",
+      "callsign_icao": "TOM7EN",
+      "callsign_iata": "BY7EN",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      },
+      "destination": {
+        "country_iso_name": "GR",
+        "country_name": "Greece",
+        "elevation": 59,
+        "iata_code": "EFL",
+        "icao_code": "LGKF",
+        "latitude": 38.1201,
+        "longitude": 20.5005,
+        "municipality": "Kefallinia Island",
+        "name": "Kefallinia Airport"
       }
     }
   }
