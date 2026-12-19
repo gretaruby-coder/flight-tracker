@@ -57244,7 +57244,7 @@
     }
   },
   "BAW594": {
-    "time": 1797503732.2068741,
+    "time": 1797676532.860668,
     "route": {
       "callsign": "BAW594",
       "callsign_icao": "BAW594",
@@ -62982,7 +62982,7 @@
     }
   },
   "PGT74BU": {
-    "time": 1797422732.1174433,
+    "time": 1797676532.860668,
     "route": {
       "callsign": "PGT74BU",
       "callsign_icao": "PGT74BU",
@@ -80600,7 +80600,7 @@
     }
   },
   "AIC13V": {
-    "time": 1797505275.89856,
+    "time": 1797676532.860668,
     "route": {
       "callsign": "AIC13V",
       "callsign_icao": "AIC13V",
@@ -156582,44 +156582,6 @@
       }
     }
   },
-  "RYR5WK": {
-    "time": 1797071727.8050141,
-    "route": {
-      "callsign": "RYR5WK",
-      "callsign_icao": "RYR5WK",
-      "callsign_iata": "FR5WK",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      },
-      "destination": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 242,
-        "iata_code": "DUB",
-        "icao_code": "EIDW",
-        "latitude": 53.4213,
-        "longitude": -6.27007,
-        "municipality": "Dublin",
-        "name": "Dublin Airport"
-      }
-    }
-  },
   "GTAYC": {
     "time": 1797072036.3409328,
     "route": {
@@ -178241,7 +178203,7 @@
     }
   },
   "SLM994": {
-    "time": 1797492040.8326082,
+    "time": 1797676532.860668,
     "route": {
       "callsign": "SLM994",
       "callsign_icao": "SLM994",
@@ -216256,6 +216218,82 @@
         "longitude": -5.91689,
         "municipality": "Tangier",
         "name": "Tangier Ibn Battouta Airport"
+      }
+    }
+  },
+  "NOZ16L": {
+    "time": 1797676532.860668,
+    "route": {
+      "callsign": "NOZ16L",
+      "callsign_icao": "NOZ16L",
+      "callsign_iata": "16L",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "EZY65KF": {
+    "time": 1797676532.860668,
+    "route": {
+      "callsign": "EZY65KF",
+      "callsign_icao": "EZY65KF",
+      "callsign_iata": "U265KF",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 12,
+        "iata_code": "NCE",
+        "icao_code": "LFMN",
+        "latitude": 43.6584,
+        "longitude": 7.21587,
+        "municipality": "Nice",
+        "name": "Nice-C\u00f4te d'Azur Airport"
       }
     }
   }
