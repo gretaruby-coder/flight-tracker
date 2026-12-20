@@ -13123,7 +13123,7 @@
     }
   },
   "ITY220": {
-    "time": 1797532254.9093668,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "ITY220",
       "callsign_icao": "ITY220",
@@ -18816,7 +18816,7 @@
     }
   },
   "VIR209": {
-    "time": 1797619842.6790986,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "VIR209",
       "callsign_icao": "VIR209",
@@ -20830,7 +20830,7 @@
     }
   },
   "BAW507": {
-    "time": 1797705063.4556286,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "BAW507",
       "callsign_icao": "BAW507",
@@ -37874,7 +37874,7 @@
     }
   },
   "BAW748": {
-    "time": 1797531035.7377026,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "BAW748",
       "callsign_icao": "BAW748",
@@ -48373,7 +48373,7 @@
     }
   },
   "NSZ3534": {
-    "time": 1797446129.0345721,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "NSZ3534",
       "callsign_icao": "NSZ3534",
@@ -72261,7 +72261,7 @@
     }
   },
   "EZY51ZJ": {
-    "time": 1797661852.3844416,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "EZY51ZJ",
       "callsign_icao": "EZY51ZJ",
@@ -87198,7 +87198,7 @@
     }
   },
   "EZY96JV": {
-    "time": 1797624648.2708333,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "EZY96JV",
       "callsign_icao": "EZY96JV",
@@ -91682,7 +91682,7 @@
     }
   },
   "EZY49YH": {
-    "time": 1797617743.6606965,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "EZY49YH",
       "callsign_icao": "EZY49YH",
@@ -95710,7 +95710,7 @@
     }
   },
   "RYR5ZD": {
-    "time": 1797698133.1901925,
+    "time": 1797791729.916656,
     "route": {
       "callsign": "RYR5ZD",
       "callsign_icao": "RYR5ZD",
@@ -226264,6 +226264,82 @@
         "longitude": 0.235,
         "municipality": "London",
         "name": "London Stansted Airport"
+      }
+    }
+  },
+  "CFE7031": {
+    "time": 1797791729.916656,
+    "route": {
+      "callsign": "CFE7031",
+      "callsign_icao": "CFE7031",
+      "callsign_iata": "CJ7031",
+      "airline": {
+        "name": "BA CityFlyer",
+        "icao": "CFE",
+        "iata": "CJ",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "FLYER"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 220,
+        "iata_code": "CWL",
+        "icao_code": "EGFF",
+        "latitude": 51.3967,
+        "longitude": -3.34333,
+        "municipality": "Cardiff",
+        "name": "Cardiff International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 218,
+        "iata_code": "LBG",
+        "icao_code": "LFPB",
+        "latitude": 48.9694,
+        "longitude": 2.44139,
+        "municipality": "Paris",
+        "name": "Paris-Le Bourget Airport"
+      }
+    }
+  },
+  "EZY62EU": {
+    "time": 1797791729.916656,
+    "route": {
+      "callsign": "EZY62EU",
+      "callsign_icao": "EZY62EU",
+      "callsign_iata": "U262EU",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 268,
+        "iata_code": "BFS",
+        "icao_code": "EGAA",
+        "latitude": 54.6575,
+        "longitude": -6.21583,
+        "municipality": "Belfast",
+        "name": "Belfast International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
       }
     }
   }
