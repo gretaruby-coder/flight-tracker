@@ -25452,7 +25452,7 @@
     }
   },
   "LHX9H": {
-    "time": 1797577533.4209824,
+    "time": 1797749139.9101102,
     "route": {
       "callsign": "LHX9H",
       "callsign_icao": "LHX9H",
@@ -25642,7 +25642,7 @@
     }
   },
   "SAS500": {
-    "time": 1797577533.4209824,
+    "time": 1797749139.9101102,
     "route": {
       "callsign": "SAS500",
       "callsign_icao": "SAS500",
@@ -32112,7 +32112,7 @@
     }
   },
   "BAW2LJ": {
-    "time": 1797662457.1914783,
+    "time": 1797749139.9101102,
     "route": {
       "callsign": "BAW2LJ",
       "callsign_icao": "BAW2LJ",
@@ -49278,7 +49278,7 @@
     }
   },
   "SVA111": {
-    "time": 1797581761.0626366,
+    "time": 1797749139.9101102,
     "route": {
       "callsign": "SVA111",
       "callsign_icao": "SVA111",
@@ -53900,7 +53900,7 @@
     }
   },
   "RYR18EG": {
-    "time": 1797591673.234649,
+    "time": 1797749139.9101102,
     "route": {
       "callsign": "RYR18EG",
       "callsign_icao": "RYR18EG",
@@ -158506,44 +158506,6 @@
       }
     }
   },
-  "ENT510P": {
-    "time": 1797144338.282832,
-    "route": {
-      "callsign": "ENT510P",
-      "callsign_icao": "ENT510P",
-      "callsign_iata": "510P",
-      "airline": {
-        "name": "DAT Enterprise Limited",
-        "icao": "ENT",
-        "iata": null,
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "DATENT"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 135,
-        "iata_code": "EDI",
-        "icao_code": "EGPH",
-        "latitude": 55.95015,
-        "longitude": -3.37229,
-        "municipality": "Edinburgh",
-        "name": "Edinburgh Airport"
-      },
-      "destination": {
-        "country_iso_name": "IE",
-        "country_name": "Ireland",
-        "elevation": 242,
-        "iata_code": "DUB",
-        "icao_code": "EIDW",
-        "latitude": 53.4213,
-        "longitude": -6.27007,
-        "municipality": "Dublin",
-        "name": "Dublin Airport"
-      }
-    }
-  },
   "UPS6212": {
     "time": 1797144638.6257725,
     "route": {
@@ -158621,7 +158583,7 @@
     }
   },
   "DLH439": {
-    "time": 1797662131.730833,
+    "time": 1797749139.9101102,
     "route": {
       "callsign": "DLH439",
       "callsign_icao": "DLH439",
@@ -221966,6 +221928,82 @@
         "longitude": 19.9117,
         "municipality": "Kerkyra Island",
         "name": "Ioannis Kapodistrias International Airport"
+      }
+    }
+  },
+  "BAW9256": {
+    "time": 1797749139.9101102,
+    "route": {
+      "callsign": "BAW9256",
+      "callsign_icao": "BAW9256",
+      "callsign_iata": "BA9256",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 15,
+        "iata_code": "BHD",
+        "icao_code": "EGAC",
+        "latitude": 54.6181,
+        "longitude": -5.8725,
+        "municipality": "Belfast",
+        "name": "George Best Belfast City Airport"
+      }
+    }
+  },
+  "AAL42": {
+    "time": 1797749139.9101102,
+    "route": {
+      "callsign": "AAL42",
+      "callsign_icao": "AAL42",
+      "callsign_iata": "AA42",
+      "airline": {
+        "name": "American Airlines",
+        "icao": "AAL",
+        "iata": "AA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "AMERICAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CR",
+        "country_name": "Costa Rica",
+        "elevation": 270,
+        "iata_code": "LIR",
+        "icao_code": "MRLB",
+        "latitude": 10.5933,
+        "longitude": -85.5444,
+        "municipality": "Liberia",
+        "name": "Guanacaste Airport"
       }
     }
   }
