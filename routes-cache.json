@@ -40911,7 +40911,7 @@
     }
   },
   "SVA122": {
-    "time": 1797613844.2827253,
+    "time": 1797785728.5505369,
     "route": {
       "callsign": "SVA122",
       "callsign_icao": "SVA122",
@@ -42189,7 +42189,7 @@
     }
   },
   "CFE844": {
-    "time": 1797613844.2827253,
+    "time": 1797785728.5505369,
     "route": {
       "callsign": "CFE844",
       "callsign_icao": "CFE844",
@@ -101289,7 +101289,7 @@
     }
   },
   "RYR698R": {
-    "time": 1797674143.2569478,
+    "time": 1797785728.5505369,
     "route": {
       "callsign": "RYR698R",
       "callsign_icao": "RYR698R",
@@ -107210,7 +107210,7 @@
     }
   },
   "BAW4GS": {
-    "time": 1797435938.4079418,
+    "time": 1797785728.5505369,
     "route": {
       "callsign": "BAW4GS",
       "callsign_icao": "BAW4GS",
@@ -108768,7 +108768,7 @@
     }
   },
   "RYR19LJ": {
-    "time": 1797532254.9093668,
+    "time": 1797785728.5505369,
     "route": {
       "callsign": "RYR19LJ",
       "callsign_icao": "RYR19LJ",
@@ -112616,7 +112616,7 @@
     }
   },
   "EZY9005": {
-    "time": 1797695441.6695902,
+    "time": 1797785728.5505369,
     "route": {
       "callsign": "EZY9005",
       "callsign_icao": "EZY9005",
@@ -134171,44 +134171,6 @@
         "longitude": 103.994,
         "municipality": "Singapore",
         "name": "Singapore Changi Airport"
-      }
-    }
-  },
-  "BAW860J": {
-    "time": 1797180927.3001266,
-    "route": {
-      "callsign": "BAW860J",
-      "callsign_icao": "BAW860J",
-      "callsign_iata": "BA860J",
-      "airline": {
-        "name": "British Airways",
-        "icao": "BAW",
-        "iata": "BA",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "SPEEDBIRD"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 83,
-        "iata_code": "LHR",
-        "icao_code": "EGLL",
-        "latitude": 51.4706,
-        "longitude": -0.46194,
-        "municipality": "London",
-        "name": "London Heathrow Airport"
-      },
-      "destination": {
-        "country_iso_name": "CZ",
-        "country_name": "Czech Republic",
-        "elevation": 1247,
-        "iata_code": "PRG",
-        "icao_code": "LKPR",
-        "latitude": 50.1008,
-        "longitude": 14.26,
-        "municipality": "Prague",
-        "name": "V\u00e1clav Havel Airport Prague"
       }
     }
   },
@@ -208223,7 +208185,7 @@
     }
   },
   "VJT796": {
-    "time": 1797693949.5294852,
+    "time": 1797785728.5505369,
     "route": {
       "callsign": "VJT796",
       "callsign_icao": null,
@@ -225611,6 +225573,82 @@
         "longitude": 24.9633,
         "municipality": "Helsinki",
         "name": "Helsinki Vantaa Airport"
+      }
+    }
+  },
+  "NSZ5711": {
+    "time": 1797785728.5505369,
+    "route": {
+      "callsign": "NSZ5711",
+      "callsign_icao": "NSZ5711",
+      "callsign_iata": "D85711",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 286,
+        "iata_code": "TRF",
+        "icao_code": "ENTO",
+        "latitude": 59.1867,
+        "longitude": 10.2586,
+        "municipality": "Torp",
+        "name": "Sandefjord Airport, Torp"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "EZY8514": {
+    "time": 1797785728.5505369,
+    "route": {
+      "callsign": "EZY8514",
+      "callsign_icao": "EZY8514",
+      "callsign_iata": "U28514",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 374,
+        "iata_code": "LIS",
+        "icao_code": "LPPT",
+        "latitude": 38.7813,
+        "longitude": -9.13592,
+        "municipality": "Lisbon",
+        "name": "Humberto Delgado Airport (Lisbon Portela Airport)"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
