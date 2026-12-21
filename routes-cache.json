@@ -26471,7 +26471,7 @@
     }
   },
   "SAS802": {
-    "time": 1797663662.451632,
+    "time": 1797837341.729014,
     "route": {
       "callsign": "SAS802",
       "callsign_icao": "SAS802",
@@ -26547,7 +26547,7 @@
     }
   },
   "UAL972": {
-    "time": 1797663340.4785113,
+    "time": 1797837341.729014,
     "route": {
       "callsign": "UAL972",
       "callsign_icao": "UAL972",
@@ -78745,7 +78745,7 @@
     }
   },
   "WMT735": {
-    "time": 1797667263.584984,
+    "time": 1797837341.729014,
     "route": {
       "callsign": "WMT735",
       "callsign_icao": "WMT735",
@@ -89174,7 +89174,7 @@
     }
   },
   "RYR845V": {
-    "time": 1797697531.8729904,
+    "time": 1797837341.729014,
     "route": {
       "callsign": "RYR845V",
       "callsign_icao": "RYR845V",
@@ -100757,7 +100757,7 @@
     }
   },
   "EZY295R": {
-    "time": 1797406254.4169555,
+    "time": 1797837341.729014,
     "route": {
       "callsign": "EZY295R",
       "callsign_icao": "EZY295R",
@@ -158069,44 +158069,6 @@
         "longitude": 13.49389,
         "municipality": "Berlin",
         "name": "Berlin Brandenburg Airport"
-      }
-    }
-  },
-  "AWC52W": {
-    "time": 1797232536.7011464,
-    "route": {
-      "callsign": "AWC52W",
-      "callsign_icao": "AWC52W",
-      "callsign_iata": "ZT52W",
-      "airline": {
-        "name": "Titan Airways",
-        "icao": "AWC",
-        "iata": "ZT",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "ZAP"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 135,
-        "iata_code": "EDI",
-        "icao_code": "EGPH",
-        "latitude": 55.95015,
-        "longitude": -3.37229,
-        "municipality": "Edinburgh",
-        "name": "Edinburgh Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 348,
-        "iata_code": "STN",
-        "icao_code": "EGSS",
-        "latitude": 51.885,
-        "longitude": 0.235,
-        "municipality": "London",
-        "name": "London Stansted Airport"
       }
     }
   },
@@ -227238,6 +227200,82 @@
         "longitude": -122.375,
         "municipality": "San Francisco",
         "name": "San Francisco International Airport"
+      }
+    }
+  },
+  "EXS83KT": {
+    "time": 1797837341.729014,
+    "route": {
+      "callsign": "EXS83KT",
+      "callsign_icao": "EXS83KT",
+      "callsign_iata": "LS83KT",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 26,
+        "iata_code": "GLA",
+        "icao_code": "EGPF",
+        "latitude": 55.8719,
+        "longitude": -4.43306,
+        "municipality": "Paisley, Renfrewshire",
+        "name": "Glasgow International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      }
+    }
+  },
+  "DLH952": {
+    "time": 1797837341.729014,
+    "route": {
+      "callsign": "DLH952",
+      "callsign_icao": "DLH952",
+      "callsign_iata": "LH952",
+      "airline": {
+        "name": "Lufthansa",
+        "icao": "DLH",
+        "iata": "LH",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "LUFTHANSA"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
       }
     }
   }
