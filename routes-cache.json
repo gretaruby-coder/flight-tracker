@@ -45005,7 +45005,7 @@
     }
   },
   "AAL70": {
-    "time": 1797657931.6724021,
+    "time": 1797827736.5776784,
     "route": {
       "callsign": "AAL70",
       "callsign_icao": "AAL70",
@@ -52805,7 +52805,7 @@
     }
   },
   "AAL762": {
-    "time": 1797481529.8310847,
+    "time": 1797827736.5776784,
     "route": {
       "callsign": "AAL762",
       "callsign_icao": "AAL762",
@@ -227276,6 +227276,44 @@
         "longitude": 34.395,
         "municipality": "Sharm el-Sheikh",
         "name": "Sharm El Sheikh International Airport"
+      }
+    }
+  },
+  "AFR77E": {
+    "time": 1797827736.5776784,
+    "route": {
+      "callsign": "AFR77E",
+      "callsign_icao": "AFR77E",
+      "callsign_iata": "AF77E",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 433,
+        "iata_code": "SEA",
+        "icao_code": "KSEA",
+        "latitude": 47.449,
+        "longitude": -122.309,
+        "municipality": "Seattle",
+        "name": "Seattle Tacoma International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
