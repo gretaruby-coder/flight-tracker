@@ -5247,7 +5247,7 @@
     }
   },
   "LOG18D": {
-    "time": 1797780052.6771867,
+    "time": 1797867336.9565573,
     "route": {
       "callsign": "LOG18D",
       "callsign_icao": "LOG18D",
@@ -7672,7 +7672,7 @@
     }
   },
   "VIR21K": {
-    "time": 1797773453.593932,
+    "time": 1797867336.9565573,
     "route": {
       "callsign": "VIR21K",
       "callsign_icao": "VIR21K",
@@ -40113,7 +40113,7 @@
     }
   },
   "BAW193": {
-    "time": 1797694531.727246,
+    "time": 1797867336.9565573,
     "route": {
       "callsign": "BAW193",
       "callsign_icao": "BAW193",
@@ -41360,7 +41360,7 @@
     }
   },
   "KLC85F": {
-    "time": 1797694859.3195856,
+    "time": 1797867336.9565573,
     "route": {
       "callsign": "KLC85F",
       "callsign_icao": "KLC85F",
@@ -52767,7 +52767,7 @@
     }
   },
   "RUK91BN": {
-    "time": 1797747931.1176717,
+    "time": 1797867336.9565573,
     "route": {
       "callsign": "RUK91BN",
       "callsign_icao": "RUK91BN",
@@ -120389,7 +120389,7 @@
     }
   },
   "EXS9CD": {
-    "time": 1797780653.4031217,
+    "time": 1797867336.9565573,
     "route": {
       "callsign": "EXS9CD",
       "callsign_icao": "EXS9CD",
@@ -170413,7 +170413,7 @@
     }
   },
   "RJA116": {
-    "time": 1797436864.061249,
+    "time": 1797867336.9565573,
     "route": {
       "callsign": "RJA116",
       "callsign_icao": "RJA116",
@@ -229363,6 +229363,82 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "RYR52DN": {
+    "time": 1797867336.9565573,
+    "route": {
+      "callsign": "RYR52DN",
+      "callsign_icao": "RYR52DN",
+      "callsign_iata": "FR52DN",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 782,
+        "iata_code": "BGY",
+        "icao_code": "LIME",
+        "latitude": 45.6739,
+        "longitude": 9.70417,
+        "municipality": "Milan",
+        "name": "Milan Bergamo Airport"
+      }
+    }
+  },
+  "TOM1LG": {
+    "time": 1797867336.9565573,
+    "route": {
+      "callsign": "TOM1LG",
+      "callsign_icao": "TOM1LG",
+      "callsign_iata": "BY1LG",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
       }
     }
   }
