@@ -32112,7 +32112,7 @@
     }
   },
   "BAW825": {
-    "time": 1797675041.5056093,
+    "time": 1797847265.5825553,
     "route": {
       "callsign": "BAW825",
       "callsign_icao": "BAW825",
@@ -33860,7 +33860,7 @@
     }
   },
   "SAS4697": {
-    "time": 1797674466.5348332,
+    "time": 1797847265.5825553,
     "route": {
       "callsign": "SAS4697",
       "callsign_icao": "SAS4697",
@@ -49468,7 +49468,7 @@
     }
   },
   "ABY266": {
-    "time": 1797760239.8834014,
+    "time": 1797847265.5825553,
     "route": {
       "callsign": "ABY266",
       "callsign_icao": "ABY266",
@@ -51893,7 +51893,7 @@
     }
   },
   "BAW946": {
-    "time": 1797757550.1487365,
+    "time": 1797847265.5825553,
     "route": {
       "callsign": "BAW946",
       "callsign_icao": "BAW946",
@@ -100795,7 +100795,7 @@
     }
   },
   "EJU93EA": {
-    "time": 1797585935.7822664,
+    "time": 1797847265.5825553,
     "route": {
       "callsign": "EJU93EA",
       "callsign_icao": "EJU93EA",
@@ -117539,7 +117539,7 @@
     }
   },
   "EIN6AP": {
-    "time": 1797675342.9789615,
+    "time": 1797847265.5825553,
     "route": {
       "callsign": "EIN6AP",
       "callsign_icao": "EIN6AP",
@@ -140743,44 +140743,6 @@
         "longitude": 12.252,
         "municipality": "Rome",
         "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
-      }
-    }
-  },
-  "GTI4326": {
-    "time": 1797242461.6826305,
-    "route": {
-      "callsign": "GTI4326",
-      "callsign_icao": "GTI4326",
-      "callsign_iata": "5Y4326",
-      "airline": {
-        "name": "Atlas Air",
-        "icao": "GTI",
-        "iata": "5Y",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "GIANT"
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 46,
-        "iata_code": "CHS",
-        "icao_code": "KCHS",
-        "latitude": 32.8986,
-        "longitude": -80.0405,
-        "municipality": "Charleston",
-        "name": "Charleston International Airport"
-      },
-      "destination": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 215,
-        "iata_code": "TAR",
-        "icao_code": "LIBG",
-        "latitude": 40.5175,
-        "longitude": 17.4032,
-        "municipality": "Grottaglie",
-        "name": "Taranto-Grottaglie \"Marcello Arlotta\" Airport"
       }
     }
   },
@@ -228278,6 +228240,82 @@
         "longitude": 19.9117,
         "municipality": "Kerkyra Island",
         "name": "Ioannis Kapodistrias International Airport"
+      }
+    }
+  },
+  "EXS46CE": {
+    "time": 1797847265.5825553,
+    "route": {
+      "callsign": "EXS46CE",
+      "callsign_icao": "EXS46CE",
+      "callsign_iata": "LS46CE",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      },
+      "destination": {
+        "country_iso_name": "GR",
+        "country_name": "Greece",
+        "elevation": 308,
+        "iata_code": "ATH",
+        "icao_code": "LGAV",
+        "latitude": 37.9364,
+        "longitude": 23.9445,
+        "municipality": "Athens",
+        "name": "Athens Eleftherios Venizelos International Airport"
+      }
+    }
+  },
+  "DAL89": {
+    "time": 1797847265.5825553,
+    "route": {
+      "callsign": "DAL89",
+      "callsign_icao": "DAL89",
+      "callsign_iata": "DL89",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1026,
+        "iata_code": "ATL",
+        "icao_code": "KATL",
+        "latitude": 33.6367,
+        "longitude": -84.4281,
+        "municipality": "Atlanta",
+        "name": "Hartsfield Jackson Atlanta International Airport"
       }
     }
   }
