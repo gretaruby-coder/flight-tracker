@@ -39937,7 +39937,7 @@
     }
   },
   "MEA202": {
-    "time": 1797771330.868699,
+    "time": 1797942931.5252798,
     "route": {
       "callsign": "MEA202",
       "callsign_icao": "MEA202",
@@ -42697,7 +42697,7 @@
     }
   },
   "BAW923": {
-    "time": 1797853844.9834237,
+    "time": 1797942931.5252798,
     "route": {
       "callsign": "BAW923",
       "callsign_icao": "BAW923",
@@ -66005,7 +66005,7 @@
     }
   },
   "EWG7ZF": {
-    "time": 1797690041.2439961,
+    "time": 1797942931.5252798,
     "route": {
       "callsign": "EWG7ZF",
       "callsign_icao": "EWG7ZF",
@@ -80959,44 +80959,6 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
-      }
-    }
-  },
-  "UAL109": {
-    "time": 1797338128.2500231,
-    "route": {
-      "callsign": "UAL109",
-      "callsign_icao": "UAL109",
-      "callsign_iata": "UA109",
-      "airline": {
-        "name": "United Airlines",
-        "icao": "UAL",
-        "iata": "UA",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "UNITED"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 135,
-        "iata_code": "EDI",
-        "icao_code": "EGPH",
-        "latitude": 55.95015,
-        "longitude": -3.37229,
-        "municipality": "Edinburgh",
-        "name": "Edinburgh Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 18,
-        "iata_code": "EWR",
-        "icao_code": "KEWR",
-        "latitude": 40.6925,
-        "longitude": -74.1687,
-        "municipality": "New York",
-        "name": "Newark Liberty International Airport"
       }
     }
   },
@@ -231197,6 +231159,82 @@
         "longitude": -71.0052,
         "municipality": "Boston",
         "name": "Logan International Airport"
+      }
+    }
+  },
+  "TAP9543": {
+    "time": 1797942931.5252798,
+    "route": {
+      "callsign": "TAP9543",
+      "callsign_icao": "TAP9543",
+      "callsign_iata": "TP9543",
+      "airline": {
+        "name": "TAP Portugal",
+        "icao": "TAP",
+        "iata": "TP",
+        "country": "Portugal",
+        "country_iso": "PT",
+        "callsign": "AIR PORTUGAL"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 374,
+        "iata_code": "LIS",
+        "icao_code": "LPPT",
+        "latitude": 38.7813,
+        "longitude": -9.13592,
+        "municipality": "Lisbon",
+        "name": "Humberto Delgado Airport (Lisbon Portela Airport)"
+      }
+    }
+  },
+  "RYR30AD": {
+    "time": 1797942931.5252798,
+    "route": {
+      "callsign": "RYR30AD",
+      "callsign_icao": "RYR30AD",
+      "callsign_iata": "FR30AD",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 266,
+        "iata_code": "NCL",
+        "icao_code": "EGNT",
+        "latitude": 55.0375,
+        "longitude": -1.69167,
+        "municipality": "Newcastle",
+        "name": "Newcastle Airport"
       }
     }
   }
