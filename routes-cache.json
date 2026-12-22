@@ -114,7 +114,7 @@
     }
   },
   "BAW5DW": {
-    "time": 1797845737.2859433,
+    "time": 1797933334.176131,
     "route": {
       "callsign": "BAW5DW",
       "callsign_icao": "BAW5DW",
@@ -32150,7 +32150,7 @@
     }
   },
   "EIN156": {
-    "time": 1797846642.5704236,
+    "time": 1797933334.176131,
     "route": {
       "callsign": "EIN156",
       "callsign_icao": "EIN156",
@@ -33480,7 +33480,7 @@
     }
   },
   "BEL2AH": {
-    "time": 1797845459.0796616,
+    "time": 1797933334.176131,
     "route": {
       "callsign": "BEL2AH",
       "callsign_icao": "BEL2AH",
@@ -59531,7 +59531,7 @@
     }
   },
   "IBE07MW": {
-    "time": 1797762040.6101356,
+    "time": 1797933334.176131,
     "route": {
       "callsign": "IBE07MW",
       "callsign_icao": "IBE07MW",
@@ -109590,7 +109590,7 @@
     }
   },
   "RYR31YX": {
-    "time": 1797754853.918593,
+    "time": 1797933334.176131,
     "route": {
       "callsign": "RYR31YX",
       "callsign_icao": "RYR31YX",
@@ -134143,7 +134143,7 @@
     }
   },
   "GCMAH": {
-    "time": 1797604533.8724294,
+    "time": 1797933334.176131,
     "route": {
       "callsign": "GCMAH",
       "callsign_icao": null,
@@ -206863,7 +206863,7 @@
     }
   },
   "ICE54B": {
-    "time": 1797762040.6101356,
+    "time": 1797933334.176131,
     "route": {
       "callsign": "ICE54B",
       "callsign_icao": "ICE54B",
@@ -230886,6 +230886,82 @@
         "longitude": -74.1687,
         "municipality": "New York",
         "name": "Newark Liberty International Airport"
+      }
+    }
+  },
+  "LOT6522": {
+    "time": 1797933334.176131,
+    "route": {
+      "callsign": "LOT6522",
+      "callsign_icao": "LOT6522",
+      "callsign_iata": "LO6522",
+      "airline": {
+        "name": "LOT Polish Airlines",
+        "icao": "LOT",
+        "iata": "LO",
+        "country": "Poland",
+        "country_iso": "PL",
+        "callsign": "POLLOT"
+      },
+      "origin": {
+        "country_iso_name": "DO",
+        "country_name": "Dominican Republic",
+        "elevation": 15,
+        "iata_code": "POP",
+        "icao_code": "MDPP",
+        "latitude": 19.7579,
+        "longitude": -70.57,
+        "municipality": "Puerto Plata",
+        "name": "Gregorio Luperon International Airport"
+      },
+      "destination": {
+        "country_iso_name": "PL",
+        "country_name": "Poland",
+        "elevation": 362,
+        "iata_code": "WAW",
+        "icao_code": "EPWA",
+        "latitude": 52.1657,
+        "longitude": 20.9671,
+        "municipality": "Warsaw",
+        "name": "Warsaw Chopin Airport"
+      }
+    }
+  },
+  "UAL973": {
+    "time": 1797933334.176131,
+    "route": {
+      "callsign": "UAL973",
+      "callsign_icao": "UAL973",
+      "callsign_iata": "UA973",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 184,
+        "iata_code": "BRU",
+        "icao_code": "EBBR",
+        "latitude": 50.9014,
+        "longitude": 4.48444,
+        "municipality": "Brussels",
+        "name": "Brussels Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 672,
+        "iata_code": "ORD",
+        "icao_code": "KORD",
+        "latitude": 41.9786,
+        "longitude": -87.9048,
+        "municipality": "Chicago",
+        "name": "Chicago O'Hare International Airport"
       }
     }
   }
