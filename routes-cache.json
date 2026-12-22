@@ -987,37 +987,6 @@
       }
     }
   },
-  "SSP22": {
-    "time": 1797331841.480616,
-    "route": {
-      "callsign": "SSP22",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 24,
-        "iata_code": null,
-        "icao_code": "EGLD",
-        "latitude": 51.5883,
-        "longitude": -0.51306,
-        "municipality": "Gerrards Cross",
-        "name": "Denham Aerodrome"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 18,
-        "iata_code": null,
-        "icao_code": "EGLW",
-        "latitude": 51.46972,
-        "longitude": -0.17944,
-        "municipality": "London",
-        "name": "London Heliport"
-      }
-    }
-  },
   "AAL108": {
     "time": 1797919264.0553687,
     "route": {
@@ -2114,7 +2083,7 @@
     }
   },
   "UAL930": {
-    "time": 1797850242.8615386,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "UAL930",
       "callsign_icao": "UAL930",
@@ -2449,7 +2418,7 @@
     }
   },
   "BAW433": {
-    "time": 1797849642.6172566,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "BAW433",
       "callsign_icao": "BAW433",
@@ -33252,7 +33221,7 @@
     }
   },
   "EIN1LK": {
-    "time": 1797849942.1645555,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "EIN1LK",
       "callsign_icao": "EIN1LK",
@@ -34962,7 +34931,7 @@
     }
   },
   "FIN7LP": {
-    "time": 1797850242.8615386,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "FIN7LP",
       "callsign_icao": "FIN7LP",
@@ -35798,7 +35767,7 @@
     }
   },
   "ACA858": {
-    "time": 1797848141.410732,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "ACA858",
       "callsign_icao": "ACA858",
@@ -37684,7 +37653,7 @@
     }
   },
   "UAL959": {
-    "time": 1797764132.8421404,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "UAL959",
       "callsign_icao": "UAL959",
@@ -84286,7 +84255,7 @@
     }
   },
   "EZY583Z": {
-    "time": 1797782130.9806232,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "EZY583Z",
       "callsign_icao": "EZY583Z",
@@ -133670,7 +133639,7 @@
     }
   },
   "CFG3NP": {
-    "time": 1797765338.9347227,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "CFG3NP",
       "callsign_icao": "CFG3NP",
@@ -138885,7 +138854,7 @@
     }
   },
   "GBIOB": {
-    "time": 1797596748.6005266,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "GBIOB",
       "callsign_icao": null,
@@ -145682,7 +145651,7 @@
     }
   },
   "GGYTO": {
-    "time": 1797779136.7353837,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "GGYTO",
       "callsign_icao": null,
@@ -178087,7 +178056,7 @@
     }
   },
   "AFR342G": {
-    "time": 1797591042.316676,
+    "time": 1797936653.4818046,
     "route": {
       "callsign": "AFR342G",
       "callsign_icao": "AFR342G",
@@ -231090,6 +231059,44 @@
         "longitude": -80.0405,
         "municipality": "Charleston",
         "name": "Charleston International Airport"
+      }
+    }
+  },
+  "BBC305": {
+    "time": 1797936653.4818046,
+    "route": {
+      "callsign": "BBC305",
+      "callsign_icao": "BBC305",
+      "callsign_iata": "BG305",
+      "airline": {
+        "name": "Biman Bangladesh Airlines",
+        "icao": "BBC",
+        "iata": "BG",
+        "country": "Bangladesh",
+        "country_iso": "BD",
+        "callsign": "BANGLADESH"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 325,
+        "iata_code": "IST",
+        "icao_code": "LTFM",
+        "latitude": 41.2613,
+        "longitude": 28.74195,
+        "municipality": "Arnavutk\u00f6y, Istanbul",
+        "name": "\u0130stanbul Airport"
+      },
+      "destination": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 569,
+        "iata_code": "YYZ",
+        "icao_code": "CYYZ",
+        "latitude": 43.6772,
+        "longitude": -79.6306,
+        "municipality": "Toronto",
+        "name": "Lester B. Pearson International Airport"
       }
     }
   }
