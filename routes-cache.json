@@ -24053,7 +24053,7 @@
     }
   },
   "ACA854": {
-    "time": 1797831055.059578,
+    "time": 1797918340.5950937,
     "route": {
       "callsign": "ACA854",
       "callsign_icao": "ACA854",
@@ -121035,7 +121035,7 @@
     }
   },
   "QTR103": {
-    "time": 1797488436.5179937,
+    "time": 1797918340.5950937,
     "route": {
       "callsign": "QTR103",
       "callsign_icao": "QTR103",
@@ -230468,6 +230468,44 @@
         "longitude": 8.57056,
         "municipality": "Frankfurt am Main",
         "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "CLX87C": {
+    "time": 1797918340.5950937,
+    "route": {
+      "callsign": "CLX87C",
+      "callsign_icao": "CLX87C",
+      "callsign_iata": "CV87C",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1026,
+        "iata_code": "ATL",
+        "icao_code": "KATL",
+        "latitude": 33.6367,
+        "longitude": -84.4281,
+        "municipality": "Atlanta",
+        "name": "Hartsfield Jackson Atlanta International Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
       }
     }
   }
