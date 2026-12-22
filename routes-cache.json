@@ -1215,37 +1215,6 @@
       }
     }
   },
-  "SHT5X": {
-    "time": 1797332129.9084666,
-    "route": {
-      "callsign": "SHT5X",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 15,
-        "iata_code": "BHD",
-        "icao_code": "EGAC",
-        "latitude": 54.6181,
-        "longitude": -5.8725,
-        "municipality": "Belfast",
-        "name": "George Best Belfast City Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 83,
-        "iata_code": "LHR",
-        "icao_code": "EGLL",
-        "latitude": 51.4706,
-        "longitude": -0.46194,
-        "municipality": "London",
-        "name": "London Heathrow Airport"
-      }
-    }
-  },
   "TAP36GS": {
     "time": 1797771941.1155782,
     "route": {
@@ -7337,7 +7306,7 @@
     }
   },
   "IBE07AA": {
-    "time": 1797762040.6101356,
+    "time": 1797936943.3389602,
     "route": {
       "callsign": "IBE07AA",
       "callsign_icao": "IBE07AA",
@@ -20761,7 +20730,7 @@
     }
   },
   "SHT7S": {
-    "time": 1797850533.8513916,
+    "time": 1797936943.3389602,
     "route": {
       "callsign": "SHT7S",
       "callsign_icao": null,
@@ -25421,7 +25390,7 @@
     }
   },
   "BAW7GV": {
-    "time": 1797846932.2038674,
+    "time": 1797936943.3389602,
     "route": {
       "callsign": "BAW7GV",
       "callsign_icao": "BAW7GV",
@@ -33335,7 +33304,7 @@
     }
   },
   "KLC70Y": {
-    "time": 1797850242.8615386,
+    "time": 1797936943.3389602,
     "route": {
       "callsign": "KLC70Y",
       "callsign_icao": "KLC70Y",
@@ -36786,7 +36755,7 @@
     }
   },
   "BAW34N": {
-    "time": 1797850533.8513916,
+    "time": 1797936943.3389602,
     "route": {
       "callsign": "BAW34N",
       "callsign_icao": "BAW34N",
@@ -44127,7 +44096,7 @@
     }
   },
   "RYR28UT": {
-    "time": 1797750637.5731401,
+    "time": 1797936943.3389602,
     "route": {
       "callsign": "RYR28UT",
       "callsign_icao": "RYR28UT",
@@ -60374,7 +60343,7 @@
     }
   },
   "BAW931": {
-    "time": 1797765642.12807,
+    "time": 1797936943.3389602,
     "route": {
       "callsign": "BAW931",
       "callsign_icao": "BAW931",
@@ -158317,37 +158286,6 @@
       }
     }
   },
-  "00000000": {
-    "time": 1797332129.9084666,
-    "route": {
-      "callsign": "00000000",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "HN",
-        "country_name": "Honduras",
-        "elevation": 39,
-        "iata_code": "RTB",
-        "icao_code": "MHRO",
-        "latitude": 16.3168,
-        "longitude": -86.523,
-        "municipality": "Roat\u00e1n",
-        "name": "Juan Manuel G\u00e1lvez International Airport"
-      },
-      "destination": {
-        "country_iso_name": "HN",
-        "country_name": "Honduras",
-        "elevation": 39,
-        "iata_code": "RTB",
-        "icao_code": "MHRO",
-        "latitude": 16.3168,
-        "longitude": -86.523,
-        "municipality": "Roat\u00e1n",
-        "name": "Juan Manuel G\u00e1lvez International Airport"
-      }
-    }
-  },
   "KLM623": {
     "time": 1797332466.8336532,
     "route": {
@@ -231097,6 +231035,44 @@
         "longitude": -79.6306,
         "municipality": "Toronto",
         "name": "Lester B. Pearson International Airport"
+      }
+    }
+  },
+  "AFR068": {
+    "time": 1797936943.3389602,
+    "route": {
+      "callsign": "AFR68",
+      "callsign_icao": "AFR68",
+      "callsign_iata": "AF68",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1135,
+        "iata_code": "PHX",
+        "icao_code": "KPHX",
+        "latitude": 33.4353,
+        "longitude": -112.00591,
+        "municipality": "Phoenix",
+        "name": "Phoenix Sky Harbor International Airport"
       }
     }
   }
