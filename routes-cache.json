@@ -36489,7 +36489,7 @@
     }
   },
   "BAW36": {
-    "time": 1797858638.2645855,
+    "time": 1797946255.3104353,
     "route": {
       "callsign": "BAW36",
       "callsign_icao": "BAW36",
@@ -41937,7 +41937,7 @@
     }
   },
   "VIR165": {
-    "time": 1797859241.5469282,
+    "time": 1797946255.3104353,
     "route": {
       "callsign": "VIR165",
       "callsign_icao": "VIR165",
@@ -66499,7 +66499,7 @@
     }
   },
   "QTR49V": {
-    "time": 1797774650.4205768,
+    "time": 1797946255.3104353,
     "route": {
       "callsign": "QTR49V",
       "callsign_icao": "QTR49V",
@@ -66727,7 +66727,7 @@
     }
   },
   "RYR56UF": {
-    "time": 1797775531.5671542,
+    "time": 1797946255.3104353,
     "route": {
       "callsign": "RYR56UF",
       "callsign_icao": "RYR56UF",
@@ -231387,6 +231387,120 @@
         "longitude": -99.0721,
         "municipality": "Mexico City",
         "name": "Licenciado Benito Juarez International Airport"
+      }
+    }
+  },
+  "NOZ8441": {
+    "time": 1797946255.3104353,
+    "route": {
+      "callsign": "NOZ8441",
+      "callsign_icao": "NOZ8441",
+      "callsign_iata": "8441",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      },
+      "destination": {
+        "country_iso_name": "PL",
+        "country_name": "Poland",
+        "elevation": 489,
+        "iata_code": "GDN",
+        "icao_code": "EPGD",
+        "latitude": 54.3776,
+        "longitude": 18.4662,
+        "municipality": "Gda\u0144sk",
+        "name": "Gda\u0144sk Lech Wa\u0142\u0119sa Airport"
+      }
+    }
+  },
+  "DAL175": {
+    "time": 1797946255.3104353,
+    "route": {
+      "callsign": "DAL175",
+      "callsign_icao": "DAL175",
+      "callsign_iata": "DL175",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 768,
+        "iata_code": "MXP",
+        "icao_code": "LIMC",
+        "latitude": 45.6306,
+        "longitude": 8.72811,
+        "municipality": "Milan",
+        "name": "Malpensa International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1026,
+        "iata_code": "ATL",
+        "icao_code": "KATL",
+        "latitude": 33.6367,
+        "longitude": -84.4281,
+        "municipality": "Atlanta",
+        "name": "Hartsfield Jackson Atlanta International Airport"
+      }
+    }
+  },
+  "AFR86J": {
+    "time": 1797946255.3104353,
+    "route": {
+      "callsign": "AFR86J",
+      "callsign_icao": "AFR86J",
+      "callsign_iata": "AF86J",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 607,
+        "iata_code": "DFW",
+        "icao_code": "KDFW",
+        "latitude": 32.8968,
+        "longitude": -97.038,
+        "municipality": "Dallas-Fort Worth",
+        "name": "Dallas Fort Worth International Airport"
       }
     }
   }
