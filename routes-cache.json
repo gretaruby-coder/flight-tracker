@@ -34520,7 +34520,7 @@
     }
   },
   "BAW2X": {
-    "time": 1797851446.020801,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "BAW2X",
       "callsign_icao": "BAW2X",
@@ -35926,7 +35926,7 @@
     }
   },
   "ITY203": {
-    "time": 1797765932.6586187,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "ITY203",
       "callsign_icao": "ITY203",
@@ -38192,7 +38192,7 @@
     }
   },
   "UAE1": {
-    "time": 1797766532.1384664,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "UAE1",
       "callsign_icao": "UAE1",
@@ -39709,7 +39709,7 @@
     }
   },
   "DAL36": {
-    "time": 1797767731.6989322,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "DAL36",
       "callsign_icao": "DAL36",
@@ -61559,7 +61559,7 @@
     }
   },
   "IBE07FG": {
-    "time": 1797765338.9347227,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "IBE07FG",
       "callsign_icao": "IBE07FG",
@@ -66613,7 +66613,7 @@
     }
   },
   "BAW678": {
-    "time": 1797776241.4183664,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "BAW678",
       "callsign_icao": "BAW678",
@@ -107186,7 +107186,7 @@
     }
   },
   "KLM792": {
-    "time": 1797591340.5067084,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "KLM792",
       "callsign_icao": "KLM792",
@@ -122745,7 +122745,7 @@
     }
   },
   "N302JG": {
-    "time": 1797763541.241115,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "N302JG",
       "callsign_icao": null,
@@ -214991,7 +214991,7 @@
     }
   },
   "RYR35LH": {
-    "time": 1797792338.4986591,
+    "time": 1797938139.2198248,
     "route": {
       "callsign": "RYR35LH",
       "callsign_icao": "RYR35LH",
@@ -231073,6 +231073,75 @@
         "longitude": -74.1687,
         "municipality": "New York",
         "name": "Newark Liberty International Airport"
+      }
+    }
+  },
+  "ELG3D": {
+    "time": 1797938139.2198248,
+    "route": {
+      "callsign": "ELG3D",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1947,
+        "iata_code": "OBF",
+        "icao_code": "EDMO",
+        "latitude": 48.0814,
+        "longitude": 11.2831,
+        "municipality": "We\u00dfling",
+        "name": "Oberpfaffenhofen Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1947,
+        "iata_code": "OBF",
+        "icao_code": "EDMO",
+        "latitude": 48.0814,
+        "longitude": 11.2831,
+        "municipality": "We\u00dfling",
+        "name": "Oberpfaffenhofen Airport"
+      }
+    }
+  },
+  "UAL12": {
+    "time": 1797938139.2198248,
+    "route": {
+      "callsign": "UAL12",
+      "callsign_icao": "UAL12",
+      "callsign_iata": "UA12",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "HNL",
+        "icao_code": "PHNL",
+        "latitude": 21.32062,
+        "longitude": -157.92423,
+        "municipality": "Honolulu",
+        "name": "Daniel K Inouye International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
       }
     }
   }
