@@ -4957,7 +4957,7 @@
     }
   },
   "AAL91": {
-    "time": 1797771941.1155782,
+    "time": 1797944132.014077,
     "route": {
       "callsign": "AAL91",
       "callsign_icao": "AAL91",
@@ -46615,7 +46615,7 @@
     }
   },
   "VIR358": {
-    "time": 1797771663.8729274,
+    "time": 1797944132.014077,
     "route": {
       "callsign": "VIR358",
       "callsign_icao": "VIR358",
@@ -93938,7 +93938,7 @@
     }
   },
   "BAW93DU": {
-    "time": 1797690950.1207094,
+    "time": 1797944132.014077,
     "route": {
       "callsign": "BAW93DU",
       "callsign_icao": "BAW93DU",
@@ -101911,7 +101911,7 @@
     }
   },
   "EZY87PF": {
-    "time": 1797786330.0788043,
+    "time": 1797944132.014077,
     "route": {
       "callsign": "EZY87PF",
       "callsign_icao": "EZY87PF",
@@ -122962,44 +122962,6 @@
         "longitude": -2.71909,
         "municipality": "Bristol",
         "name": "Bristol Airport"
-      }
-    }
-  },
-  "NSZ83AH": {
-    "time": 1797339040.7306561,
-    "route": {
-      "callsign": "NSZ83AH",
-      "callsign_icao": "NSZ83AH",
-      "callsign_iata": "D883AH",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 53,
-        "iata_code": "AGP",
-        "icao_code": "LEMG",
-        "latitude": 36.6749,
-        "longitude": -4.49911,
-        "municipality": "M\u00e1laga",
-        "name": "M\u00e1laga-Costa del Sol Airport"
-      },
-      "destination": {
-        "country_iso_name": "FI",
-        "country_name": "Finland",
-        "elevation": 179,
-        "iata_code": "HEL",
-        "icao_code": "EFHK",
-        "latitude": 60.3172,
-        "longitude": 24.9633,
-        "municipality": "Helsinki",
-        "name": "Helsinki Vantaa Airport"
       }
     }
   },
@@ -231273,6 +231235,158 @@
         "longitude": -84.4281,
         "municipality": "Atlanta",
         "name": "Hartsfield Jackson Atlanta International Airport"
+      }
+    }
+  },
+  "CFG119": {
+    "time": 1797944132.014077,
+    "route": {
+      "callsign": "CFG119",
+      "callsign_icao": "CFG119",
+      "callsign_iata": "DE119",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "MX",
+        "country_name": "Mexico",
+        "elevation": 22,
+        "iata_code": "CUN",
+        "icao_code": "MMUN",
+        "latitude": 21.0365,
+        "longitude": -86.8771,
+        "municipality": "Canc\u00fan",
+        "name": "Canc\u00fan International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "ICE7J": {
+    "time": 1797944132.014077,
+    "route": {
+      "callsign": "ICE7J",
+      "callsign_icao": "ICE7J",
+      "callsign_iata": "FI7J",
+      "airline": {
+        "name": "Icelandair",
+        "icao": "ICE",
+        "iata": "FI",
+        "country": "Iceland",
+        "country_iso": "IS",
+        "callsign": "ICEAIR"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "IS",
+        "country_name": "Iceland",
+        "elevation": 171,
+        "iata_code": "KEF",
+        "icao_code": "BIKF",
+        "latitude": 63.985,
+        "longitude": -22.6056,
+        "municipality": "Reykjav\u00edk",
+        "name": "Keflavik International Airport"
+      }
+    }
+  },
+  "TOM68J": {
+    "time": 1797944132.014077,
+    "route": {
+      "callsign": "TOM68J",
+      "callsign_icao": "TOM68J",
+      "callsign_iata": "BY68J",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 20,
+        "iata_code": "DLM",
+        "icao_code": "LTBS",
+        "latitude": 36.7131,
+        "longitude": 28.7925,
+        "municipality": "Dalaman",
+        "name": "Dalaman International Airport"
+      }
+    }
+  },
+  "PGT1158": {
+    "time": 1797944132.014077,
+    "route": {
+      "callsign": "PGT1158",
+      "callsign_icao": "PGT1158",
+      "callsign_iata": "H91158",
+      "airline": {
+        "name": "Pegasus Airlines",
+        "icao": "PGT",
+        "iata": "H9",
+        "country": "Turkey",
+        "country_iso": "TR",
+        "callsign": "SUNTURK"
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 312,
+        "iata_code": "SAW",
+        "icao_code": "LTFJ",
+        "latitude": 40.8986,
+        "longitude": 29.3092,
+        "municipality": "Pendik, Istanbul",
+        "name": "Istanbul Sabiha G\u00f6k\u00e7en International Airport"
       }
     }
   }
