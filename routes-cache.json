@@ -14581,7 +14581,7 @@
     }
   },
   "BAW557H": {
-    "time": 1797880543.042651,
+    "time": 1797967245.730402,
     "route": {
       "callsign": "BAW557H",
       "callsign_icao": "BAW557H",
@@ -15714,7 +15714,7 @@
     }
   },
   "BAW907": {
-    "time": 1797795949.0268195,
+    "time": 1797967245.730402,
     "route": {
       "callsign": "BAW907",
       "callsign_icao": "BAW907",
@@ -20913,7 +20913,7 @@
     }
   },
   "BAW465M": {
-    "time": 1797880543.042651,
+    "time": 1797967245.730402,
     "route": {
       "callsign": "BAW465M",
       "callsign_icao": "BAW465M",
@@ -48045,7 +48045,7 @@
     }
   },
   "BCS378": {
-    "time": 1797451535.9923701,
+    "time": 1797967245.730402,
     "route": {
       "callsign": "BCS378",
       "callsign_icao": "BCS378",
@@ -74403,7 +74403,7 @@
     }
   },
   "EZY26ZX": {
-    "time": 1797880243.073439,
+    "time": 1797967245.730402,
     "route": {
       "callsign": "EZY26ZX",
       "callsign_icao": "EZY26ZX",
@@ -90974,7 +90974,7 @@
     }
   },
   "CFG2CD": {
-    "time": 1797880543.042651,
+    "time": 1797967245.730402,
     "route": {
       "callsign": "CFG2CD",
       "callsign_icao": "CFG2CD",
@@ -95078,7 +95078,7 @@
     }
   },
   "WUK7MB": {
-    "time": 1797880543.042651,
+    "time": 1797967245.730402,
     "route": {
       "callsign": "WUK7MB",
       "callsign_icao": "WUK7MB",
@@ -102405,7 +102405,7 @@
     }
   },
   "IBE07DW": {
-    "time": 1797875441.714307,
+    "time": 1797967245.730402,
     "route": {
       "callsign": "IBE07DW",
       "callsign_icao": "IBE07DW",
@@ -157810,44 +157810,6 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
-      }
-    }
-  },
-  "NSZ4270": {
-    "time": 1797362140.499674,
-    "route": {
-      "callsign": "NSZ4270",
-      "callsign_icao": "NSZ4270",
-      "callsign_iata": "D84270",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 209,
-        "iata_code": "TFS",
-        "icao_code": "GCTS",
-        "latitude": 28.0445,
-        "longitude": -16.5725,
-        "municipality": "Tenerife",
-        "name": "Tenerife Sur Airport"
-      },
-      "destination": {
-        "country_iso_name": "SE",
-        "country_name": "Sweden",
-        "elevation": 137,
-        "iata_code": "ARN",
-        "icao_code": "ESSA",
-        "latitude": 59.6519,
-        "longitude": 17.9186,
-        "municipality": "Stockholm",
-        "name": "Stockholm-Arlanda Airport"
       }
     }
   },
@@ -231508,6 +231470,82 @@
         "longitude": -85.5444,
         "municipality": "Liberia",
         "name": "Guanacaste Airport"
+      }
+    }
+  },
+  "BAW9273": {
+    "time": 1797967245.730402,
+    "route": {
+      "callsign": "BAW9273",
+      "callsign_icao": "BAW9273",
+      "callsign_iata": "BA9273",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "RYR172": {
+    "time": 1797967245.730402,
+    "route": {
+      "callsign": "RYR172",
+      "callsign_icao": "RYR172",
+      "callsign_iata": "FR172",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 266,
+        "iata_code": "NCL",
+        "icao_code": "EGNT",
+        "latitude": 55.0375,
+        "longitude": -1.69167,
+        "municipality": "Newcastle",
+        "name": "Newcastle Airport"
       }
     }
   }
