@@ -97282,7 +97282,7 @@
     }
   },
   "EZY81DW": {
-    "time": 1797891639.0101926,
+    "time": 1798062046.2684155,
     "route": {
       "callsign": "EZY81DW",
       "callsign_icao": "EZY81DW",
@@ -109604,7 +109604,7 @@
     }
   },
   "EZY79FZ": {
-    "time": 1797933944.7551208,
+    "time": 1798062046.2684155,
     "route": {
       "callsign": "EZY79FZ",
       "callsign_icao": "EZY79FZ",
@@ -149570,7 +149570,7 @@
     }
   },
   "BAW59FT": {
-    "time": 1797801947.591654,
+    "time": 1798062046.2684155,
     "route": {
       "callsign": "BAW59FT",
       "callsign_icao": "BAW59FT",
@@ -232272,6 +232272,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "KAL540": {
+    "time": 1798062046.2684155,
+    "route": {
+      "callsign": "KAL540",
+      "callsign_icao": "KAL540",
+      "callsign_iata": "KE540",
+      "airline": {
+        "name": "Korean Air",
+        "icao": "KAL",
+        "iata": "KE",
+        "country": "South Korea",
+        "country_iso": "KR",
+        "callsign": "KOREANAIR"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      },
+      "destination": {
+        "country_iso_name": "KR",
+        "country_name": "South Korea",
+        "elevation": 23,
+        "iata_code": "ICN",
+        "icao_code": "RKSI",
+        "latitude": 37.4691,
+        "longitude": 126.451,
+        "municipality": "Seoul",
+        "name": "Incheon International Airport"
+      }
+    }
+  },
+  "NOZ91Z": {
+    "time": 1798062046.2684155,
+    "route": {
+      "callsign": "NOZ91Z",
+      "callsign_icao": "NOZ91Z",
+      "callsign_iata": "91Z",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      },
+      "destination": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 250,
+        "iata_code": "AGA",
+        "icao_code": "GMAD",
+        "latitude": 30.32248,
+        "longitude": -9.412,
+        "municipality": "Agadir (Temsia)",
+        "name": "Al Massira Airport"
       }
     }
   }
