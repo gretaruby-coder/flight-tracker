@@ -9199,7 +9199,7 @@
     }
   },
   "EIN7EG": {
-    "time": 1797877534.5505748,
+    "time": 1798049440.300528,
     "route": {
       "callsign": "EIN7EG",
       "callsign_icao": "EIN7EG",
@@ -10491,7 +10491,7 @@
     }
   },
   "BTI6BM": {
-    "time": 1797790839.9771698,
+    "time": 1798049440.300528,
     "route": {
       "callsign": "BTI6BM",
       "callsign_icao": "BTI6BM",
@@ -11472,7 +11472,7 @@
     }
   },
   "SAS1507": {
-    "time": 1797962464.9909606,
+    "time": 1798049440.300528,
     "route": {
       "callsign": "SAS1507",
       "callsign_icao": "SAS1507",
@@ -13555,7 +13555,7 @@
     }
   },
   "OMA101": {
-    "time": 1797962130.8170488,
+    "time": 1798049440.300528,
     "route": {
       "callsign": "OMA101",
       "callsign_icao": "OMA101",
@@ -13631,7 +13631,7 @@
     }
   },
   "BAW61": {
-    "time": 1797876945.2005472,
+    "time": 1798049440.300528,
     "route": {
       "callsign": "BAW61",
       "callsign_icao": "BAW61",
@@ -88770,7 +88770,7 @@
     }
   },
   "EZY97CR": {
-    "time": 1797723637.798422,
+    "time": 1798049440.300528,
     "route": {
       "callsign": "EZY97CR",
       "callsign_icao": "EZY97CR",
@@ -107483,7 +107483,7 @@
     }
   },
   "RYR5TJ": {
-    "time": 1797445250.1224577,
+    "time": 1798049440.300528,
     "route": {
       "callsign": "RYR5TJ",
       "callsign_icao": "RYR5TJ",
@@ -133586,44 +133586,6 @@
       }
     }
   },
-  "SVA106": {
-    "time": 1797444636.813761,
-    "route": {
-      "callsign": "SVA106",
-      "callsign_icao": "SVA106",
-      "callsign_iata": "SV106",
-      "airline": {
-        "name": "Saudi Arabian Airlines",
-        "icao": "SVA",
-        "iata": "SV",
-        "country": "Saudi Arabia",
-        "country_iso": "SA",
-        "callsign": "SAUDIA"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 83,
-        "iata_code": "LHR",
-        "icao_code": "EGLL",
-        "latitude": 51.4706,
-        "longitude": -0.46194,
-        "municipality": "London",
-        "name": "London Heathrow Airport"
-      },
-      "destination": {
-        "country_iso_name": "SA",
-        "country_name": "Saudi Arabia",
-        "elevation": 2049,
-        "iata_code": "RUH",
-        "icao_code": "OERK",
-        "latitude": 24.9576,
-        "longitude": 46.6988,
-        "municipality": "Riyadh",
-        "name": "King Khaled International Airport"
-      }
-    }
-  },
   "EJU15WT": {
     "time": 1797703269.0528798,
     "route": {
@@ -152627,7 +152589,7 @@
     }
   },
   "RYR65ZY": {
-    "time": 1797789332.7470539,
+    "time": 1798049440.300528,
     "route": {
       "callsign": "RYR65ZY",
       "callsign_icao": "RYR65ZY",
@@ -232196,6 +232158,82 @@
         "longitude": -1.74803,
         "municipality": "Birmingham",
         "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "ENT3050": {
+    "time": 1798049440.300528,
+    "route": {
+      "callsign": "ENT3050",
+      "callsign_icao": "ENT3050",
+      "callsign_iata": "3050",
+      "airline": {
+        "name": "DAT Enterprise Limited",
+        "icao": "ENT",
+        "iata": null,
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "DATENT"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "EFW12LS": {
+    "time": 1798049440.300528,
+    "route": {
+      "callsign": "EFW12LS",
+      "callsign_icao": "EFW12LS",
+      "callsign_iata": "A012LS",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "MT",
+        "country_name": "Malta",
+        "elevation": 300,
+        "iata_code": "MLA",
+        "icao_code": "LMML",
+        "latitude": 35.8575,
+        "longitude": 14.4775,
+        "municipality": "Valletta",
+        "name": "Malta International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
