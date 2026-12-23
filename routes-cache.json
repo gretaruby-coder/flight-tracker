@@ -20540,7 +20540,7 @@
     }
   },
   "THA917": {
-    "time": 1797976237.6950073,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "THA917",
       "callsign_icao": "THA917",
@@ -21255,7 +21255,7 @@
     }
   },
   "AVA121": {
-    "time": 1797976860.1315694,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "AVA121",
       "callsign_icao": "AVA121",
@@ -21369,7 +21369,7 @@
     }
   },
   "EIN725": {
-    "time": 1797891932.5010715,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "EIN725",
       "callsign_icao": "EIN725",
@@ -75764,7 +75764,7 @@
     }
   },
   "WZZ38CT": {
-    "time": 1797890134.2470837,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "WZZ38CT",
       "callsign_icao": "WZZ38CT",
@@ -76372,7 +76372,7 @@
     }
   },
   "EZY92WP": {
-    "time": 1797975351.981637,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "EZY92WP",
       "callsign_icao": "EZY92WP",
@@ -76410,7 +76410,7 @@
     }
   },
   "BAW637": {
-    "time": 1797892258.607142,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "BAW637",
       "callsign_icao": "BAW637",
@@ -76904,7 +76904,7 @@
     }
   },
   "EZY83LM": {
-    "time": 1797976530.9610744,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "EZY83LM",
       "callsign_icao": "EZY83LM",
@@ -80279,7 +80279,7 @@
     }
   },
   "EZY63HL": {
-    "time": 1797807044.7708387,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "EZY63HL",
       "callsign_icao": "EZY63HL",
@@ -83426,7 +83426,7 @@
     }
   },
   "RYR266H": {
-    "time": 1797899460.7618632,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "RYR266H",
       "callsign_icao": "RYR266H",
@@ -86566,7 +86566,7 @@
     }
   },
   "EZY37WQ": {
-    "time": 1797889549.384655,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "EZY37WQ",
       "callsign_icao": "EZY37WQ",
@@ -145013,7 +145013,7 @@
     }
   },
   "EZY19JF": {
-    "time": 1797723049.9430265,
+    "time": 1798063264.5508482,
     "route": {
       "callsign": "EZY19JF",
       "callsign_icao": "EZY19JF",
@@ -232424,6 +232424,82 @@
         "longitude": 9.98823,
         "municipality": "Hamburg",
         "name": "Hamburg Helmut Schmidt Airport"
+      }
+    }
+  },
+  "ETH501": {
+    "time": 1798063264.5508482,
+    "route": {
+      "callsign": "ETH501",
+      "callsign_icao": "ETH501",
+      "callsign_iata": "ET501",
+      "airline": {
+        "name": "Ethiopian Airlines",
+        "icao": "ETH",
+        "iata": "ET",
+        "country": "Ethiopia",
+        "country_iso": "ET",
+        "callsign": "ETHIOPIAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 312,
+        "iata_code": "IAD",
+        "icao_code": "KIAD",
+        "latitude": 38.9445,
+        "longitude": -77.4558,
+        "municipality": "Washington",
+        "name": "Washington Dulles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ET",
+        "country_name": "Ethiopia",
+        "elevation": 7630,
+        "iata_code": "ADD",
+        "icao_code": "HAAB",
+        "latitude": 8.97789,
+        "longitude": 38.7993,
+        "municipality": "Addis Ababa",
+        "name": "Addis Ababa Bole International Airport"
+      }
+    }
+  },
+  "LHX948": {
+    "time": 1798063264.5508482,
+    "route": {
+      "callsign": "LHX948",
+      "callsign_icao": "LHX948",
+      "callsign_iata": "VL948",
+      "airline": {
+        "name": "City Airlines",
+        "icao": "LHX",
+        "iata": "VL",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
