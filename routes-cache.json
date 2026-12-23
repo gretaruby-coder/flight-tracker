@@ -42621,7 +42621,7 @@
     }
   },
   "SAS4698": {
-    "time": 1797879666.154513,
+    "time": 1798052144.2855353,
     "route": {
       "callsign": "SAS4698",
       "callsign_icao": "SAS4698",
@@ -47779,7 +47779,7 @@
     }
   },
   "BAW7AZ": {
-    "time": 1797535856.0563362,
+    "time": 1798052144.2855353,
     "route": {
       "callsign": "BAW7AZ",
       "callsign_icao": "BAW7AZ",
@@ -70869,7 +70869,7 @@
     }
   },
   "BAW597": {
-    "time": 1797879039.0672662,
+    "time": 1798052144.2855353,
     "route": {
       "callsign": "BAW597",
       "callsign_icao": "BAW597",
@@ -103545,7 +103545,7 @@
     }
   },
   "RYR712Z": {
-    "time": 1797796862.7795067,
+    "time": 1798052144.2855353,
     "route": {
       "callsign": "RYR712Z",
       "callsign_icao": "RYR712Z",
@@ -157251,44 +157251,6 @@
         "longitude": 4.48444,
         "municipality": "Brussels",
         "name": "Brussels Airport"
-      }
-    }
-  },
-  "EJU36HU": {
-    "time": 1797447042.1253872,
-    "route": {
-      "callsign": "EJU36HU",
-      "callsign_icao": "EJU36HU",
-      "callsign_iata": "EC36HU",
-      "airline": {
-        "name": "easyJet Europe",
-        "icao": "EJU",
-        "iata": "EC",
-        "country": "Austria",
-        "country_iso": "AT",
-        "callsign": "Alpine"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 348,
-        "iata_code": "STN",
-        "icao_code": "EGSS",
-        "latitude": 51.885,
-        "longitude": 0.235,
-        "municipality": "London",
-        "name": "London Stansted Airport"
       }
     }
   },
@@ -221611,7 +221573,7 @@
     }
   },
   "ELG3D": {
-    "time": 1797938139.2198248,
+    "time": 1798052144.2855353,
     "route": {
       "callsign": "ELG3D",
       "callsign_icao": null,
@@ -232234,6 +232196,82 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "TOM1EW": {
+    "time": 1798052144.2855353,
+    "route": {
+      "callsign": "TOM1EW",
+      "callsign_icao": "TOM1EW",
+      "callsign_iata": "BY1EW",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 177,
+        "iata_code": "AYT",
+        "icao_code": "LTAI",
+        "latitude": 36.8987,
+        "longitude": 30.8005,
+        "municipality": "Antalya",
+        "name": "Antalya International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 26,
+        "iata_code": "GLA",
+        "icao_code": "EGPF",
+        "latitude": 55.8719,
+        "longitude": -4.43306,
+        "municipality": "Paisley, Renfrewshire",
+        "name": "Glasgow International Airport"
+      }
+    }
+  },
+  "EZS9070": {
+    "time": 1798052144.2855353,
+    "route": {
+      "callsign": "EZS9070",
+      "callsign_icao": "EZS9070",
+      "callsign_iata": "DS9070",
+      "airline": {
+        "name": "Easyjet Switzerland",
+        "icao": "EZS",
+        "iata": "DS",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 177,
+        "iata_code": "AYT",
+        "icao_code": "LTAI",
+        "latitude": 36.8987,
+        "longitude": 30.8005,
+        "municipality": "Antalya",
+        "name": "Antalya International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 885,
+        "iata_code": "BSL",
+        "icao_code": "LFSB",
+        "latitude": 47.59,
+        "longitude": 7.52917,
+        "municipality": "B\u00e2le/Mulhouse",
+        "name": "EuroAirport Basel-Mulhouse-Freiburg Airport"
       }
     }
   }
