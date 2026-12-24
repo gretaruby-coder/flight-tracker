@@ -12225,7 +12225,7 @@
     }
   },
   "BAW808": {
-    "time": 1797932440.9564931,
+    "time": 1798100441.7216046,
     "route": {
       "callsign": "BAW808",
       "callsign_icao": "BAW808",
@@ -28454,7 +28454,7 @@
     }
   },
   "UAL123": {
-    "time": 1798014038.111375,
+    "time": 1798100441.7216046,
     "route": {
       "callsign": "UAL123",
       "callsign_icao": "UAL123",
@@ -44639,7 +44639,7 @@
     }
   },
   "BAW340E": {
-    "time": 1797930067.3774729,
+    "time": 1798100441.7216046,
     "route": {
       "callsign": "BAW340E",
       "callsign_icao": "BAW340E",
@@ -88086,7 +88086,7 @@
     }
   },
   "WMT8AL": {
-    "time": 1797927653.0206382,
+    "time": 1798100441.7216046,
     "route": {
       "callsign": "WMT8AL",
       "callsign_icao": "WMT8AL",
@@ -106046,7 +106046,7 @@
     }
   },
   "CHG562": {
-    "time": 1797733852.2058434,
+    "time": 1798100441.7216046,
     "route": {
       "callsign": "CHG562",
       "callsign_icao": "CHG562",
@@ -108692,7 +108692,7 @@
     }
   },
   "RYR753Y": {
-    "time": 1797847839.9231286,
+    "time": 1798100441.7216046,
     "route": {
       "callsign": "RYR753Y",
       "callsign_icao": "RYR753Y",
@@ -133966,44 +133966,6 @@
       }
     }
   },
-  "VIR229": {
-    "time": 1797495637.2330964,
-    "route": {
-      "callsign": "VIR229",
-      "callsign_icao": "VIR229",
-      "callsign_iata": "VS229",
-      "airline": {
-        "name": "Virgin Atlantic Airways",
-        "icao": "VIR",
-        "iata": "VS",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "VIRGIN"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 83,
-        "iata_code": "LHR",
-        "icao_code": "EGLL",
-        "latitude": 51.4706,
-        "longitude": -0.46194,
-        "municipality": "London",
-        "name": "London Heathrow Airport"
-      },
-      "destination": {
-        "country_iso_name": "BB",
-        "country_name": "Barbados",
-        "elevation": 169,
-        "iata_code": "BGI",
-        "icao_code": "TBPB",
-        "latitude": 13.0746,
-        "longitude": -59.4925,
-        "municipality": "Bridgetown",
-        "name": "Grantley Adams International Airport"
-      }
-    }
-  },
   "CFG163": {
     "time": 1797754542.2783933,
     "route": {
@@ -136571,7 +136533,7 @@
     }
   },
   "BAW630": {
-    "time": 1797929437.4996333,
+    "time": 1798100441.7216046,
     "route": {
       "callsign": "BAW630",
       "callsign_icao": "BAW630",
@@ -233015,6 +232977,82 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "GTI8865": {
+    "time": 1798100441.7216046,
+    "route": {
+      "callsign": "GTI8865",
+      "callsign_icao": "GTI8865",
+      "callsign_iata": "5Y8865",
+      "airline": {
+        "name": "Atlas Air",
+        "icao": "GTI",
+        "iata": "5Y",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "GIANT"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 146,
+        "iata_code": "BWI",
+        "icao_code": "KBWI",
+        "latitude": 39.1754,
+        "longitude": -76.6683,
+        "municipality": "Baltimore",
+        "name": "Baltimore/Washington International Thurgood Marshall Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 97,
+        "iata_code": "IAH",
+        "icao_code": "KIAH",
+        "latitude": 29.9844,
+        "longitude": -95.3414,
+        "municipality": "Houston",
+        "name": "George Bush Intercontinental Houston Airport"
+      }
+    }
+  },
+  "AFR4083": {
+    "time": 1798100441.7216046,
+    "route": {
+      "callsign": "AFR4083",
+      "callsign_icao": "AFR4083",
+      "callsign_iata": "AF4083",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
