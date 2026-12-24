@@ -138649,37 +138649,6 @@
       }
     }
   },
-  "VJT836": {
-    "time": 1797466543.51965,
-    "route": {
-      "callsign": "VJT836",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 526,
-        "iata_code": "LTN",
-        "icao_code": "EGGW",
-        "latitude": 51.8747,
-        "longitude": -0.36833,
-        "municipality": "London",
-        "name": "London Luton Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 748,
-        "iata_code": "CLT",
-        "icao_code": "KCLT",
-        "latitude": 35.214,
-        "longitude": -80.9431,
-        "municipality": "Charlotte",
-        "name": "Charlotte Douglas International Airport"
-      }
-    }
-  },
   "RYR726A": {
     "time": 1797970241.2729032,
     "route": {
@@ -157696,37 +157665,6 @@
         "longitude": -16.6522,
         "municipality": "Banjul",
         "name": "Banjul International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      }
-    }
-  },
-  "EXS6570": {
-    "time": 1797466543.51965,
-    "route": {
-      "callsign": "EXS6570",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "AL",
-        "country_name": "Albania",
-        "elevation": 126,
-        "iata_code": "TIA",
-        "icao_code": "LATI",
-        "latitude": 41.4147,
-        "longitude": 19.7206,
-        "municipality": "Tirana",
-        "name": "Tirana International Airport Mother Teresa"
       },
       "destination": {
         "country_iso_name": "GB",
@@ -232887,6 +232825,44 @@
         "longitude": 0.0325,
         "municipality": "London",
         "name": "London Biggin Hill Airport"
+      }
+    }
+  },
+  "RYR1525": {
+    "time": 1798071639.044573,
+    "route": {
+      "callsign": "RYR1525",
+      "callsign_icao": "RYR1525",
+      "callsign_iata": "FR1525",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 46,
+        "iata_code": "ACE",
+        "icao_code": "GCRR",
+        "latitude": 28.9455,
+        "longitude": -13.6052,
+        "municipality": "Lanzarote Island",
+        "name": "C\u00e9sar Manrique-Lanzarote Airport"
+      },
+      "destination": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 46,
+        "iata_code": "SNN",
+        "icao_code": "EINN",
+        "latitude": 52.702,
+        "longitude": -8.92482,
+        "municipality": "Shannon",
+        "name": "Shannon Airport"
       }
     }
   }
