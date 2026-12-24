@@ -10377,7 +10377,7 @@
     }
   },
   "TAP1361": {
-    "time": 1797787532.8532977,
+    "time": 1798131333.8750029,
     "route": {
       "callsign": "TAP1361",
       "callsign_icao": "TAP1361",
@@ -51838,7 +51838,7 @@
     }
   },
   "BAW2044": {
-    "time": 1797957056.1296651,
+    "time": 1798131333.8750029,
     "route": {
       "callsign": "BAW2044",
       "callsign_icao": "BAW2044",
@@ -70002,7 +70002,7 @@
     }
   },
   "EZY65LB": {
-    "time": 1798044931.3223548,
+    "time": 1798131333.8750029,
     "route": {
       "callsign": "EZY65LB",
       "callsign_icao": "EZY65LB",
@@ -157973,37 +157973,6 @@
       }
     }
   },
-  "VSB06": {
-    "time": 1797526531.015452,
-    "route": {
-      "callsign": "VSB06",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 38,
-        "iata_code": "BOH",
-        "icao_code": "EGHH",
-        "latitude": 50.78,
-        "longitude": -1.8425,
-        "municipality": "Bournemouth",
-        "name": "Bournemouth Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 38,
-        "iata_code": "BOH",
-        "icao_code": "EGHH",
-        "latitude": 50.78,
-        "longitude": -1.8425,
-        "municipality": "Bournemouth",
-        "name": "Bournemouth Airport"
-      }
-    }
-  },
   "CLX74T": {
     "time": 1798124733.3739846,
     "route": {
@@ -233372,6 +233341,44 @@
         "longitude": -9.412,
         "municipality": "Agadir (Temsia)",
         "name": "Al Massira Airport"
+      }
+    }
+  },
+  "NSZ2CP": {
+    "time": 1798131333.8750029,
+    "route": {
+      "callsign": "NSZ2CP",
+      "callsign_icao": "NSZ2CP",
+      "callsign_iata": "D82CP",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
       }
     }
   }
