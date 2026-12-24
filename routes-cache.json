@@ -4653,7 +4653,7 @@
     }
   },
   "EIN164": {
-    "time": 1798030884.5155642,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "EIN164",
       "callsign_icao": "EIN164",
@@ -44912,7 +44912,7 @@
     }
   },
   "BAW758": {
-    "time": 1798029953.400505,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "BAW758",
       "callsign_icao": "BAW758",
@@ -47033,7 +47033,7 @@
     }
   },
   "BAW59Z": {
-    "time": 1797945949.3894556,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "BAW59Z",
       "callsign_icao": "BAW59Z",
@@ -64036,7 +64036,7 @@
     }
   },
   "BAW97ED": {
-    "time": 1798030884.5155642,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "BAW97ED",
       "callsign_icao": "BAW97ED",
@@ -65518,7 +65518,7 @@
     }
   },
   "EZY13EN": {
-    "time": 1798017039.273949,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "EZY13EN",
       "callsign_icao": "EZY13EN",
@@ -89233,7 +89233,7 @@
     }
   },
   "EZY904Y": {
-    "time": 1797949853.9829578,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "EZY904Y",
       "callsign_icao": "EZY904Y",
@@ -108212,7 +108212,7 @@
     }
   },
   "EZY45JV": {
-    "time": 1797978654.0351586,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "EZY45JV",
       "callsign_icao": "EZY45JV",
@@ -118486,7 +118486,7 @@
     }
   },
   "EXS94NU": {
-    "time": 1797860744.7066844,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "EXS94NU",
       "callsign_icao": "EXS94NU",
@@ -133995,7 +133995,7 @@
     }
   },
   "QTR24X": {
-    "time": 1798030884.5155642,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "QTR24X",
       "callsign_icao": "QTR24X",
@@ -140958,7 +140958,7 @@
     }
   },
   "EFW98Q": {
-    "time": 1797948331.739526,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "EFW98Q",
       "callsign_icao": "EFW98Q",
@@ -150137,7 +150137,7 @@
     }
   },
   "RYR92EW": {
-    "time": 1797943839.894698,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "RYR92EW",
       "callsign_icao": "RYR92EW",
@@ -152951,37 +152951,6 @@
         "longitude": -0.51306,
         "municipality": "Gerrards Cross",
         "name": "Denham Aerodrome"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 24,
-        "iata_code": null,
-        "icao_code": "EGLD",
-        "latitude": 51.5883,
-        "longitude": -0.51306,
-        "municipality": "Gerrards Cross",
-        "name": "Denham Aerodrome"
-      }
-    }
-  },
-  "SXN21": {
-    "time": 1797512730.6457238,
-    "route": {
-      "callsign": "SXN21",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 18,
-        "iata_code": null,
-        "icao_code": "EGLW",
-        "latitude": 51.46972,
-        "longitude": -0.17944,
-        "municipality": "London",
-        "name": "London Heliport"
       },
       "destination": {
         "country_iso_name": "GB",
@@ -197958,7 +197927,7 @@
     }
   },
   "EZY63UC": {
-    "time": 1797866734.6574779,
+    "time": 1798117544.475521,
     "route": {
       "callsign": "EZY63UC",
       "callsign_icao": "EZY63UC",
@@ -233513,6 +233482,44 @@
         "longitude": -80.2329,
         "municipality": "Pittsburgh",
         "name": "Pittsburgh International Airport"
+      }
+    }
+  },
+  "AFR025": {
+    "time": 1798117544.475521,
+    "route": {
+      "callsign": "AFR25",
+      "callsign_icao": "AFR25",
+      "callsign_iata": "AF25",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
