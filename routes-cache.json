@@ -4463,7 +4463,7 @@
     }
   },
   "DAH2056": {
-    "time": 1798035644.731535,
+    "time": 1798213237.2683687,
     "route": {
       "callsign": "DAH2056",
       "callsign_icao": "DAH2056",
@@ -9313,7 +9313,7 @@
     }
   },
   "BAW137": {
-    "time": 1798040438.9129477,
+    "time": 1798213237.2683687,
     "route": {
       "callsign": "BAW137",
       "callsign_icao": "BAW137",
@@ -160491,44 +160491,6 @@
       }
     }
   },
-  "EXS47MH": {
-    "time": 1797608137.0872908,
-    "route": {
-      "callsign": "EXS47MH",
-      "callsign_icao": "EXS47MH",
-      "callsign_iata": "LS47MH",
-      "airline": {
-        "name": "Jet2.com",
-        "icao": "EXS",
-        "iata": "LS",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "CHANNEX"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 327,
-        "iata_code": "BHX",
-        "icao_code": "EGBB",
-        "latitude": 52.4539,
-        "longitude": -1.74803,
-        "municipality": "Birmingham",
-        "name": "Birmingham International Airport"
-      },
-      "destination": {
-        "country_iso_name": "AT",
-        "country_name": "Austria",
-        "elevation": 600,
-        "iata_code": "VIE",
-        "icao_code": "LOWW",
-        "latitude": 48.1103,
-        "longitude": 16.5697,
-        "municipality": "Vienna",
-        "name": "Vienna International Airport"
-      }
-    }
-  },
   "EFW56P": {
     "time": 1797609045.6008165,
     "route": {
@@ -231401,6 +231363,44 @@
         "longitude": -6.27007,
         "municipality": "Dublin",
         "name": "Dublin Airport"
+      }
+    }
+  },
+  "DLH459": {
+    "time": 1798213237.2683687,
+    "route": {
+      "callsign": "DLH459",
+      "callsign_icao": "DLH459",
+      "callsign_iata": "LH459",
+      "airline": {
+        "name": "Lufthansa",
+        "icao": "DLH",
+        "iata": "LH",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "LUFTHANSA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "SFO",
+        "icao_code": "KSFO",
+        "latitude": 37.619,
+        "longitude": -122.375,
+        "municipality": "San Francisco",
+        "name": "San Francisco International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1487,
+        "iata_code": "MUC",
+        "icao_code": "EDDM",
+        "latitude": 48.3538,
+        "longitude": 11.7861,
+        "municipality": "Munich",
+        "name": "Munich Airport"
       }
     }
   }
