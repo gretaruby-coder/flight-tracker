@@ -30240,7 +30240,7 @@
     }
   },
   "KLM66A": {
-    "time": 1798016731.674956,
+    "time": 1798193740.135994,
     "route": {
       "callsign": "KLM66A",
       "callsign_icao": "KLM66A",
@@ -33577,7 +33577,7 @@
     }
   },
   "KLM35B": {
-    "time": 1798107050.1100256,
+    "time": 1798193740.135994,
     "route": {
       "callsign": "KLM35B",
       "callsign_icao": "KLM35B",
@@ -60274,7 +60274,7 @@
     }
   },
   "LHX5LK": {
-    "time": 1798023933.647448,
+    "time": 1798193740.135994,
     "route": {
       "callsign": "LHX5LK",
       "callsign_icao": "LHX5LK",
@@ -231939,6 +231939,44 @@
         "longitude": -84.4281,
         "municipality": "Atlanta",
         "name": "Hartsfield Jackson Atlanta International Airport"
+      }
+    }
+  },
+  "TOM052": {
+    "time": 1798193740.135994,
+    "route": {
+      "callsign": "TOM52",
+      "callsign_icao": "TOM52",
+      "callsign_iata": "BY52",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "JM",
+        "country_name": "Jamaica",
+        "elevation": 4,
+        "iata_code": "MBJ",
+        "icao_code": "MKJS",
+        "latitude": 18.5037,
+        "longitude": -77.9134,
+        "municipality": "Montego Bay",
+        "name": "Sangster International Airport"
       }
     }
   }
