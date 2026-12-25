@@ -1368,7 +1368,7 @@
     }
   },
   "ACA860": {
-    "time": 1798032040.1972673,
+    "time": 1798200344.5133255,
     "route": {
       "callsign": "ACA860",
       "callsign_icao": "ACA860",
@@ -1482,7 +1482,7 @@
     }
   },
   "TAP52TP": {
-    "time": 1798113934.0517035,
+    "time": 1798200344.5133255,
     "route": {
       "callsign": "TAP52TP",
       "callsign_icao": "TAP52TP",
@@ -1520,7 +1520,7 @@
     }
   },
   "BAW118": {
-    "time": 1798029953.400505,
+    "time": 1798200344.5133255,
     "route": {
       "callsign": "BAW118",
       "callsign_icao": "BAW118",
@@ -30772,7 +30772,7 @@
     }
   },
   "BAW891": {
-    "time": 1797851146.8793366,
+    "time": 1798200344.5133255,
     "route": {
       "callsign": "BAW891",
       "callsign_icao": "BAW891",
@@ -37287,7 +37287,7 @@
     }
   },
   "KLM46P": {
-    "time": 1798113934.0517035,
+    "time": 1798200344.5133255,
     "route": {
       "callsign": "KLM46P",
       "callsign_icao": "KLM46P",
@@ -61756,7 +61756,7 @@
     }
   },
   "QTR85M": {
-    "time": 1798113668.1099937,
+    "time": 1798200344.5133255,
     "route": {
       "callsign": "QTR85M",
       "callsign_icao": "QTR85M",
@@ -79826,44 +79826,6 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
-      }
-    }
-  },
-  "CFE93PN": {
-    "time": 1797595543.4977183,
-    "route": {
-      "callsign": "CFE93PN",
-      "callsign_icao": "CFE93PN",
-      "callsign_iata": "CJ93PN",
-      "airline": {
-        "name": "BA CityFlyer",
-        "icao": "CFE",
-        "iata": "CJ",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "FLYER"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 19,
-        "iata_code": "LCY",
-        "icao_code": "EGLC",
-        "latitude": 51.5053,
-        "longitude": 0.05528,
-        "municipality": "London",
-        "name": "London City Airport"
       }
     }
   },
@@ -231556,6 +231518,44 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
+      }
+    }
+  },
+  "LCO1505": {
+    "time": 1798200344.5133255,
+    "route": {
+      "callsign": "LCO1505",
+      "callsign_icao": "LCO1505",
+      "callsign_iata": "UC1505",
+      "airline": {
+        "name": "LAN Cargo",
+        "icao": "LCO",
+        "iata": "UC",
+        "country": "Chile",
+        "country_iso": "CL",
+        "callsign": "LAN CARGO"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
       }
     }
   }
