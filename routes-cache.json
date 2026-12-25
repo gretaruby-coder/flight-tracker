@@ -2463,7 +2463,7 @@
     }
   },
   "BAW6B": {
-    "time": 1798039854.374537,
+    "time": 1798207544.692206,
     "route": {
       "callsign": "BAW6B",
       "callsign_icao": "BAW6B",
@@ -3665,7 +3665,7 @@
     }
   },
   "SAS52C": {
-    "time": 1798120867.9022205,
+    "time": 1798207544.692206,
     "route": {
       "callsign": "SAS52C",
       "callsign_icao": "SAS52C",
@@ -64264,7 +64264,7 @@
     }
   },
   "BAW596": {
-    "time": 1798035041.7051008,
+    "time": 1798207544.692206,
     "route": {
       "callsign": "BAW596",
       "callsign_icao": "BAW596",
@@ -88967,7 +88967,7 @@
     }
   },
   "MAC101": {
-    "time": 1798017340.430929,
+    "time": 1798207544.692206,
     "route": {
       "callsign": "MAC101",
       "callsign_icao": "MAC101",
@@ -110081,37 +110081,6 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
-      }
-    }
-  },
-  "VJT495": {
-    "time": 1797602474.786406,
-    "route": {
-      "callsign": "VJT495",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "IL",
-        "country_name": "Israel",
-        "elevation": 135,
-        "iata_code": "TLV",
-        "icao_code": "LLBG",
-        "latitude": 32.0114,
-        "longitude": 34.8867,
-        "municipality": "Tel Aviv",
-        "name": "Ben Gurion International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 526,
-        "iata_code": "LTN",
-        "icao_code": "EGGW",
-        "latitude": 51.8747,
-        "longitude": -0.36833,
-        "municipality": "London",
-        "name": "London Luton Airport"
       }
     }
   },
@@ -231318,6 +231287,44 @@
         "longitude": 44.3959,
         "municipality": "Yerevan",
         "name": "Zvartnots International Airport"
+      }
+    }
+  },
+  "AFR066": {
+    "time": 1798207544.692206,
+    "route": {
+      "callsign": "AFR66",
+      "callsign_icao": "AFR66",
+      "callsign_iata": "AF66",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
       }
     }
   }
