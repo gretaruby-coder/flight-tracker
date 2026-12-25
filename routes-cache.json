@@ -8294,7 +8294,7 @@
     }
   },
   "BEL6RA": {
-    "time": 1798045269.9427638,
+    "time": 1798216530.8006535,
     "route": {
       "callsign": "BEL6RA",
       "callsign_icao": "BEL6RA",
@@ -9655,7 +9655,7 @@
     }
   },
   "BAW717": {
-    "time": 1798045269.9427638,
+    "time": 1798216530.8006535,
     "route": {
       "callsign": "BAW717",
       "callsign_icao": "BAW717",
@@ -9731,7 +9731,7 @@
     }
   },
   "ITY207": {
-    "time": 1798049133.6962752,
+    "time": 1798216530.8006535,
     "route": {
       "callsign": "ITY207",
       "callsign_icao": "ITY207",
@@ -12719,7 +12719,7 @@
     }
   },
   "NOZ1308": {
-    "time": 1798044931.3223548,
+    "time": 1798216530.8006535,
     "route": {
       "callsign": "NOZ1308",
       "callsign_icao": "NOZ1308",
@@ -160529,37 +160529,6 @@
       }
     }
   },
-  "NJE5BF": {
-    "time": 1797611460.3345995,
-    "route": {
-      "callsign": "NJE5BF",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "AT",
-        "country_name": "Austria",
-        "elevation": 1411,
-        "iata_code": "SZG",
-        "icao_code": "LOWS",
-        "latitude": 47.7933,
-        "longitude": 13.0043,
-        "municipality": "Salzburg",
-        "name": "Salzburg Airport"
-      },
-      "destination": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 885,
-        "iata_code": "BSL",
-        "icao_code": "LFSB",
-        "latitude": 47.59,
-        "longitude": 7.52917,
-        "municipality": "B\u00e2le/Mulhouse",
-        "name": "EuroAirport Basel-Mulhouse-Freiburg Airport"
-      }
-    }
-  },
   "AFR052": {
     "time": 1797784530.1518662,
     "route": {
@@ -231180,6 +231149,44 @@
         "longitude": -86.8771,
         "municipality": "Canc\u00fan",
         "name": "Canc\u00fan International Airport"
+      }
+    }
+  },
+  "NSZ6LB": {
+    "time": 1798216530.8006535,
+    "route": {
+      "callsign": "NSZ6LB",
+      "callsign_icao": "NSZ6LB",
+      "callsign_iata": "D86LB",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 140,
+        "iata_code": "NYO",
+        "icao_code": "ESKN",
+        "latitude": 58.7886,
+        "longitude": 16.9122,
+        "municipality": "Stockholm",
+        "name": "Stockholm Skavsta Airport"
       }
     }
   }
