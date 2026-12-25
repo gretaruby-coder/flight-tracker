@@ -25504,7 +25504,7 @@
     }
   },
   "BAW346": {
-    "time": 1798122934.57456,
+    "time": 1798210242.9188385,
     "route": {
       "callsign": "BAW346",
       "callsign_icao": "BAW346",
@@ -67000,7 +67000,7 @@
     }
   },
   "QTR4E": {
-    "time": 1798037438.364206,
+    "time": 1798210242.9188385,
     "route": {
       "callsign": "QTR4E",
       "callsign_icao": "QTR4E",
@@ -80697,7 +80697,7 @@
     }
   },
   "VIR301": {
-    "time": 1798040739.7551565,
+    "time": 1798210242.9188385,
     "route": {
       "callsign": "VIR301",
       "callsign_icao": "VIR301",
@@ -231477,6 +231477,44 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "CLX96Z": {
+    "time": 1798210242.9188385,
+    "route": {
+      "callsign": "CLX96Z",
+      "callsign_icao": "CLX96Z",
+      "callsign_iata": "CV96Z",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 97,
+        "iata_code": "IAH",
+        "icao_code": "KIAH",
+        "latitude": 29.9844,
+        "longitude": -95.3414,
+        "municipality": "Houston",
+        "name": "George Bush Intercontinental Houston Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
       }
     }
   }
