@@ -35325,7 +35325,7 @@
     }
   },
   "SAS804": {
-    "time": 1798023347.4254155,
+    "time": 1798195240.7207692,
     "route": {
       "callsign": "SAS804",
       "callsign_icao": "SAS804",
@@ -49907,7 +49907,7 @@
     }
   },
   "BAW26AV": {
-    "time": 1797850533.8513916,
+    "time": 1798195240.7207692,
     "route": {
       "callsign": "BAW26AV",
       "callsign_icao": "BAW26AV",
@@ -152340,44 +152340,6 @@
       }
     }
   },
-  "TSC111": {
-    "time": 1797590133.7658482,
-    "route": {
-      "callsign": "TSC111",
-      "callsign_icao": "TSC111",
-      "callsign_iata": "TS111",
-      "airline": {
-        "name": "Air Transat",
-        "icao": "TSC",
-        "iata": "TS",
-        "country": "Canada",
-        "country_iso": "CA",
-        "callsign": "TRANSAT"
-      },
-      "origin": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 392,
-        "iata_code": "CDG",
-        "icao_code": "LFPG",
-        "latitude": 49.0128,
-        "longitude": 2.55,
-        "municipality": "Paris",
-        "name": "Charles de Gaulle International Airport"
-      },
-      "destination": {
-        "country_iso_name": "CA",
-        "country_name": "Canada",
-        "elevation": 118,
-        "iata_code": "YUL",
-        "icao_code": "CYUL",
-        "latitude": 45.4706,
-        "longitude": -73.7408,
-        "municipality": "Montr\u00e9al",
-        "name": "Montreal / Pierre Elliott Trudeau International Airport"
-      }
-    }
-  },
   "SXS33M": {
     "time": 1797686733.394117,
     "route": {
@@ -231787,6 +231749,44 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "EZY8468": {
+    "time": 1798195240.7207692,
+    "route": {
+      "callsign": "EZY8468",
+      "callsign_icao": "EZY8468",
+      "callsign_iata": "U28468",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 325,
+        "iata_code": "BES",
+        "icao_code": "LFRB",
+        "latitude": 48.4479,
+        "longitude": -4.41854,
+        "municipality": "Brest/Guipavas",
+        "name": "Brest Bretagne Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
