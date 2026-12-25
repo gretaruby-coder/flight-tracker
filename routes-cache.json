@@ -24029,7 +24029,7 @@
     }
   },
   "DAL16": {
-    "time": 1798093532.7502754,
+    "time": 1798183245.6283026,
     "route": {
       "callsign": "DAL16",
       "callsign_icao": "DAL16",
@@ -24257,7 +24257,7 @@
     }
   },
   "AAL730": {
-    "time": 1798096841.0116472,
+    "time": 1798183245.6283026,
     "route": {
       "callsign": "AAL730",
       "callsign_icao": "AAL730",
@@ -24903,7 +24903,7 @@
     }
   },
   "SHT7B": {
-    "time": 1798017340.430929,
+    "time": 1798183245.6283026,
     "route": {
       "callsign": "SHT7B",
       "callsign_icao": null,
@@ -26485,7 +26485,7 @@
     }
   },
   "SWR57B": {
-    "time": 1798096841.0116472,
+    "time": 1798183245.6283026,
     "route": {
       "callsign": "SWR57B",
       "callsign_icao": "SWR57B",
@@ -28454,7 +28454,7 @@
     }
   },
   "AAL38": {
-    "time": 1797768943.2610116,
+    "time": 1798183245.6283026,
     "route": {
       "callsign": "AAL38",
       "callsign_icao": "AAL38",
@@ -48387,7 +48387,7 @@
     }
   },
   "SVA111": {
-    "time": 1798094130.9391127,
+    "time": 1798183245.6283026,
     "route": {
       "callsign": "SVA111",
       "callsign_icao": "SVA111",
@@ -77968,7 +77968,7 @@
     }
   },
   "WZZ90LG": {
-    "time": 1798010741.6246774,
+    "time": 1798183245.6283026,
     "route": {
       "callsign": "WZZ90LG",
       "callsign_icao": "WZZ90LG",
@@ -111857,7 +111857,7 @@
     }
   },
   "WUK3420": {
-    "time": 1797841856.245446,
+    "time": 1798183245.6283026,
     "route": {
       "callsign": "WUK3420",
       "callsign_icao": "WUK3420",
@@ -232913,6 +232913,82 @@
         "longitude": -79.6306,
         "municipality": "Toronto",
         "name": "Lester B. Pearson International Airport"
+      }
+    }
+  },
+  "ACA2360": {
+    "time": 1798183245.6283026,
+    "route": {
+      "callsign": "ACA2360",
+      "callsign_icao": "ACA2360",
+      "callsign_iata": "AC2360",
+      "airline": {
+        "name": "Air Canada",
+        "icao": "ACA",
+        "iata": "AC",
+        "country": "Canada",
+        "country_iso": "CA",
+        "callsign": "AIR CANADA"
+      },
+      "origin": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 2373,
+        "iata_code": "YEG",
+        "icao_code": "CYEG",
+        "latitude": 53.3097,
+        "longitude": -113.58,
+        "municipality": "Edmonton",
+        "name": "Edmonton International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 569,
+        "iata_code": "YYZ",
+        "icao_code": "CYYZ",
+        "latitude": 43.6772,
+        "longitude": -79.6306,
+        "municipality": "Toronto",
+        "name": "Lester B. Pearson International Airport"
+      }
+    }
+  },
+  "EZY49UL": {
+    "time": 1798183245.6283026,
+    "route": {
+      "callsign": "EZY49UL",
+      "callsign_icao": "EZY49UL",
+      "callsign_iata": "U249UL",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 12,
+        "iata_code": "BCN",
+        "icao_code": "LEBL",
+        "latitude": 41.2971,
+        "longitude": 2.07846,
+        "municipality": "Barcelona",
+        "name": "Josep Tarradellas Barcelona-El Prat Airport"
       }
     }
   }
