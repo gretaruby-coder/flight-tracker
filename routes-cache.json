@@ -9617,7 +9617,7 @@
     }
   },
   "HVN55": {
-    "time": 1798009839.0368207,
+    "time": 1798180543.657975,
     "route": {
       "callsign": "HVN55",
       "callsign_icao": "HVN55",
@@ -22889,7 +22889,7 @@
     }
   },
   "CPA255": {
-    "time": 1798094130.9391127,
+    "time": 1798180543.657975,
     "route": {
       "callsign": "CPA255",
       "callsign_icao": "CPA255",
@@ -23725,7 +23725,7 @@
     }
   },
   "UAL929": {
-    "time": 1798005668.6580393,
+    "time": 1798180543.657975,
     "route": {
       "callsign": "UAL929",
       "callsign_icao": "UAL929",
@@ -23839,7 +23839,7 @@
     }
   },
   "BAW20R": {
-    "time": 1798093854.6462812,
+    "time": 1798180543.657975,
     "route": {
       "callsign": "BAW20R",
       "callsign_icao": "BAW20R",
@@ -53092,7 +53092,7 @@
     }
   },
   "AFR66FH": {
-    "time": 1798093854.6462812,
+    "time": 1798180543.657975,
     "route": {
       "callsign": "AFR66FH",
       "callsign_icao": "AFR66FH",
@@ -83623,7 +83623,7 @@
     }
   },
   "KLM781": {
-    "time": 1798006538.376982,
+    "time": 1798180543.657975,
     "route": {
       "callsign": "KLM781",
       "callsign_icao": "KLM781",
@@ -151259,44 +151259,6 @@
       }
     }
   },
-  "RYR8008": {
-    "time": 1797575730.6558175,
-    "route": {
-      "callsign": "RYR8008",
-      "callsign_icao": "RYR8008",
-      "callsign_iata": "FR8008",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 6,
-        "iata_code": "PSA",
-        "icao_code": "LIRP",
-        "latitude": 43.6839,
-        "longitude": 10.3927,
-        "municipality": "Pisa",
-        "name": "Pisa International Airport"
-      },
-      "destination": {
-        "country_iso_name": "IT",
-        "country_name": "Italy",
-        "elevation": 65,
-        "iata_code": "PMO",
-        "icao_code": "LICJ",
-        "latitude": 38.176,
-        "longitude": 13.091,
-        "municipality": "Palermo",
-        "name": "Falcone\u2013Borsellino Airport"
-      }
-    }
-  },
   "UAL986": {
     "time": 1797939053.7141066,
     "route": {
@@ -158308,44 +158270,6 @@
       }
     }
   },
-  "UAE9920": {
-    "time": 1797575456.2120283,
-    "route": {
-      "callsign": "UAE9920",
-      "callsign_icao": "UAE9920",
-      "callsign_iata": "EK9920",
-      "airline": {
-        "name": "Emirates",
-        "icao": "UAE",
-        "iata": "EK",
-        "country": "United Arab Emirates",
-        "country_iso": "AE",
-        "callsign": "EMIRATES"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "AE",
-        "country_name": "United Arab Emirates",
-        "elevation": 114,
-        "iata_code": "DWC",
-        "icao_code": "OMDW",
-        "latitude": 24.89636,
-        "longitude": 55.16139,
-        "municipality": "Jebel Ali",
-        "name": "Al Maktoum International Airport"
-      }
-    }
-  },
   "RYR65XX": {
     "time": 1797928532.751893,
     "route": {
@@ -158651,7 +158575,7 @@
     }
   },
   "TOM25B": {
-    "time": 1797578160.5656466,
+    "time": 1798180543.657975,
     "route": {
       "callsign": "TOM25B",
       "callsign_icao": "TOM25B",
@@ -233179,6 +233103,44 @@
         "longitude": 51.60806,
         "municipality": "Doha",
         "name": "Hamad International Airport"
+      }
+    }
+  },
+  "UAL70": {
+    "time": 1798180543.657975,
+    "route": {
+      "callsign": "UAL70",
+      "callsign_icao": "UAL70",
+      "callsign_iata": "UA70",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
       }
     }
   }
