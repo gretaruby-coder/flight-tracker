@@ -24143,7 +24143,7 @@
     }
   },
   "UAL14": {
-    "time": 1798098933.9252956,
+    "time": 1798185664.515099,
     "route": {
       "callsign": "UAL14",
       "callsign_icao": "UAL14",
@@ -26972,7 +26972,7 @@
     }
   },
   "ETH728": {
-    "time": 1798011332.1407518,
+    "time": 1798185664.515099,
     "route": {
       "callsign": "ETH728",
       "callsign_icao": "ETH728",
@@ -54764,7 +54764,7 @@
     }
   },
   "LHX2487": {
-    "time": 1798012865.2157109,
+    "time": 1798185664.515099,
     "route": {
       "callsign": "LHX2487",
       "callsign_icao": "LHX2487",
@@ -117360,7 +117360,7 @@
     }
   },
   "WMT656Q": {
-    "time": 1798017039.273949,
+    "time": 1798185664.515099,
     "route": {
       "callsign": "WMT656Q",
       "callsign_icao": "WMT656Q",
@@ -158305,44 +158305,6 @@
         "longitude": -6.27007,
         "municipality": "Dublin",
         "name": "Dublin Airport"
-      }
-    }
-  },
-  "EZY39YD": {
-    "time": 1797580535.9482355,
-    "route": {
-      "callsign": "EZY39YD",
-      "callsign_icao": "EZY39YD",
-      "callsign_iata": "U239YD",
-      "airline": {
-        "name": "easyJet",
-        "icao": "EZY",
-        "iata": "U2",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "EASY"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 26,
-        "iata_code": "GLA",
-        "icao_code": "EGPF",
-        "latitude": 55.8719,
-        "longitude": -4.43306,
-        "municipality": "Paisley, Renfrewshire",
-        "name": "Glasgow International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 526,
-        "iata_code": "LTN",
-        "icao_code": "EGGW",
-        "latitude": 51.8747,
-        "longitude": -0.36833,
-        "municipality": "London",
-        "name": "London Luton Airport"
       }
     }
   },
@@ -232647,6 +232609,82 @@
         "longitude": 8.57056,
         "municipality": "Frankfurt am Main",
         "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "RJA262G": {
+    "time": 1798185664.515099,
+    "route": {
+      "callsign": "RJA262G",
+      "callsign_icao": "RJA262G",
+      "callsign_iata": "RJ262G",
+      "airline": {
+        "name": "Royal Jordanian",
+        "icao": "RJA",
+        "iata": "RJ",
+        "country": "Jordan",
+        "country_iso": "JO",
+        "callsign": "JORDANIAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "JO",
+        "country_name": "Jordan",
+        "elevation": 2395,
+        "iata_code": "AMM",
+        "icao_code": "OJAI",
+        "latitude": 31.7226,
+        "longitude": 35.9932,
+        "municipality": "Amman",
+        "name": "Queen Alia International Airport"
+      }
+    }
+  },
+  "EZY8467": {
+    "time": 1798185664.515099,
+    "route": {
+      "callsign": "EZY8467",
+      "callsign_icao": "EZY8467",
+      "callsign_iata": "U28467",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 325,
+        "iata_code": "BES",
+        "icao_code": "LFRB",
+        "latitude": 48.4479,
+        "longitude": -4.41854,
+        "municipality": "Brest/Guipavas",
+        "name": "Brest Bretagne Airport"
       }
     }
   }
