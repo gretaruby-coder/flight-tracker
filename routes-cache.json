@@ -15562,7 +15562,7 @@
     }
   },
   "DAL21": {
-    "time": 1798115731.460717,
+    "time": 1798202146.8108072,
     "route": {
       "callsign": "DAL21",
       "callsign_icao": "DAL21",
@@ -19210,7 +19210,7 @@
     }
   },
   "BAW80W": {
-    "time": 1798043133.200814,
+    "time": 1798202146.8108072,
     "route": {
       "callsign": "BAW80W",
       "callsign_icao": "BAW80W",
@@ -36869,7 +36869,7 @@
     }
   },
   "BAW91C": {
-    "time": 1798030884.5155642,
+    "time": 1798202146.8108072,
     "route": {
       "callsign": "BAW91C",
       "callsign_icao": "BAW91C",
@@ -62706,7 +62706,7 @@
     }
   },
   "IBE09AL": {
-    "time": 1798114238.291143,
+    "time": 1798202146.8108072,
     "route": {
       "callsign": "IBE09AL",
       "callsign_icao": "IBE09AL",
@@ -106478,7 +106478,7 @@
     }
   },
   "CND5997": {
-    "time": 1798017931.1255584,
+    "time": 1798202146.8108072,
     "route": {
       "callsign": "CND5997",
       "callsign_icao": "CND5997",
@@ -108599,7 +108599,7 @@
     }
   },
   "KLM759": {
-    "time": 1797772835.9539304,
+    "time": 1798202146.8108072,
     "route": {
       "callsign": "KLM759",
       "callsign_icao": "KLM759",
@@ -143933,7 +143933,7 @@
     }
   },
   "QTR22T": {
-    "time": 1797769533.9552078,
+    "time": 1798202146.8108072,
     "route": {
       "callsign": "QTR22T",
       "callsign_icao": "QTR22T",
@@ -155383,37 +155383,6 @@
       }
     }
   },
-  "GZSDB": {
-    "time": 1797597336.174991,
-    "route": {
-      "callsign": "GZSDB",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 131,
-        "iata_code": null,
-        "icao_code": "EGLM",
-        "latitude": 51.5008,
-        "longitude": -0.77444,
-        "municipality": "Maidenhead",
-        "name": "White Waltham Airfield"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 283,
-        "iata_code": null,
-        "icao_code": "EGBO",
-        "latitude": 52.5175,
-        "longitude": -2.25944,
-        "municipality": "Wolverhampton",
-        "name": "Wolverhampton Halfpenny Green Airport"
-      }
-    }
-  },
   "EZY35HY": {
     "time": 1798112131.6829982,
     "route": {
@@ -159248,44 +159217,6 @@
         "longitude": -71.0052,
         "municipality": "Boston",
         "name": "Logan International Airport"
-      }
-    }
-  },
-  "DAL245": {
-    "time": 1797597336.174991,
-    "route": {
-      "callsign": "DAL245",
-      "callsign_icao": "DAL245",
-      "callsign_iata": "DL245",
-      "airline": {
-        "name": "Delta Air Lines",
-        "icao": "DAL",
-        "iata": "DL",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "DELTA"
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 13,
-        "iata_code": "JFK",
-        "icao_code": "KJFK",
-        "latitude": 40.6398,
-        "longitude": -73.7789,
-        "municipality": "New York",
-        "name": "John F Kennedy International Airport"
-      },
-      "destination": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 392,
-        "iata_code": "CDG",
-        "icao_code": "LFPG",
-        "latitude": 49.0128,
-        "longitude": 2.55,
-        "municipality": "Paris",
-        "name": "Charles de Gaulle International Airport"
       }
     }
   },
@@ -231411,6 +231342,75 @@
         "longitude": 24.9633,
         "municipality": "Helsinki",
         "name": "Helsinki Vantaa Airport"
+      }
+    }
+  },
+  "FHMCX": {
+    "time": 1798202146.8108072,
+    "route": {
+      "callsign": "FHMCX",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 74,
+        "iata_code": "MRS",
+        "icao_code": "LFML",
+        "latitude": 43.43927,
+        "longitude": 5.22142,
+        "municipality": "Marseille",
+        "name": "Marseille Provence Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 325,
+        "iata_code": "BES",
+        "icao_code": "LFRB",
+        "latitude": 48.4479,
+        "longitude": -4.41854,
+        "municipality": "Brest/Guipavas",
+        "name": "Brest Bretagne Airport"
+      }
+    }
+  },
+  "CFG016": {
+    "time": 1798202146.8108072,
+    "route": {
+      "callsign": "CFG16",
+      "callsign_icao": "CFG16",
+      "callsign_iata": "DE16",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      },
+      "destination": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 177,
+        "iata_code": "AYT",
+        "icao_code": "LTAI",
+        "latitude": 36.8987,
+        "longitude": 30.8005,
+        "municipality": "Antalya",
+        "name": "Antalya International Airport"
       }
     }
   }
