@@ -2798,7 +2798,7 @@
     }
   },
   "BAW04A": {
-    "time": 1798035345.1269045,
+    "time": 1798204836.1523569,
     "route": {
       "callsign": "BAW04A",
       "callsign_icao": "BAW04A",
@@ -6249,7 +6249,7 @@
     }
   },
   "BAW243": {
-    "time": 1798032040.1972673,
+    "time": 1798204836.1523569,
     "route": {
       "callsign": "BAW243",
       "callsign_icao": "BAW243",
@@ -65024,7 +65024,7 @@
     }
   },
   "HOP78WE": {
-    "time": 1797859870.7309766,
+    "time": 1798204836.1523569,
     "route": {
       "callsign": "HOP78WE",
       "callsign_icao": "HOP78WE",
@@ -96149,7 +96149,7 @@
     }
   },
   "SIA313": {
-    "time": 1798032040.1972673,
+    "time": 1798204836.1523569,
     "route": {
       "callsign": "SIA313",
       "callsign_icao": "SIA313",
@@ -159732,7 +159732,7 @@
     }
   },
   "VLG49T": {
-    "time": 1797862843.9915202,
+    "time": 1798204836.1523569,
     "route": {
       "callsign": "VLG49T",
       "callsign_icao": "VLG49T",
@@ -189880,7 +189880,7 @@
     }
   },
   "WUK48RV": {
-    "time": 1797773453.593932,
+    "time": 1798204836.1523569,
     "route": {
       "callsign": "WUK48RV",
       "callsign_icao": "WUK48RV",
@@ -231335,6 +231335,82 @@
         "longitude": 28.7925,
         "municipality": "Dalaman",
         "name": "Dalaman International Airport"
+      }
+    }
+  },
+  "EZY9125": {
+    "time": 1798204836.1523569,
+    "route": {
+      "callsign": "EZY9125",
+      "callsign_icao": "EZY9125",
+      "callsign_iata": "U29125",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 46,
+        "iata_code": "ACE",
+        "icao_code": "GCRR",
+        "latitude": 28.9455,
+        "longitude": -13.6052,
+        "municipality": "Lanzarote Island",
+        "name": "C\u00e9sar Manrique-Lanzarote Airport"
+      }
+    }
+  },
+  "SWR39": {
+    "time": 1798204836.1523569,
+    "route": {
+      "callsign": "SWR39",
+      "callsign_icao": "SWR39",
+      "callsign_iata": "LX39",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "SFO",
+        "icao_code": "KSFO",
+        "latitude": 37.619,
+        "longitude": -122.375,
+        "municipality": "San Francisco",
+        "name": "San Francisco International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
       }
     }
   }
