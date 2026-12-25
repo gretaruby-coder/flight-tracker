@@ -12225,7 +12225,7 @@
     }
   },
   "CES551": {
-    "time": 1798045269.9427638,
+    "time": 1798218638.043256,
     "route": {
       "callsign": "CES551",
       "callsign_icao": "CES551",
@@ -42134,7 +42134,7 @@
     }
   },
   "CES214": {
-    "time": 1797873951.3306866,
+    "time": 1798218638.043256,
     "route": {
       "callsign": "CES214",
       "callsign_icao": "CES214",
@@ -42856,7 +42856,7 @@
     }
   },
   "PIA786": {
-    "time": 1798058133.4302998,
+    "time": 1798218638.043256,
     "route": {
       "callsign": "PIA786",
       "callsign_icao": "PIA786",
@@ -123847,44 +123847,6 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
-      }
-    }
-  },
-  "VKG508": {
-    "time": 1797613536.131966,
-    "route": {
-      "callsign": "VKG508",
-      "callsign_icao": "VKG508",
-      "callsign_iata": "508",
-      "airline": {
-        "name": "SunClass Airlines",
-        "icao": "VKG",
-        "iata": null,
-        "country": "Denmark",
-        "country_iso": "DK",
-        "callsign": "VIKING"
-      },
-      "origin": {
-        "country_iso_name": "SE",
-        "country_name": "Sweden",
-        "elevation": 157,
-        "iata_code": "SFT",
-        "icao_code": "ESNS",
-        "latitude": 64.6248,
-        "longitude": 21.0769,
-        "municipality": "Skellefte\u00e5",
-        "name": "Skellefte\u00e5 Airport"
-      },
-      "destination": {
-        "country_iso_name": "TR",
-        "country_name": "Turkey",
-        "elevation": 177,
-        "iata_code": "AYT",
-        "icao_code": "LTAI",
-        "latitude": 36.8987,
-        "longitude": 30.8005,
-        "municipality": "Antalya",
-        "name": "Antalya International Airport"
       }
     }
   },
@@ -231073,6 +231035,82 @@
         "longitude": 6.04667,
         "municipality": "Deventer",
         "name": "Teuge Airport"
+      }
+    }
+  },
+  "TOM529": {
+    "time": 1798218638.043256,
+    "route": {
+      "callsign": "TOM529",
+      "callsign_icao": "TOM529",
+      "callsign_iata": "BY529",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "TN",
+        "country_name": "Tunisia",
+        "elevation": 21,
+        "iata_code": "NBE",
+        "icao_code": "DTNH",
+        "latitude": 36.07583,
+        "longitude": 10.43861,
+        "municipality": "Enfidha",
+        "name": "Enfidha - Hammamet International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      }
+    }
+  },
+  "NSZ5330": {
+    "time": 1798218638.043256,
+    "route": {
+      "callsign": "NSZ5330",
+      "callsign_icao": "NSZ5330",
+      "callsign_iata": "D85330",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 286,
+        "iata_code": "TRF",
+        "icao_code": "ENTO",
+        "latitude": 59.1867,
+        "longitude": 10.2586,
+        "municipality": "Torp",
+        "name": "Sandefjord Airport, Torp"
       }
     }
   }
