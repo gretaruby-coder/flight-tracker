@@ -1102,7 +1102,7 @@
     }
   },
   "BAW5CA": {
-    "time": 1798090838.2306345,
+    "time": 1798178130.5813994,
     "route": {
       "callsign": "BAW5CA",
       "callsign_icao": "BAW5CA",
@@ -22433,7 +22433,7 @@
     }
   },
   "BAW9E": {
-    "time": 1798005668.6580393,
+    "time": 1798178130.5813994,
     "route": {
       "callsign": "BAW9E",
       "callsign_icao": "BAW9E",
@@ -50508,7 +50508,7 @@
     }
   },
   "OMA103": {
-    "time": 1797746460.9886699,
+    "time": 1798178130.5813994,
     "route": {
       "callsign": "OMA103",
       "callsign_icao": "OMA103",
@@ -233058,6 +233058,44 @@
         "longitude": 23.9445,
         "municipality": "Athens",
         "name": "Athens Eleftherios Venizelos International Airport"
+      }
+    }
+  },
+  "AFR357K": {
+    "time": 1798178130.5813994,
+    "route": {
+      "callsign": "AFR357K",
+      "callsign_icao": "AFR357K",
+      "callsign_iata": "AF357K",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 569,
+        "iata_code": "YYZ",
+        "icao_code": "CYYZ",
+        "latitude": 43.6772,
+        "longitude": -79.6306,
+        "municipality": "Toronto",
+        "name": "Lester B. Pearson International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
