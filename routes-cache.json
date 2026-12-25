@@ -1292,7 +1292,7 @@
     }
   },
   "BAW173A": {
-    "time": 1798113331.847223,
+    "time": 1798200063.745358,
     "route": {
       "callsign": "BAW173A",
       "callsign_icao": "BAW173A",
@@ -38500,7 +38500,7 @@
     }
   },
   "BAW554R": {
-    "time": 1798112131.6829982,
+    "time": 1798200063.745358,
     "route": {
       "callsign": "BAW554R",
       "callsign_icao": "BAW554R",
@@ -61566,7 +61566,7 @@
     }
   },
   "PGT74BU": {
-    "time": 1798109442.7856479,
+    "time": 1798200063.745358,
     "route": {
       "callsign": "PGT74BU",
       "callsign_icao": "PGT74BU",
@@ -62440,7 +62440,7 @@
     }
   },
   "AAL57": {
-    "time": 1798030239.5647273,
+    "time": 1798200063.745358,
     "route": {
       "callsign": "AAL57",
       "callsign_icao": "AAL57",
@@ -64682,7 +64682,7 @@
     }
   },
   "BAW791G": {
-    "time": 1798032332.2673125,
+    "time": 1798200063.745358,
     "route": {
       "callsign": "BAW791G",
       "callsign_icao": "BAW791G",
@@ -159068,75 +159068,6 @@
       }
     }
   },
-  "CFE9765": {
-    "time": 1797594934.7366197,
-    "route": {
-      "callsign": "CFE9765",
-      "callsign_icao": "CFE9765",
-      "callsign_iata": "CJ9765",
-      "airline": {
-        "name": "BA CityFlyer",
-        "icao": "CFE",
-        "iata": "CJ",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "FLYER"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 117,
-        "iata_code": "NWI",
-        "icao_code": "EGSH",
-        "latitude": 52.6758,
-        "longitude": 1.28278,
-        "municipality": "Norwich",
-        "name": "Norwich International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 19,
-        "iata_code": "LCY",
-        "icao_code": "EGLC",
-        "latitude": 51.5053,
-        "longitude": 0.05528,
-        "municipality": "London",
-        "name": "London City Airport"
-      }
-    }
-  },
-  "NJU4RG": {
-    "time": 1797594934.7366197,
-    "route": {
-      "callsign": "NJU4RG",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 598,
-        "iata_code": "BQH",
-        "icao_code": "EGKB",
-        "latitude": 51.3308,
-        "longitude": 0.0325,
-        "municipality": "London",
-        "name": "London Biggin Hill Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 598,
-        "iata_code": "BQH",
-        "icao_code": "EGKB",
-        "latitude": 51.3308,
-        "longitude": 0.0325,
-        "municipality": "London",
-        "name": "London Biggin Hill Airport"
-      }
-    }
-  },
   "TOM86E": {
     "time": 1798198839.6500158,
     "route": {
@@ -231538,6 +231469,82 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      }
+    }
+  },
+  "FIN30H": {
+    "time": 1798200063.745358,
+    "route": {
+      "callsign": "FIN30H",
+      "callsign_icao": "FIN30H",
+      "callsign_iata": "AY30H",
+      "airline": {
+        "name": "Finnair",
+        "icao": "FIN",
+        "iata": "AY",
+        "country": "Finland",
+        "country_iso": "FI",
+        "callsign": "FINNAIR"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 53,
+        "iata_code": "AGP",
+        "icao_code": "LEMG",
+        "latitude": 36.6749,
+        "longitude": -4.49911,
+        "municipality": "M\u00e1laga",
+        "name": "M\u00e1laga-Costa del Sol Airport"
+      },
+      "destination": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 179,
+        "iata_code": "HEL",
+        "icao_code": "EFHK",
+        "latitude": 60.3172,
+        "longitude": 24.9633,
+        "municipality": "Helsinki",
+        "name": "Helsinki Vantaa Airport"
+      }
+    }
+  },
+  "WUK7522": {
+    "time": 1798200063.745358,
+    "route": {
+      "callsign": "WUK7522",
+      "callsign_icao": "WUK7522",
+      "callsign_iata": "W97522",
+      "airline": {
+        "name": "Wizz Air UK",
+        "icao": "WUK",
+        "iata": "W9",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "LT",
+        "country_name": "Lithuania",
+        "elevation": 256,
+        "iata_code": "KUN",
+        "icao_code": "EYKA",
+        "latitude": 54.9639,
+        "longitude": 24.0848,
+        "municipality": "Kaunas",
+        "name": "Kaunas International Airport"
       },
       "destination": {
         "country_iso_name": "GB",
