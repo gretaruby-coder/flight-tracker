@@ -26523,7 +26523,7 @@
     }
   },
   "CFG403": {
-    "time": 1797996932.0492868,
+    "time": 1798257041.1951697,
     "route": {
       "callsign": "CFG403",
       "callsign_icao": "CFG403",
@@ -161037,44 +161037,6 @@
       }
     }
   },
-  "FDX9154": {
-    "time": 1797651937.686585,
-    "route": {
-      "callsign": "FDX9154",
-      "callsign_icao": "FDX9154",
-      "callsign_iata": "FX9154",
-      "airline": {
-        "name": "FedEx Express",
-        "icao": "FDX",
-        "iata": "FX",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "FEDEX"
-      },
-      "origin": {
-        "country_iso_name": "JP",
-        "country_name": "Japan",
-        "elevation": 26,
-        "iata_code": "KIX",
-        "icao_code": "RJBB",
-        "latitude": 34.4273,
-        "longitude": 135.244,
-        "municipality": "Osaka",
-        "name": "Kansai International Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 341,
-        "iata_code": "MEM",
-        "icao_code": "KMEM",
-        "latitude": 35.0424,
-        "longitude": -89.9767,
-        "municipality": "Memphis",
-        "name": "Memphis International Airport"
-      }
-    }
-  },
   "BCS8PA": {
     "time": 1797654654.0727723,
     "route": {
@@ -229194,6 +229156,82 @@
         "longitude": 1.28278,
         "municipality": "Norwich",
         "name": "Norwich International Airport"
+      }
+    }
+  },
+  "CFG3867": {
+    "time": 1798257041.1951697,
+    "route": {
+      "callsign": "CFG3867",
+      "callsign_icao": "CFG3867",
+      "callsign_iata": "DE3867",
+      "airline": {
+        "name": "Condor Flugdienst",
+        "icao": "CFG",
+        "iata": "DE",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "CONDOR"
+      },
+      "origin": {
+        "country_iso_name": "DO",
+        "country_name": "Dominican Republic",
+        "elevation": 240,
+        "iata_code": "LRM",
+        "icao_code": "MDLR",
+        "latitude": 18.4507,
+        "longitude": -68.9118,
+        "municipality": "La Romana",
+        "name": "Casa De Campo International Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 364,
+        "iata_code": "FRA",
+        "icao_code": "EDDF",
+        "latitude": 50.03333,
+        "longitude": 8.57056,
+        "municipality": "Frankfurt am Main",
+        "name": "Frankfurt am Main Airport"
+      }
+    }
+  },
+  "DAL224": {
+    "time": 1798257041.1951697,
+    "route": {
+      "callsign": "DAL224",
+      "callsign_icao": "DAL224",
+      "callsign_iata": "DL224",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 433,
+        "iata_code": "SEA",
+        "icao_code": "KSEA",
+        "latitude": 47.449,
+        "longitude": -122.309,
+        "municipality": "Seattle",
+        "name": "Seattle Tacoma International Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
       }
     }
   }
