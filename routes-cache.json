@@ -21141,7 +21141,7 @@
     }
   },
   "CSZ888": {
-    "time": 1798239934.4682636,
+    "time": 1798329038.9487205,
     "route": {
       "callsign": "CSZ888",
       "callsign_icao": "CSZ888",
@@ -76721,7 +76721,7 @@
     }
   },
   "RYR6PN": {
-    "time": 1798117265.154907,
+    "time": 1798329038.9487205,
     "route": {
       "callsign": "RYR6PN",
       "callsign_icao": "RYR6PN",
@@ -100056,7 +100056,7 @@
     }
   },
   "RUK28AZ": {
-    "time": 1797953730.3382256,
+    "time": 1798329038.9487205,
     "route": {
       "callsign": "RUK28AZ",
       "callsign_icao": "RUK28AZ",
@@ -163273,7 +163273,7 @@
     }
   },
   "RYR82LZ": {
-    "time": 1798073438.02205,
+    "time": 1798329038.9487205,
     "route": {
       "callsign": "RYR82LZ",
       "callsign_icao": "RYR82LZ",
@@ -163421,44 +163421,6 @@
         "longitude": 7.14274,
         "municipality": "Cologne",
         "name": "Cologne Bonn Airport"
-      }
-    }
-  },
-  "RYR84FN": {
-    "time": 1797723942.746627,
-    "route": {
-      "callsign": "RYR84FN",
-      "callsign_icao": "RYR84FN",
-      "callsign_iata": "FR84FN",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "PL",
-        "country_name": "Poland",
-        "elevation": 995,
-        "iata_code": "KTW",
-        "icao_code": "EPKT",
-        "latitude": 50.4743,
-        "longitude": 19.08,
-        "municipality": "Katowice",
-        "name": "Katowice International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 348,
-        "iata_code": "STN",
-        "icao_code": "EGSS",
-        "latitude": 51.885,
-        "longitude": 0.235,
-        "municipality": "London",
-        "name": "London Stansted Airport"
       }
     }
   },
@@ -227201,6 +227163,82 @@
         "longitude": -22.8889,
         "municipality": "Rabil",
         "name": "Rabil Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "RUK6FY": {
+    "time": 1798329038.9487205,
+    "route": {
+      "callsign": "RUK6FY",
+      "callsign_icao": "RUK6FY",
+      "callsign_iata": "RK6FY",
+      "airline": {
+        "name": "Ryanair UK",
+        "icao": "RUK",
+        "iata": "RK",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 1545,
+        "iata_code": "RAK",
+        "icao_code": "GMMX",
+        "latitude": 31.6069,
+        "longitude": -8.0363,
+        "municipality": "Marrakech",
+        "name": "Menara Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      }
+    }
+  },
+  "EFW8HZ": {
+    "time": 1798329038.9487205,
+    "route": {
+      "callsign": "EFW8HZ",
+      "callsign_icao": "EFW8HZ",
+      "callsign_iata": "A08HZ",
+      "airline": {
+        "name": "BA Euroflyer",
+        "icao": "EFW",
+        "iata": "A0",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "Griffin"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 46,
+        "iata_code": "ACE",
+        "icao_code": "GCRR",
+        "latitude": 28.9455,
+        "longitude": -13.6052,
+        "municipality": "Lanzarote Island",
+        "name": "C\u00e9sar Manrique-Lanzarote Airport"
       },
       "destination": {
         "country_iso_name": "GB",
