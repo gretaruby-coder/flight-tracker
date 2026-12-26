@@ -19932,7 +19932,7 @@
     }
   },
   "MAS1": {
-    "time": 1798148740.2587314,
+    "time": 1798320652.0883508,
     "route": {
       "callsign": "MAS1",
       "callsign_icao": "MAS1",
@@ -79792,7 +79792,7 @@
     }
   },
   "RYR39KA": {
-    "time": 1798060838.405909,
+    "time": 1798320652.0883508,
     "route": {
       "callsign": "RYR39KA",
       "callsign_icao": "RYR39KA",
@@ -81875,7 +81875,7 @@
     }
   },
   "EZY86MY": {
-    "time": 1798150837.7254012,
+    "time": 1798320652.0883508,
     "route": {
       "callsign": "EZY86MY",
       "callsign_icao": "EZY86MY",
@@ -94249,7 +94249,7 @@
     }
   },
   "BAW511P": {
-    "time": 1798145447.3543105,
+    "time": 1798320652.0883508,
     "route": {
       "callsign": "BAW511P",
       "callsign_icao": "BAW511P",
@@ -96225,7 +96225,7 @@
     }
   },
   "EZY81DW": {
-    "time": 1798062046.2684155,
+    "time": 1798320652.0883508,
     "route": {
       "callsign": "EZY81DW",
       "callsign_icao": "EZY81DW",
@@ -163227,44 +163227,6 @@
       }
     }
   },
-  "RYR91ET": {
-    "time": 1797715530.5251503,
-    "route": {
-      "callsign": "RYR91ET",
-      "callsign_icao": "RYR91ET",
-      "callsign_iata": "FR91ET",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "RO",
-        "country_name": "Romania",
-        "elevation": 314,
-        "iata_code": "OTP",
-        "icao_code": "LROP",
-        "latitude": 44.57111,
-        "longitude": 26.085,
-        "municipality": "Bucharest",
-        "name": "Henri Coand\u0103 International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 348,
-        "iata_code": "STN",
-        "icao_code": "EGSS",
-        "latitude": 51.885,
-        "longitude": 0.235,
-        "municipality": "London",
-        "name": "London Stansted Airport"
-      }
-    }
-  },
   "EZY19NL": {
     "time": 1797716133.4196894,
     "route": {
@@ -205202,7 +205164,7 @@
     }
   },
   "ETH501": {
-    "time": 1798151148.6351995,
+    "time": 1798320652.0883508,
     "route": {
       "callsign": "ETH501",
       "callsign_icao": "ETH501",
@@ -227585,6 +227547,82 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
+      }
+    }
+  },
+  "AWC448": {
+    "time": 1798320652.0883508,
+    "route": {
+      "callsign": "AWC448",
+      "callsign_icao": "AWC448",
+      "callsign_iata": "ZT448",
+      "airline": {
+        "name": "Titan Airways",
+        "icao": "AWC",
+        "iata": "ZT",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "ZAP"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "NOZ1715": {
+    "time": 1798320652.0883508,
+    "route": {
+      "callsign": "NOZ1715",
+      "callsign_icao": "NOZ1715",
+      "callsign_iata": "1715",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 170,
+        "iata_code": "BGO",
+        "icao_code": "ENBR",
+        "latitude": 60.2934,
+        "longitude": 5.21814,
+        "municipality": "Bergen",
+        "name": "Bergen Airport, Flesland"
       }
     }
   }
