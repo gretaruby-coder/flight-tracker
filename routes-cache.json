@@ -16056,7 +16056,7 @@
     }
   },
   "BAW31": {
-    "time": 1798226455.177871,
+    "time": 1798324259.5683177,
     "route": {
       "callsign": "BAW31",
       "callsign_icao": "BAW31",
@@ -61034,7 +61034,7 @@
     }
   },
   "RYR8MT": {
-    "time": 1798035644.731535,
+    "time": 1798324259.5683177,
     "route": {
       "callsign": "RYR8MT",
       "callsign_icao": "RYR8MT",
@@ -61870,7 +61870,7 @@
     }
   },
   "RYR64SH": {
-    "time": 1798030239.5647273,
+    "time": 1798324259.5683177,
     "route": {
       "callsign": "RYR64SH",
       "callsign_icao": "RYR64SH",
@@ -76417,7 +76417,7 @@
     }
   },
   "EZY34XB": {
-    "time": 1798233339.1157699,
+    "time": 1798324259.5683177,
     "route": {
       "callsign": "EZY34XB",
       "callsign_icao": "EZY34XB",
@@ -87637,7 +87637,7 @@
     }
   },
   "RUK55MA": {
-    "time": 1797859870.7309766,
+    "time": 1798324259.5683177,
     "route": {
       "callsign": "RUK55MA",
       "callsign_icao": "RUK55MA",
@@ -87675,7 +87675,7 @@
     }
   },
   "RYR76VB": {
-    "time": 1797876066.5186918,
+    "time": 1798324259.5683177,
     "route": {
       "callsign": "RYR76VB",
       "callsign_icao": "RYR76VB",
@@ -163341,44 +163341,6 @@
       }
     }
   },
-  "EZY46EK": {
-    "time": 1797719131.8429804,
-    "route": {
-      "callsign": "EZY46EK",
-      "callsign_icao": "EZY46EK",
-      "callsign_iata": "U246EK",
-      "airline": {
-        "name": "easyJet",
-        "icao": "EZY",
-        "iata": "U2",
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "EASY"
-      },
-      "origin": {
-        "country_iso_name": "CH",
-        "country_name": "Switzerland",
-        "elevation": 1411,
-        "iata_code": "GVA",
-        "icao_code": "LSGG",
-        "latitude": 46.2381,
-        "longitude": 6.10895,
-        "municipality": "Geneva",
-        "name": "Geneva Cointrin International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 202,
-        "iata_code": "LGW",
-        "icao_code": "EGKK",
-        "latitude": 51.1481,
-        "longitude": -0.19028,
-        "municipality": "London",
-        "name": "London Gatwick Airport"
-      }
-    }
-  },
   "RYR1641": {
     "time": 1797719466.554704,
     "route": {
@@ -227471,6 +227433,82 @@
         "longitude": 11.1004,
         "municipality": "Oslo",
         "name": "Oslo Airport, Gardermoen"
+      }
+    }
+  },
+  "BAW36LU": {
+    "time": 1798324259.5683177,
+    "route": {
+      "callsign": "BAW36LU",
+      "callsign_icao": "BAW36LU",
+      "callsign_iata": "BA36LU",
+      "airline": {
+        "name": "British Airways",
+        "icao": "BAW",
+        "iata": "BA",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "SPEEDBIRD"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 821,
+        "iata_code": "LYS",
+        "icao_code": "LFLL",
+        "latitude": 45.72556,
+        "longitude": 5.08111,
+        "municipality": "Lyon",
+        "name": "Lyon Saint-Exup\u00e9ry Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "EXS9XA": {
+    "time": 1798324259.5683177,
+    "route": {
+      "callsign": "EXS9XA",
+      "callsign_icao": "EXS9XA",
+      "callsign_iata": "LS9XA",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
       }
     }
   }
