@@ -89886,7 +89886,7 @@
     }
   },
   "EZY21MN": {
-    "time": 1798282864.7540784,
+    "time": 1798415745.0489461,
     "route": {
       "callsign": "EZY21MN",
       "callsign_icao": "EZY21MN",
@@ -107497,7 +107497,7 @@
     }
   },
   "EZY9005": {
-    "time": 1798043133.200814,
+    "time": 1798415745.0489461,
     "route": {
       "callsign": "EZY9005",
       "callsign_icao": "EZY9005",
@@ -161231,44 +161231,6 @@
       }
     }
   },
-  "RYR895D": {
-    "time": 1797810929.4134424,
-    "route": {
-      "callsign": "RYR895D",
-      "callsign_icao": "RYR895D",
-      "callsign_iata": "FR895D",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "BG",
-        "country_name": "Bulgaria",
-        "elevation": 1742,
-        "iata_code": "SOF",
-        "icao_code": "LBSF",
-        "latitude": 42.69669,
-        "longitude": 23.41144,
-        "municipality": "Sofia",
-        "name": "Sofia Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 348,
-        "iata_code": "STN",
-        "icao_code": "EGSS",
-        "latitude": 51.885,
-        "longitude": 0.235,
-        "municipality": "London",
-        "name": "London Stansted Airport"
-      }
-    }
-  },
   "RYR1CD": {
     "time": 1797811263.7697682,
     "route": {
@@ -207838,7 +207800,7 @@
     }
   },
   "RYR59TK": {
-    "time": 1798319132.4192133,
+    "time": 1798415745.0489461,
     "route": {
       "callsign": "RYR59TK",
       "callsign_icao": "RYR59TK",
@@ -222679,6 +222641,82 @@
         "longitude": -2.84972,
         "municipality": "Liverpool",
         "name": "Liverpool John Lennon Airport"
+      }
+    }
+  },
+  "EZY8040": {
+    "time": 1798415745.0489461,
+    "route": {
+      "callsign": "EZY8040",
+      "callsign_icao": "EZY8040",
+      "callsign_iata": "U28040",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "RYR7RM": {
+    "time": 1798415745.0489461,
+    "route": {
+      "callsign": "RYR7RM",
+      "callsign_icao": "RYR7RM",
+      "callsign_iata": "FR7RM",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "CZ",
+        "country_name": "Czech Republic",
+        "elevation": 1247,
+        "iata_code": "PRG",
+        "icao_code": "LKPR",
+        "latitude": 50.1008,
+        "longitude": 14.26,
+        "municipality": "Prague",
+        "name": "V\u00e1clav Havel Airport Prague"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
