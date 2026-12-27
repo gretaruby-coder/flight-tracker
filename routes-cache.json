@@ -25048,7 +25048,7 @@
     }
   },
   "CCA847": {
-    "time": 1798008042.0786836,
+    "time": 1798354236.0674903,
     "route": {
       "callsign": "CCA847",
       "callsign_icao": "CCA847",
@@ -25124,7 +25124,7 @@
     }
   },
   "SAS500": {
-    "time": 1798181728.1572003,
+    "time": 1798354236.0674903,
     "route": {
       "callsign": "SAS500",
       "callsign_icao": "SAS500",
@@ -52598,7 +52598,7 @@
     }
   },
   "EZY37WC": {
-    "time": 1798015540.604323,
+    "time": 1798354236.0674903,
     "route": {
       "callsign": "EZY37WC",
       "callsign_icao": "EZY37WC",
@@ -204107,7 +204107,7 @@
     }
   },
   "TSC110": {
-    "time": 1798184130.5343359,
+    "time": 1798354236.0674903,
     "route": {
       "callsign": "TSC110",
       "callsign_icao": "TSC110",
@@ -226908,6 +226908,82 @@
         "longitude": 33.80729,
         "municipality": "Hurghada",
         "name": "Hurghada International Airport"
+      }
+    }
+  },
+  "CHG541": {
+    "time": 1798354236.0674903,
+    "route": {
+      "callsign": "CHG541",
+      "callsign_icao": "CHG541",
+      "callsign_iata": "541",
+      "airline": {
+        "name": "AC Challenge Aero",
+        "icao": "CHG",
+        "iata": null,
+        "country": "Ukraine",
+        "country_iso": "UA",
+        "callsign": "SKY CHALLENGER"
+      },
+      "origin": {
+        "country_iso_name": "BE",
+        "country_name": "Belgium",
+        "elevation": 659,
+        "iata_code": "LGG",
+        "icao_code": "EBLG",
+        "latitude": 50.6374,
+        "longitude": 5.44322,
+        "municipality": "Li\u00e8ge",
+        "name": "Li\u00e8ge Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      }
+    }
+  },
+  "TOM8JY": {
+    "time": 1798354236.0674903,
+    "route": {
+      "callsign": "TOM8JY",
+      "callsign_icao": "TOM8JY",
+      "callsign_iata": "BY8JY",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GR",
+        "country_name": "Greece",
+        "elevation": 6,
+        "iata_code": "CFU",
+        "icao_code": "LGKR",
+        "latitude": 39.6019,
+        "longitude": 19.9117,
+        "municipality": "Kerkyra Island",
+        "name": "Ioannis Kapodistrias International Airport"
       }
     }
   }
