@@ -22699,7 +22699,7 @@
     }
   },
   "BAW216": {
-    "time": 1798264240.8908823,
+    "time": 1798350944.2772686,
     "route": {
       "callsign": "BAW216",
       "callsign_icao": "BAW216",
@@ -24447,7 +24447,7 @@
     }
   },
   "VIR104L": {
-    "time": 1798264240.8908823,
+    "time": 1798350944.2772686,
     "route": {
       "callsign": "VIR104L",
       "callsign_icao": "VIR104L",
@@ -24675,7 +24675,7 @@
     }
   },
   "UAL918": {
-    "time": 1798181140.4879372,
+    "time": 1798350944.2772686,
     "route": {
       "callsign": "UAL918",
       "callsign_icao": "UAL918",
@@ -25352,7 +25352,7 @@
     }
   },
   "BAW212": {
-    "time": 1798264240.8908823,
+    "time": 1798350944.2772686,
     "route": {
       "callsign": "BAW212",
       "callsign_icao": "BAW212",
@@ -163348,44 +163348,6 @@
       }
     }
   },
-  "AAL174P": {
-    "time": 1797746133.151189,
-    "route": {
-      "callsign": "AAL174P",
-      "callsign_icao": "AAL174P",
-      "callsign_iata": "AA174P",
-      "airline": {
-        "name": "American Airlines",
-        "icao": "AAL",
-        "iata": "AA",
-        "country": "United States",
-        "country_iso": "US",
-        "callsign": "AMERICAN"
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 435,
-        "iata_code": "RDU",
-        "icao_code": "KRDU",
-        "latitude": 35.8776,
-        "longitude": -78.7875,
-        "municipality": "Raleigh/Durham",
-        "name": "Raleigh Durham International Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 83,
-        "iata_code": "LHR",
-        "icao_code": "EGLL",
-        "latitude": 51.4706,
-        "longitude": -0.46194,
-        "municipality": "London",
-        "name": "London Heathrow Airport"
-      }
-    }
-  },
   "UAL748": {
     "time": 1797746745.935783,
     "route": {
@@ -226794,6 +226756,82 @@
         "longitude": 23.9445,
         "municipality": "Athens",
         "name": "Athens Eleftherios Venizelos International Airport"
+      }
+    }
+  },
+  "TRA15Y": {
+    "time": 1798350944.2772686,
+    "route": {
+      "callsign": "TRA15Y",
+      "callsign_icao": "TRA15Y",
+      "callsign_iata": "HV15Y",
+      "airline": {
+        "name": "Transavia Holland",
+        "icao": "TRA",
+        "iata": "HV",
+        "country": "Netherlands",
+        "country_iso": "NL",
+        "callsign": "TRANSAVIA"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -15,
+        "iata_code": "RTM",
+        "icao_code": "EHRD",
+        "latitude": 51.9569,
+        "longitude": 4.43722,
+        "municipality": "Rotterdam",
+        "name": "Rotterdam The Hague Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 468,
+        "iata_code": "GRO",
+        "icao_code": "LEGE",
+        "latitude": 41.901,
+        "longitude": 2.76055,
+        "municipality": "Girona",
+        "name": "Girona-Costa Brava Airport"
+      }
+    }
+  },
+  "DAL206": {
+    "time": 1798350944.2772686,
+    "route": {
+      "callsign": "DAL206",
+      "callsign_icao": "DAL206",
+      "callsign_iata": "DL206",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 645,
+        "iata_code": "DTW",
+        "icao_code": "KDTW",
+        "latitude": 42.2124,
+        "longitude": -83.3534,
+        "municipality": "Detroit",
+        "name": "Detroit Metropolitan Wayne County Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 13,
+        "iata_code": "FCO",
+        "icao_code": "LIRF",
+        "latitude": 41.80453,
+        "longitude": 12.252,
+        "municipality": "Rome",
+        "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
       }
     }
   }
