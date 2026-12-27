@@ -22471,7 +22471,7 @@
     }
   },
   "BEL52B": {
-    "time": 1798181728.1572003,
+    "time": 1798349729.442392,
     "route": {
       "callsign": "BEL52B",
       "callsign_icao": "BEL52B",
@@ -163310,44 +163310,6 @@
       }
     }
   },
-  "ACA886": {
-    "time": 1797744651.119501,
-    "route": {
-      "callsign": "ACA886",
-      "callsign_icao": "ACA886",
-      "callsign_iata": "AC886",
-      "airline": {
-        "name": "Air Canada",
-        "icao": "ACA",
-        "iata": "AC",
-        "country": "Canada",
-        "country_iso": "CA",
-        "callsign": "AIR CANADA"
-      },
-      "origin": {
-        "country_iso_name": "CA",
-        "country_name": "Canada",
-        "elevation": 569,
-        "iata_code": "YYZ",
-        "icao_code": "CYYZ",
-        "latitude": 43.6772,
-        "longitude": -79.6306,
-        "municipality": "Toronto",
-        "name": "Lester B. Pearson International Airport"
-      },
-      "destination": {
-        "country_iso_name": "AT",
-        "country_name": "Austria",
-        "elevation": 600,
-        "iata_code": "VIE",
-        "icao_code": "LOWW",
-        "latitude": 48.1103,
-        "longitude": 16.5697,
-        "municipality": "Vienna",
-        "name": "Vienna International Airport"
-      }
-    }
-  },
   "TRA65R": {
     "time": 1797745548.6249135,
     "route": {
@@ -226756,6 +226718,44 @@
         "longitude": 51.60806,
         "municipality": "Doha",
         "name": "Hamad International Airport"
+      }
+    }
+  },
+  "DAL228": {
+    "time": 1798349729.442392,
+    "route": {
+      "callsign": "DAL228",
+      "callsign_icao": "DAL228",
+      "callsign_iata": "DL228",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 896,
+        "iata_code": "CVG",
+        "icao_code": "KCVG",
+        "latitude": 39.0488,
+        "longitude": -84.6678,
+        "municipality": "Cincinnati / Covington",
+        "name": "Cincinnati Northern Kentucky International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
