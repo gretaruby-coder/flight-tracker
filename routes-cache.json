@@ -3178,7 +3178,7 @@
     }
   },
   "EIN715": {
-    "time": 1798381237.8308225,
+    "time": 1798467933.5803077,
     "route": {
       "callsign": "EIN715",
       "callsign_icao": "EIN715",
@@ -4121,7 +4121,7 @@
     }
   },
   "BAW341": {
-    "time": 1798376462.4550962,
+    "time": 1798467933.5803077,
     "route": {
       "callsign": "BAW341",
       "callsign_icao": "BAW341",
@@ -5337,7 +5337,7 @@
     }
   },
   "BAW4LV": {
-    "time": 1798380060.3289707,
+    "time": 1798467933.5803077,
     "route": {
       "callsign": "BAW4LV",
       "callsign_icao": "BAW4LV",
@@ -8705,7 +8705,7 @@
     }
   },
   "BAW3ZL": {
-    "time": 1798294238.6870441,
+    "time": 1798467933.5803077,
     "route": {
       "callsign": "BAW3ZL",
       "callsign_icao": "BAW3ZL",
@@ -52415,7 +52415,7 @@
     }
   },
   "RYR2PY": {
-    "time": 1798291533.2547154,
+    "time": 1798467933.5803077,
     "route": {
       "callsign": "RYR2PY",
       "callsign_icao": "RYR2PY",
@@ -91520,7 +91520,7 @@
     }
   },
   "RYR61VA": {
-    "time": 1798328736.965665,
+    "time": 1798467933.5803077,
     "route": {
       "callsign": "RYR61VA",
       "callsign_icao": "RYR61VA",
@@ -110769,7 +110769,7 @@
     }
   },
   "MSR5531": {
-    "time": 1798375236.5746841,
+    "time": 1798467933.5803077,
     "route": {
       "callsign": "MSR5531",
       "callsign_icao": "MSR5531",
@@ -220958,6 +220958,75 @@
         "longitude": -2.19551,
         "municipality": "Saint Helier",
         "name": "Jersey Airport"
+      }
+    }
+  },
+  "EXS53GC": {
+    "time": 1798467933.5803077,
+    "route": {
+      "callsign": "EXS53GC",
+      "callsign_icao": "EXS53GC",
+      "callsign_iata": "LS53GC",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "NJE3LV": {
+    "time": 1798467933.5803077,
+    "route": {
+      "callsign": "NJE3LV",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 502,
+        "iata_code": "ORK",
+        "icao_code": "EICK",
+        "latitude": 51.8413,
+        "longitude": -8.49111,
+        "municipality": "Cork",
+        "name": "Cork Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 598,
+        "iata_code": "BQH",
+        "icao_code": "EGKB",
+        "latitude": 51.3308,
+        "longitude": 0.0325,
+        "municipality": "London",
+        "name": "London Biggin Hill Airport"
       }
     }
   }
