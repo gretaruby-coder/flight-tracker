@@ -5109,7 +5109,7 @@
     }
   },
   "SVA120": {
-    "time": 1798382737.2218049,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "SVA120",
       "callsign_icao": "SVA120",
@@ -9427,7 +9427,7 @@
     }
   },
   "KAL907": {
-    "time": 1798387845.3620486,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "KAL907",
       "callsign_icao": "KAL907",
@@ -42248,7 +42248,7 @@
     }
   },
   "RYR719": {
-    "time": 1798302037.436081,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "RYR719",
       "callsign_icao": "RYR719",
@@ -67539,7 +67539,7 @@
     }
   },
   "EWG7463": {
-    "time": 1798388138.03734,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "EWG7463",
       "callsign_icao": "EWG7463",
@@ -94750,7 +94750,7 @@
     }
   },
   "IBE07BP": {
-    "time": 1798302330.4985654,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "IBE07BP",
       "callsign_icao": "IBE07BP",
@@ -97289,7 +97289,7 @@
     }
   },
   "RYR57MH": {
-    "time": 1798311042.7987285,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "RYR57MH",
       "callsign_icao": "RYR57MH",
@@ -120908,7 +120908,7 @@
     }
   },
   "EZY27FZ": {
-    "time": 1798305342.6258366,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "EZY27FZ",
       "callsign_icao": "EZY27FZ",
@@ -136569,7 +136569,7 @@
     }
   },
   "NSZ5PF": {
-    "time": 1797869745.0529678,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "NSZ5PF",
       "callsign_icao": "NSZ5PF",
@@ -177230,7 +177230,7 @@
     }
   },
   "RYR86VC": {
-    "time": 1798044931.3223548,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "RYR86VC",
       "callsign_icao": "RYR86VC",
@@ -209585,7 +209585,7 @@
     }
   },
   "N10CD": {
-    "time": 1798381850.188855,
+    "time": 1798474845.3226378,
     "route": {
       "callsign": "N10CD",
       "callsign_icao": null,
@@ -220837,6 +220837,82 @@
         "longitude": -8.49111,
         "municipality": "Cork",
         "name": "Cork Airport"
+      }
+    }
+  },
+  "CFE33V": {
+    "time": 1798474845.3226378,
+    "route": {
+      "callsign": "CFE33V",
+      "callsign_icao": "CFE33V",
+      "callsign_iata": "CJ33V",
+      "airline": {
+        "name": "BA CityFlyer",
+        "icao": "CFE",
+        "iata": "CJ",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "FLYER"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 19,
+        "iata_code": "LCY",
+        "icao_code": "EGLC",
+        "latitude": 51.5053,
+        "longitude": 0.05528,
+        "municipality": "London",
+        "name": "London City Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "EXS54GH": {
+    "time": 1798474845.3226378,
+    "route": {
+      "callsign": "EXS54GH",
+      "callsign_icao": "EXS54GH",
+      "callsign_iata": "LS54GH",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
