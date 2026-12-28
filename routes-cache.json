@@ -7724,7 +7724,7 @@
     }
   },
   "KLC23R": {
-    "time": 1798390865.3654516,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "KLC23R",
       "callsign_icao": "KLC23R",
@@ -7952,7 +7952,7 @@
     }
   },
   "SAS527": {
-    "time": 1798389330.143682,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "SAS527",
       "callsign_icao": "SAS527",
@@ -10681,7 +10681,7 @@
     }
   },
   "EFW53CV": {
-    "time": 1798310442.9992235,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "EFW53CV",
       "callsign_icao": "EFW53CV",
@@ -63967,7 +63967,7 @@
     }
   },
   "RYR15SU": {
-    "time": 1798379138.917008,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "RYR15SU",
       "callsign_icao": "RYR15SU",
@@ -68489,7 +68489,7 @@
     }
   },
   "EZY94UJ": {
-    "time": 1798306847.0110042,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "EZY94UJ",
       "callsign_icao": "EZY94UJ",
@@ -99341,7 +99341,7 @@
     }
   },
   "EZY35RV": {
-    "time": 1798307436.2084298,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "EZY35RV",
       "callsign_icao": "EZY35RV",
@@ -124569,7 +124569,7 @@
     }
   },
   "VLG4KA": {
-    "time": 1798216254.1086056,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "VLG4KA",
       "callsign_icao": "VLG4KA",
@@ -136531,7 +136531,7 @@
     }
   },
   "RYR602E": {
-    "time": 1798278635.884287,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "RYR602E",
       "callsign_icao": "RYR602E",
@@ -180087,7 +180087,7 @@
     }
   },
   "RYR29NN": {
-    "time": 1798296341.72331,
+    "time": 1798477269.4319184,
     "route": {
       "callsign": "RYR29NN",
       "callsign_icao": "RYR29NN",
@@ -220882,6 +220882,113 @@
         "longitude": 7.26389,
         "municipality": "Frankfurt am Main",
         "name": "Frankfurt-Hahn Airport"
+      }
+    }
+  },
+  "EZY58NY": {
+    "time": 1798477269.4319184,
+    "route": {
+      "callsign": "EZY58NY",
+      "callsign_icao": "EZY58NY",
+      "callsign_iata": "U258NY",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 24,
+        "iata_code": "FAO",
+        "icao_code": "LPFR",
+        "latitude": 37.0144,
+        "longitude": -7.96591,
+        "municipality": "Faro",
+        "name": "Faro Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
+      }
+    }
+  },
+  "NJE7TV": {
+    "time": 1798477269.4319184,
+    "route": {
+      "callsign": "NJE7TV",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1947,
+        "iata_code": "OBF",
+        "icao_code": "EDMO",
+        "latitude": 48.0814,
+        "longitude": 11.2831,
+        "municipality": "We\u00dfling",
+        "name": "Oberpfaffenhofen Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "RYR8833": {
+    "time": 1798477269.4319184,
+    "route": {
+      "callsign": "RYR8833",
+      "callsign_icao": "RYR8833",
+      "callsign_iata": "FR8833",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 1998,
+        "iata_code": "MAD",
+        "icao_code": "LEMD",
+        "latitude": 40.47193,
+        "longitude": -3.56264,
+        "municipality": "Madrid",
+        "name": "Adolfo Su\u00e1rez Madrid\u2013Barajas Airport"
       }
     }
   }
