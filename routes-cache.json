@@ -22547,7 +22547,7 @@
     }
   },
   "BAW78": {
-    "time": 1798346741.4945352,
+    "time": 1798433154.3359854,
     "route": {
       "callsign": "BAW78",
       "callsign_icao": "BAW78",
@@ -43658,7 +43658,7 @@
     }
   },
   "AAL70": {
-    "time": 1798272953.3561118,
+    "time": 1798433154.3359854,
     "route": {
       "callsign": "AAL70",
       "callsign_icao": "AAL70",
@@ -222534,6 +222534,82 @@
         "longitude": 12.252,
         "municipality": "Rome",
         "name": "Rome\u2013Fiumicino Leonardo da Vinci International Airport"
+      }
+    }
+  },
+  "AFR327": {
+    "time": 1798433154.3359854,
+    "route": {
+      "callsign": "AFR327",
+      "callsign_icao": "AFR327",
+      "callsign_iata": "AF327",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "CA",
+        "country_name": "Canada",
+        "elevation": 374,
+        "iata_code": "YOW",
+        "icao_code": "CYOW",
+        "latitude": 45.3225,
+        "longitude": -75.6692,
+        "municipality": "Ottawa",
+        "name": "Ottawa Macdonald-Cartier International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "DAL82": {
+    "time": 1798433154.3359854,
+    "route": {
+      "callsign": "DAL82",
+      "callsign_icao": "DAL82",
+      "callsign_iata": "DL82",
+      "airline": {
+        "name": "Delta Air Lines",
+        "icao": "DAL",
+        "iata": "DL",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DELTA"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 1026,
+        "iata_code": "ATL",
+        "icao_code": "KATL",
+        "latitude": 33.6367,
+        "longitude": -84.4281,
+        "municipality": "Atlanta",
+        "name": "Hartsfield Jackson Atlanta International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
       }
     }
   }
