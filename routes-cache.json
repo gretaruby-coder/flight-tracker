@@ -40355,7 +40355,7 @@
     }
   },
   "BAW969H": {
-    "time": 1798398638.44857,
+    "time": 1798485342.838054,
     "route": {
       "callsign": "BAW969H",
       "callsign_icao": "BAW969H",
@@ -45140,7 +45140,7 @@
     }
   },
   "BAW992G": {
-    "time": 1798317051.034667,
+    "time": 1798485342.838054,
     "route": {
       "callsign": "BAW992G",
       "callsign_icao": "BAW992G",
@@ -49983,7 +49983,7 @@
     }
   },
   "BAW869": {
-    "time": 1798322144.7314713,
+    "time": 1798485342.838054,
     "route": {
       "callsign": "BAW869",
       "callsign_icao": "BAW869",
@@ -112289,7 +112289,7 @@
     }
   },
   "BAW42Y": {
-    "time": 1798312852.1958175,
+    "time": 1798485342.838054,
     "route": {
       "callsign": "BAW42Y",
       "callsign_icao": "BAW42Y",
@@ -114417,7 +114417,7 @@
     }
   },
   "EXS17HE": {
-    "time": 1798318873.5664206,
+    "time": 1798485342.838054,
     "route": {
       "callsign": "EXS17HE",
       "callsign_icao": "EXS17HE",
@@ -115595,7 +115595,7 @@
     }
   },
   "EZS52RB": {
-    "time": 1798312541.0420144,
+    "time": 1798485342.838054,
     "route": {
       "callsign": "EZS52RB",
       "callsign_icao": "EZS52RB",
@@ -123377,44 +123377,6 @@
         "longitude": -9.13592,
         "municipality": "Lisbon",
         "name": "Humberto Delgado Airport (Lisbon Portela Airport)"
-      }
-    }
-  },
-  "RYR4HV": {
-    "time": 1797880243.073439,
-    "route": {
-      "callsign": "RYR4HV",
-      "callsign_icao": "RYR4HV",
-      "callsign_iata": "FR4HV",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "BG",
-        "country_name": "Bulgaria",
-        "elevation": 1742,
-        "iata_code": "SOF",
-        "icao_code": "LBSF",
-        "latitude": 42.69669,
-        "longitude": 23.41144,
-        "municipality": "Sofia",
-        "name": "Sofia Airport"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 135,
-        "iata_code": "EDI",
-        "icao_code": "EGPH",
-        "latitude": 55.95015,
-        "longitude": -3.37229,
-        "municipality": "Edinburgh",
-        "name": "Edinburgh Airport"
       }
     }
   },
@@ -220143,6 +220105,82 @@
         "longitude": 0.05528,
         "municipality": "London",
         "name": "London City Airport"
+      }
+    }
+  },
+  "VLG89EQ": {
+    "time": 1798485342.838054,
+    "route": {
+      "callsign": "VLG89EQ",
+      "callsign_icao": "VLG89EQ",
+      "callsign_iata": "VY89EQ",
+      "airline": {
+        "name": "Vueling Airlines",
+        "icao": "VLG",
+        "iata": "VY",
+        "country": "Spain",
+        "country_iso": "ES",
+        "callsign": "VUELING"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 12,
+        "iata_code": "BCN",
+        "icao_code": "LEBL",
+        "latitude": 41.2971,
+        "longitude": 2.07846,
+        "municipality": "Barcelona",
+        "name": "Josep Tarradellas Barcelona-El Prat Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "RUK5579": {
+    "time": 1798485342.838054,
+    "route": {
+      "callsign": "RUK5579",
+      "callsign_icao": "RUK5579",
+      "callsign_iata": "RK5579",
+      "airline": {
+        "name": "Ryanair UK",
+        "icao": "RUK",
+        "iata": "RK",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 135,
+        "iata_code": "EDI",
+        "icao_code": "EGPH",
+        "latitude": 55.95015,
+        "longitude": -3.37229,
+        "municipality": "Edinburgh",
+        "name": "Edinburgh Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 142,
+        "iata_code": "ALC",
+        "icao_code": "LEAL",
+        "latitude": 38.2822,
+        "longitude": -0.55816,
+        "municipality": "Alicante",
+        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
       }
     }
   }
