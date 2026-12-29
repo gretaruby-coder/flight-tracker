@@ -3551,7 +3551,7 @@
     }
   },
   "BAW844": {
-    "time": 1798447241.377727,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "BAW844",
       "callsign_icao": "BAW844",
@@ -27466,7 +27466,7 @@
     }
   },
   "MSR783": {
-    "time": 1798362646.3818078,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "MSR783",
       "callsign_icao": "MSR783",
@@ -28568,7 +28568,7 @@
     }
   },
   "KLM81E": {
-    "time": 1798446946.079533,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "KLM81E",
       "callsign_icao": "KLM81E",
@@ -31981,7 +31981,7 @@
     }
   },
   "AUR601Y": {
-    "time": 1798362646.3818078,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "AUR601Y",
       "callsign_icao": "AUR601Y",
@@ -43582,7 +43582,7 @@
     }
   },
   "BAW568J": {
-    "time": 1798365038.1385524,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "BAW568J",
       "callsign_icao": "BAW568J",
@@ -51731,7 +51731,7 @@
     }
   },
   "EXS4EC": {
-    "time": 1798382436.0576322,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "EXS4EC",
       "callsign_icao": "EXS4EC",
@@ -54695,7 +54695,7 @@
     }
   },
   "EZY359Z": {
-    "time": 1798360529.4267013,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "EZY359Z",
       "callsign_icao": "EZY359Z",
@@ -86352,7 +86352,7 @@
     }
   },
   "WMT1XF": {
-    "time": 1798362065.1918976,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "WMT1XF",
       "callsign_icao": "WMT1XF",
@@ -122103,7 +122103,7 @@
     }
   },
   "ETD8NY": {
-    "time": 1798447241.377727,
+    "time": 1798533644.6375813,
     "route": {
       "callsign": "ETD8NY",
       "callsign_icao": "ETD8NY",
@@ -141200,44 +141200,6 @@
         "longitude": 103.994,
         "municipality": "Singapore",
         "name": "Singapore Changi Airport"
-      }
-    }
-  },
-  "KLM45J": {
-    "time": 1797928532.751893,
-    "route": {
-      "callsign": "KLM45J",
-      "callsign_icao": "KLM45J",
-      "callsign_iata": "KL45J",
-      "airline": {
-        "name": "KLM Royal Dutch Airlines",
-        "icao": "KLM",
-        "iata": "KL",
-        "country": "Netherlands",
-        "country_iso": "NL",
-        "callsign": "KLM"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 26,
-        "iata_code": "GLA",
-        "icao_code": "EGPF",
-        "latitude": 55.8719,
-        "longitude": -4.43306,
-        "municipality": "Paisley, Renfrewshire",
-        "name": "Glasgow International Airport"
       }
     }
   },
@@ -219293,6 +219255,82 @@
         "longitude": 4.76389,
         "municipality": "Amsterdam",
         "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "MPH6121": {
+    "time": 1798533644.6375813,
+    "route": {
+      "callsign": "MPH6121",
+      "callsign_icao": "MPH6121",
+      "callsign_iata": "MP6121",
+      "airline": {
+        "name": "Martinair",
+        "icao": "MPH",
+        "iata": "MP",
+        "country": "Netherlands",
+        "country_iso": "NL",
+        "callsign": "MARTINAIR"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
+      }
+    }
+  },
+  "VKG552": {
+    "time": 1798533644.6375813,
+    "route": {
+      "callsign": "VKG552",
+      "callsign_icao": "VKG552",
+      "callsign_iata": "552",
+      "airline": {
+        "name": "SunClass Airlines",
+        "icao": "VKG",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": "VIKING"
+      },
+      "origin": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 681,
+        "iata_code": "OSL",
+        "icao_code": "ENGM",
+        "latitude": 60.1939,
+        "longitude": 11.1004,
+        "municipality": "Oslo",
+        "name": "Oslo Airport, Gardermoen"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
       }
     }
   }
