@@ -31031,7 +31031,7 @@
     }
   },
   "BAW825": {
-    "time": 1798450538.5340562,
+    "time": 1798537543.0543156,
     "route": {
       "callsign": "BAW825",
       "callsign_icao": "BAW825",
@@ -57241,7 +57241,7 @@
     }
   },
   "VLG4VR": {
-    "time": 1798365928.2364259,
+    "time": 1798537543.0543156,
     "route": {
       "callsign": "VLG4VR",
       "callsign_icao": "VLG4VR",
@@ -58267,7 +58267,7 @@
     }
   },
   "EZY63QR": {
-    "time": 1798370436.3037784,
+    "time": 1798537543.0543156,
     "route": {
       "callsign": "EZY63QR",
       "callsign_icao": "EZY63QR",
@@ -77215,7 +77215,7 @@
     }
   },
   "VIR12E": {
-    "time": 1798447841.208282,
+    "time": 1798537543.0543156,
     "route": {
       "callsign": "VIR12E",
       "callsign_icao": "VIR12E",
@@ -97859,7 +97859,7 @@
     }
   },
   "EZY82WR": {
-    "time": 1798389053.0370498,
+    "time": 1798537543.0543156,
     "route": {
       "callsign": "EZY82WR",
       "callsign_icao": "EZY82WR",
@@ -132095,44 +132095,6 @@
         "longitude": -4.49911,
         "municipality": "M\u00e1laga",
         "name": "M\u00e1laga-Costa del Sol Airport"
-      }
-    }
-  },
-  "NSZ2876": {
-    "time": 1797932740.370019,
-    "route": {
-      "callsign": "NSZ2876",
-      "callsign_icao": "NSZ2876",
-      "callsign_iata": "D82876",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "FI",
-        "country_name": "Finland",
-        "elevation": 179,
-        "iata_code": "HEL",
-        "icao_code": "EFHK",
-        "latitude": 60.3172,
-        "longitude": 24.9633,
-        "municipality": "Helsinki",
-        "name": "Helsinki Vantaa Airport"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 209,
-        "iata_code": "TFS",
-        "icao_code": "GCTS",
-        "latitude": 28.0445,
-        "longitude": -16.5725,
-        "municipality": "Tenerife",
-        "name": "Tenerife Sur Airport"
       }
     }
   },
@@ -219055,6 +219017,82 @@
         "longitude": 24.0848,
         "municipality": "Kaunas",
         "name": "Kaunas International Airport"
+      }
+    }
+  },
+  "LOT6309": {
+    "time": 1798537543.0543156,
+    "route": {
+      "callsign": "LOT6309",
+      "callsign_icao": "LOT6309",
+      "callsign_iata": "LO6309",
+      "airline": {
+        "name": "LOT Polish Airlines",
+        "icao": "LOT",
+        "iata": "LO",
+        "country": "Poland",
+        "country_iso": "PL",
+        "callsign": "POLLOT"
+      },
+      "origin": {
+        "country_iso_name": "PL",
+        "country_name": "Poland",
+        "elevation": 362,
+        "iata_code": "WAW",
+        "icao_code": "EPWA",
+        "latitude": 52.1657,
+        "longitude": 20.9671,
+        "municipality": "Warsaw",
+        "name": "Warsaw Chopin Airport"
+      },
+      "destination": {
+        "country_iso_name": "DO",
+        "country_name": "Dominican Republic",
+        "elevation": 47,
+        "iata_code": "PUJ",
+        "icao_code": "MDPC",
+        "latitude": 18.5674,
+        "longitude": -68.3634,
+        "municipality": "Punta Cana",
+        "name": "Punta Cana International Airport"
+      }
+    }
+  },
+  "HOP99YF": {
+    "time": 1798537543.0543156,
+    "route": {
+      "callsign": "HOP99YF",
+      "callsign_icao": "HOP99YF",
+      "callsign_iata": "A599YF",
+      "airline": {
+        "name": "Air France Hop",
+        "icao": "HOP",
+        "iata": "A5",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "Airfrans"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 266,
+        "iata_code": "NCL",
+        "icao_code": "EGNT",
+        "latitude": 55.0375,
+        "longitude": -1.69167,
+        "municipality": "Newcastle",
+        "name": "Newcastle Airport"
       }
     }
   }
