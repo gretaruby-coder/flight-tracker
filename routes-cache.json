@@ -3665,7 +3665,7 @@
     }
   },
   "SAS52C": {
-    "time": 1798466134.0792499,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "SAS52C",
       "callsign_icao": "SAS52C",
@@ -4311,7 +4311,7 @@
     }
   },
   "TAP1359": {
-    "time": 1798380939.3482814,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "TAP1359",
       "callsign_icao": "TAP1359",
@@ -28036,7 +28036,7 @@
     }
   },
   "BAW366U": {
-    "time": 1798465240.0237134,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "BAW366U",
       "callsign_icao": "BAW366U",
@@ -39032,7 +39032,7 @@
     }
   },
   "BAW82": {
-    "time": 1798380060.3289707,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "BAW82",
       "callsign_icao": "BAW82",
@@ -62219,7 +62219,7 @@
     }
   },
   "EZY46FM": {
-    "time": 1798461054.519486,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "EZY46FM",
       "callsign_icao": "EZY46FM",
@@ -78994,7 +78994,7 @@
     }
   },
   "BAW5HL": {
-    "time": 1798464930.9489372,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "BAW5HL",
       "callsign_icao": "BAW5HL",
@@ -90912,7 +90912,7 @@
     }
   },
   "EZY42PM": {
-    "time": 1798388138.03734,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "EZY42PM",
       "callsign_icao": "EZY42PM",
@@ -106748,7 +106748,7 @@
     }
   },
   "RYR74AA": {
-    "time": 1798297534.3468077,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "RYR74AA",
       "callsign_icao": "RYR74AA",
@@ -125702,7 +125702,7 @@
     }
   },
   "EZS95PR": {
-    "time": 1798384553.5400739,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "EZS95PR",
       "callsign_icao": "EZS95PR",
@@ -136687,7 +136687,7 @@
     }
   },
   "CLX5162": {
-    "time": 1797968129.8040953,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "CLX5162",
       "callsign_icao": "CLX5162",
@@ -141705,44 +141705,6 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
-      }
-    }
-  },
-  "SWR72": {
-    "time": 1797948063.1782372,
-    "route": {
-      "callsign": "SWR72",
-      "callsign_icao": "SWR72",
-      "callsign_iata": "LX72",
-      "airline": {
-        "name": "Swiss International Air Lines",
-        "icao": "SWR",
-        "iata": "LX",
-        "country": "Switzerland",
-        "country_iso": "CH",
-        "callsign": "SWISS"
-      },
-      "origin": {
-        "country_iso_name": "CH",
-        "country_name": "Switzerland",
-        "elevation": 1417,
-        "iata_code": "ZRH",
-        "icao_code": "LSZH",
-        "latitude": 47.45806,
-        "longitude": 8.54806,
-        "municipality": "Zurich",
-        "name": "Z\u00fcrich Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 312,
-        "iata_code": "IAD",
-        "icao_code": "KIAD",
-        "latitude": 38.9445,
-        "longitude": -77.4558,
-        "municipality": "Washington",
-        "name": "Washington Dulles International Airport"
       }
     }
   },
@@ -206550,7 +206512,7 @@
     }
   },
   "EXS46H": {
-    "time": 1798407637.1108332,
+    "time": 1798552863.8776152,
     "route": {
       "callsign": "EXS46H",
       "callsign_icao": "EXS46H",
@@ -218075,6 +218037,44 @@
         "longitude": 20.8843,
         "municipality": "Zakynthos Island",
         "name": "Zakynthos International Airport \"Dionysios Solomos\""
+      }
+    }
+  },
+  "EZY482H": {
+    "time": 1798552863.8776152,
+    "route": {
+      "callsign": "EZY482H",
+      "callsign_icao": "EZY482H",
+      "callsign_iata": "U2482H",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 135,
+        "iata_code": "EDI",
+        "icao_code": "EGPH",
+        "latitude": 55.95015,
+        "longitude": -3.37229,
+        "municipality": "Edinburgh",
+        "name": "Edinburgh Airport"
       }
     }
   }
