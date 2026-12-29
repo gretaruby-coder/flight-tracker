@@ -219492,5 +219492,81 @@
         "name": "London Stansted Airport"
       }
     }
+  },
+  "HYS102": {
+    "time": 1798514440.1652503,
+    "route": {
+      "callsign": "HYS102",
+      "callsign_icao": "HYS102",
+      "callsign_iata": "102",
+      "airline": {
+        "name": "HiSky Europe",
+        "icao": "HYS",
+        "iata": null,
+        "country": "Romania",
+        "country_iso": "RO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "RO",
+        "country_name": "Romania",
+        "elevation": 314,
+        "iata_code": "OTP",
+        "icao_code": "LROP",
+        "latitude": 44.57111,
+        "longitude": 26.085,
+        "municipality": "Bucharest",
+        "name": "Henri Coand\u0103 International Airport"
+      }
+    }
+  },
+  "AFR1U": {
+    "time": 1798514440.1652503,
+    "route": {
+      "callsign": "AFR1U",
+      "callsign_icao": "AFR1U",
+      "callsign_iata": "AF1U",
+      "airline": {
+        "name": "Air France",
+        "icao": "AFR",
+        "iata": "AF",
+        "country": "France",
+        "country_iso": "FR",
+        "callsign": "AIRFRANS"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 392,
+        "iata_code": "CDG",
+        "icao_code": "LFPG",
+        "latitude": 49.0128,
+        "longitude": 2.55,
+        "municipality": "Paris",
+        "name": "Charles de Gaulle International Airport"
+      }
+    }
   }
 }
