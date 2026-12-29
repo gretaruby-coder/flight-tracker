@@ -160796,44 +160796,6 @@
       }
     }
   },
-  "HYS102": {
-    "time": 1797905741.4909303,
-    "route": {
-      "callsign": "HYS102",
-      "callsign_icao": "HYS102",
-      "callsign_iata": "102",
-      "airline": {
-        "name": "HiSky Europe",
-        "icao": "HYS",
-        "iata": null,
-        "country": "Romania",
-        "country_iso": "RO",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 13,
-        "iata_code": "JFK",
-        "icao_code": "KJFK",
-        "latitude": 40.6398,
-        "longitude": -73.7789,
-        "municipality": "New York",
-        "name": "John F Kennedy International Airport"
-      },
-      "destination": {
-        "country_iso_name": "RO",
-        "country_name": "Romania",
-        "elevation": 314,
-        "iata_code": "OTP",
-        "icao_code": "LROP",
-        "latitude": 44.57111,
-        "longitude": 26.085,
-        "municipality": "Bucharest",
-        "name": "Henri Coand\u0103 International Airport"
-      }
-    }
-  },
   "EZY8742": {
     "time": 1797908462.7336023,
     "route": {
@@ -219479,6 +219441,44 @@
         "longitude": -87.9048,
         "municipality": "Chicago",
         "name": "Chicago O'Hare International Airport"
+      },
+      "destination": {
+        "country_iso_name": "AE",
+        "country_name": "United Arab Emirates",
+        "elevation": 88,
+        "iata_code": "AUH",
+        "icao_code": "OMAA",
+        "latitude": 24.44376,
+        "longitude": 54.65172,
+        "municipality": "Abu Dhabi",
+        "name": "Abu Dhabi International Airport"
+      }
+    }
+  },
+  "ETD16": {
+    "time": 1798510838.3502717,
+    "route": {
+      "callsign": "ETD16",
+      "callsign_icao": "ETD16",
+      "callsign_iata": "EY16",
+      "airline": {
+        "name": "Etihad Airways",
+        "icao": "ETD",
+        "iata": "EY",
+        "country": "United Arab Emirates",
+        "country_iso": "AE",
+        "callsign": "ETIHAD"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 748,
+        "iata_code": "CLT",
+        "icao_code": "KCLT",
+        "latitude": 35.214,
+        "longitude": -80.9431,
+        "municipality": "Charlotte",
+        "name": "Charlotte Douglas International Airport"
       },
       "destination": {
         "country_iso_name": "AE",
