@@ -30658,7 +30658,7 @@
     }
   },
   "BAW879": {
-    "time": 1798538745.7488983,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "BAW879",
       "callsign_icao": "BAW879",
@@ -31304,7 +31304,7 @@
     }
   },
   "AAL731": {
-    "time": 1798453241.0713272,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "AAL731",
       "callsign_icao": "AAL731",
@@ -32634,7 +32634,7 @@
     }
   },
   "KLM35B": {
-    "time": 1798454740.9072566,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "KLM35B",
       "callsign_icao": "KLM35B",
@@ -32938,7 +32938,7 @@
     }
   },
   "BAW139": {
-    "time": 1798453857.411643,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "BAW139",
       "callsign_icao": "BAW139",
@@ -33090,7 +33090,7 @@
     }
   },
   "KLM30V": {
-    "time": 1798453532.4151032,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "KLM30V",
       "callsign_icao": "KLM30V",
@@ -43817,7 +43817,7 @@
     }
   },
   "SIA314": {
-    "time": 1798447538.8398314,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "SIA314",
       "callsign_icao": "SIA314",
@@ -44235,7 +44235,7 @@
     }
   },
   "AUR2LG": {
-    "time": 1798453532.4151032,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "AUR2LG",
       "callsign_icao": "AUR2LG",
@@ -51434,7 +51434,7 @@
     }
   },
   "EXS4EC": {
-    "time": 1798533644.6375813,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "EXS4EC",
       "callsign_icao": "EXS4EC",
@@ -97524,7 +97524,7 @@
     }
   },
   "EJU52DP": {
-    "time": 1798144529.4627383,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "EJU52DP",
       "callsign_icao": "EJU52DP",
@@ -113968,7 +113968,7 @@
     }
   },
   "VLG81TJ": {
-    "time": 1798454437.4443476,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "VLG81TJ",
       "callsign_icao": "VLG81TJ",
@@ -168023,7 +168023,7 @@
     }
   },
   "UAE8UW": {
-    "time": 1798108263.996342,
+    "time": 1798625742.7061067,
     "route": {
       "callsign": "UAE8UW",
       "callsign_icao": "UAE8UW",
@@ -216469,6 +216469,82 @@
         "longitude": -0.36833,
         "municipality": "London",
         "name": "London Luton Airport"
+      }
+    }
+  },
+  "UAL18": {
+    "time": 1798625742.7061067,
+    "route": {
+      "callsign": "UAL18",
+      "callsign_icao": "UAL18",
+      "callsign_iata": "UA18",
+      "airline": {
+        "name": "United Airlines",
+        "icao": "UAL",
+        "iata": "UA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "UNITED"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 768,
+        "iata_code": "MXP",
+        "icao_code": "LIMC",
+        "latitude": 45.6306,
+        "longitude": 8.72811,
+        "municipality": "Milan",
+        "name": "Malpensa International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
+      }
+    }
+  },
+  "PGT5AD": {
+    "time": 1798625742.7061067,
+    "route": {
+      "callsign": "PGT5AD",
+      "callsign_icao": "PGT5AD",
+      "callsign_iata": "H95AD",
+      "airline": {
+        "name": "Pegasus Airlines",
+        "icao": "PGT",
+        "iata": "H9",
+        "country": "Turkey",
+        "country_iso": "TR",
+        "callsign": "SUNTURK"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 312,
+        "iata_code": "SAW",
+        "icao_code": "LTFJ",
+        "latitude": 40.8986,
+        "longitude": 29.3092,
+        "municipality": "Pendik, Istanbul",
+        "name": "Istanbul Sabiha G\u00f6k\u00e7en International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
