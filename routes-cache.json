@@ -48546,7 +48546,7 @@
     }
   },
   "SWR431": {
-    "time": 1798536331.7509634,
+    "time": 1798623338.9733791,
     "route": {
       "callsign": "SWR431",
       "callsign_icao": "SWR431",
@@ -49762,7 +49762,7 @@
     }
   },
   "BAW946": {
-    "time": 1798452076.6084998,
+    "time": 1798623338.9733791,
     "route": {
       "callsign": "BAW946",
       "callsign_icao": "BAW946",
@@ -61618,7 +61618,7 @@
     }
   },
   "RYR8GY": {
-    "time": 1798480241.2961674,
+    "time": 1798623338.9733791,
     "route": {
       "callsign": "RYR8GY",
       "callsign_icao": "RYR8GY",
@@ -77108,7 +77108,7 @@
     }
   },
   "BAW405": {
-    "time": 1798536658.6076603,
+    "time": 1798623338.9733791,
     "route": {
       "callsign": "BAW405",
       "callsign_icao": "BAW405",
@@ -89779,7 +89779,7 @@
     }
   },
   "SWR3AX": {
-    "time": 1798451143.1882353,
+    "time": 1798623338.9733791,
     "route": {
       "callsign": "SWR3AX",
       "callsign_icao": "SWR3AX",
@@ -91185,7 +91185,7 @@
     }
   },
   "RYR157P": {
-    "time": 1798484465.2282503,
+    "time": 1798623338.9733791,
     "route": {
       "callsign": "RYR157P",
       "callsign_icao": "RYR157P",
@@ -112258,7 +112258,7 @@
     }
   },
   "EJU67VH": {
-    "time": 1798451438.0558264,
+    "time": 1798623338.9733791,
     "route": {
       "callsign": "EJU67VH",
       "callsign_icao": "EJU67VH",
@@ -216576,6 +216576,75 @@
         "longitude": 2.55,
         "municipality": "Paris",
         "name": "Charles de Gaulle International Airport"
+      }
+    }
+  },
+  "AAL9600": {
+    "time": 1798623338.9733791,
+    "route": {
+      "callsign": "AAL9600",
+      "callsign_icao": "AAL9600",
+      "callsign_iata": "AA9600",
+      "airline": {
+        "name": "American Airlines",
+        "icao": "AAL",
+        "iata": "AA",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "AMERICAN"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
+      }
+    }
+  },
+  "GBZBF": {
+    "time": 1798623338.9733791,
+    "route": {
+      "callsign": "GBZBF",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 55,
+        "iata_code": "DSA",
+        "icao_code": "EGCN",
+        "latitude": 53.48054,
+        "longitude": -1.01066,
+        "municipality": "Doncaster",
+        "name": "Robin Hood Doncaster Sheffield Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 29,
+        "iata_code": null,
+        "icao_code": "EGCM",
+        "latitude": 53.8343,
+        "longitude": -1.1955,
+        "municipality": "Church Fenton",
+        "name": "Leeds East Airport"
       }
     }
   }
