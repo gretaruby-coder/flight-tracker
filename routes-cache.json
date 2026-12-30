@@ -3178,7 +3178,7 @@
     }
   },
   "EIN715": {
-    "time": 1798467933.5803077,
+    "time": 1798639265.334963,
     "route": {
       "callsign": "EIN715",
       "callsign_icao": "EIN715",
@@ -4311,7 +4311,7 @@
     }
   },
   "TAP1359": {
-    "time": 1798552863.8776152,
+    "time": 1798639265.334963,
     "route": {
       "callsign": "TAP1359",
       "callsign_icao": "TAP1359",
@@ -111422,7 +111422,7 @@
     }
   },
   "EXS44UW": {
-    "time": 1798491934.8985271,
+    "time": 1798639265.334963,
     "route": {
       "callsign": "EXS44UW",
       "callsign_icao": "EXS44UW",
@@ -216459,6 +216459,82 @@
         "longitude": -73.7789,
         "municipality": "New York",
         "name": "John F Kennedy International Airport"
+      }
+    }
+  },
+  "SAS2801": {
+    "time": 1798639265.334963,
+    "route": {
+      "callsign": "SAS2801",
+      "callsign_icao": "SAS2801",
+      "callsign_iata": "SK2801",
+      "airline": {
+        "name": "Scandinavian Airlines System",
+        "icao": "SAS",
+        "iata": "SK",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": "SCANDINAVIAN"
+      },
+      "origin": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
+      },
+      "destination": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 374,
+        "iata_code": "LIS",
+        "icao_code": "LPPT",
+        "latitude": 38.7813,
+        "longitude": -9.13592,
+        "municipality": "Lisbon",
+        "name": "Humberto Delgado Airport (Lisbon Portela Airport)"
+      }
+    }
+  },
+  "TUA423": {
+    "time": 1798639265.334963,
+    "route": {
+      "callsign": "TUA423",
+      "callsign_icao": "TUA423",
+      "callsign_iata": "T5423",
+      "airline": {
+        "name": "Turkmenistan Airlines",
+        "icao": "TUA",
+        "iata": "T5",
+        "country": "Turkmenistan",
+        "country_iso": "TM",
+        "callsign": "TURKMENISTAN"
+      },
+      "origin": {
+        "country_iso_name": "TM",
+        "country_name": "Turkmenistan",
+        "elevation": 692,
+        "iata_code": "ASB",
+        "icao_code": "UTAA",
+        "latitude": 37.9868,
+        "longitude": 58.361,
+        "municipality": "Ashgabat",
+        "name": "Ashgabat International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 83,
+        "iata_code": "LHR",
+        "icao_code": "EGLL",
+        "latitude": 51.4706,
+        "longitude": -0.46194,
+        "municipality": "London",
+        "name": "London Heathrow Airport"
       }
     }
   }
