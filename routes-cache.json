@@ -3437,7 +3437,7 @@
     }
   },
   "UAE62T": {
-    "time": 1798472133.9140568,
+    "time": 1798638943.153135,
     "route": {
       "callsign": "UAE62T",
       "callsign_icao": "UAE62T",
@@ -5413,7 +5413,7 @@
     }
   },
   "AVA120": {
-    "time": 1798466466.729296,
+    "time": 1798638943.153135,
     "route": {
       "callsign": "AVA120",
       "callsign_icao": "AVA120",
@@ -34078,7 +34078,7 @@
     }
   },
   "BAW731": {
-    "time": 1798551940.8171196,
+    "time": 1798638943.153135,
     "route": {
       "callsign": "BAW731",
       "callsign_icao": "BAW731",
@@ -99500,7 +99500,7 @@
     }
   },
   "EZS95AT": {
-    "time": 1798469141.5722091,
+    "time": 1798638943.153135,
     "route": {
       "callsign": "EZS95AT",
       "callsign_icao": "EZS95AT",
@@ -114880,7 +114880,7 @@
     }
   },
   "EZY96JL": {
-    "time": 1798464930.9489372,
+    "time": 1798638943.153135,
     "route": {
       "callsign": "EZY96JL",
       "callsign_icao": "EZY96JL",
@@ -117236,7 +117236,7 @@
     }
   },
   "EZY57UG": {
-    "time": 1798550456.3821635,
+    "time": 1798638943.153135,
     "route": {
       "callsign": "EZY57UG",
       "callsign_icao": "EZY57UG",
@@ -160780,44 +160780,6 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
-      }
-    }
-  },
-  "BCS6700": {
-    "time": 1798034131.4178934,
-    "route": {
-      "callsign": "BCS6700",
-      "callsign_icao": "BCS6700",
-      "callsign_iata": "QY6700",
-      "airline": {
-        "name": "European Air Transport",
-        "icao": "BCS",
-        "iata": "QY",
-        "country": "Germany",
-        "country_iso": "DE",
-        "callsign": "EUROTRANS"
-      },
-      "origin": {
-        "country_iso_name": "NL",
-        "country_name": "Netherlands",
-        "elevation": -11,
-        "iata_code": "AMS",
-        "icao_code": "EHAM",
-        "latitude": 52.3086,
-        "longitude": 4.76389,
-        "municipality": "Amsterdam",
-        "name": "Amsterdam Airport Schiphol"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 526,
-        "iata_code": "LTN",
-        "icao_code": "EGGW",
-        "latitude": 51.8747,
-        "longitude": -0.36833,
-        "municipality": "London",
-        "name": "London Luton Airport"
       }
     }
   },
@@ -216421,6 +216383,82 @@
         "longitude": 27.157,
         "municipality": "\u0130zmir",
         "name": "Adnan Menderes International Airport"
+      }
+    }
+  },
+  "EZY3474": {
+    "time": 1798638943.153135,
+    "route": {
+      "callsign": "EZY3474",
+      "callsign_icao": "EZY3474",
+      "callsign_iata": "U23474",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 12,
+        "iata_code": "NCE",
+        "icao_code": "LFMN",
+        "latitude": 43.6584,
+        "longitude": 7.21587,
+        "municipality": "Nice",
+        "name": "Nice-C\u00f4te d'Azur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 80,
+        "iata_code": "LPL",
+        "icao_code": "EGGP",
+        "latitude": 53.3336,
+        "longitude": -2.84972,
+        "municipality": "Liverpool",
+        "name": "Liverpool John Lennon Airport"
+      }
+    }
+  },
+  "SWR14V": {
+    "time": 1798638943.153135,
+    "route": {
+      "callsign": "SWR14V",
+      "callsign_icao": "SWR14V",
+      "callsign_iata": "LX14V",
+      "airline": {
+        "name": "Swiss International Air Lines",
+        "icao": "SWR",
+        "iata": "LX",
+        "country": "Switzerland",
+        "country_iso": "CH",
+        "callsign": "SWISS"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 13,
+        "iata_code": "JFK",
+        "icao_code": "KJFK",
+        "latitude": 40.6398,
+        "longitude": -73.7789,
+        "municipality": "New York",
+        "name": "John F Kennedy International Airport"
       }
     }
   }
