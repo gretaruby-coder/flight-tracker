@@ -28613,7 +28613,7 @@
     }
   },
   "AAL135": {
-    "time": 1798564544.2140265,
+    "time": 1798651239.898397,
     "route": {
       "callsign": "AAL135",
       "callsign_icao": "AAL135",
@@ -46318,7 +46318,7 @@
     }
   },
   "BAW41HA": {
-    "time": 1798563936.0958335,
+    "time": 1798651239.898397,
     "route": {
       "callsign": "BAW41HA",
       "callsign_icao": "BAW41HA",
@@ -55887,7 +55887,7 @@
     }
   },
   "RYR30QT": {
-    "time": 1798443652.1280675,
+    "time": 1798651239.898397,
     "route": {
       "callsign": "RYR30QT",
       "callsign_icao": "RYR30QT",
@@ -88342,7 +88342,7 @@
     }
   },
   "RYR91RL": {
-    "time": 1798557357.8504517,
+    "time": 1798651239.898397,
     "route": {
       "callsign": "RYR91RL",
       "callsign_icao": "RYR91RL",
@@ -161254,7 +161254,7 @@
     }
   },
   "EFW12LS": {
-    "time": 1798383659.4461823,
+    "time": 1798651239.898397,
     "route": {
       "callsign": "EFW12LS",
       "callsign_icao": "EFW12LS",
@@ -216459,6 +216459,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "CFE1ZF": {
+    "time": 1798651239.898397,
+    "route": {
+      "callsign": "CFE1ZF",
+      "callsign_icao": "CFE1ZF",
+      "callsign_iata": "CJ1ZF",
+      "airline": {
+        "name": "BA CityFlyer",
+        "icao": "CFE",
+        "iata": "CJ",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "FLYER"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 26,
+        "iata_code": "GLA",
+        "icao_code": "EGPF",
+        "latitude": 55.8719,
+        "longitude": -4.43306,
+        "municipality": "Paisley, Renfrewshire",
+        "name": "Glasgow International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 19,
+        "iata_code": "LCY",
+        "icao_code": "EGLC",
+        "latitude": 51.5053,
+        "longitude": 0.05528,
+        "municipality": "London",
+        "name": "London City Airport"
+      }
+    }
+  },
+  "RUK26JB": {
+    "time": 1798651239.898397,
+    "route": {
+      "callsign": "RUK26JB",
+      "callsign_icao": "RUK26JB",
+      "callsign_iata": "RK26JB",
+      "airline": {
+        "name": "Ryanair UK",
+        "icao": "RUK",
+        "iata": "RK",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "MA",
+        "country_name": "Morocco",
+        "elevation": 62,
+        "iata_code": "TNG",
+        "icao_code": "GMTT",
+        "latitude": 35.7269,
+        "longitude": -5.91689,
+        "municipality": "Tangier",
+        "name": "Tangier Ibn Battouta Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
       }
     }
   }
