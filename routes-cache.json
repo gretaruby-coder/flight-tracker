@@ -8636,7 +8636,7 @@
     }
   },
   "BAW575": {
-    "time": 1798573239.4400065,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "BAW575",
       "callsign_icao": "BAW575",
@@ -14056,7 +14056,7 @@
     }
   },
   "LOG92W": {
-    "time": 1798573239.4400065,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "LOG92W",
       "callsign_icao": "LOG92W",
@@ -15759,7 +15759,7 @@
     }
   },
   "BAW31": {
-    "time": 1798573239.4400065,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "BAW31",
       "callsign_icao": "BAW31",
@@ -18837,7 +18837,7 @@
     }
   },
   "CFE75J": {
-    "time": 1798489251.6112778,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "CFE75J",
       "callsign_icao": "CFE75J",
@@ -53683,7 +53683,7 @@
     }
   },
   "RYR67BU": {
-    "time": 1798493734.3255613,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "RYR67BU",
       "callsign_icao": "RYR67BU",
@@ -79654,7 +79654,7 @@
     }
   },
   "RYR77QM": {
-    "time": 1798480529.434031,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "RYR77QM",
       "callsign_icao": "RYR77QM",
@@ -87886,7 +87886,7 @@
     }
   },
   "EWG2CV": {
-    "time": 1798492839.7870078,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "EWG2CV",
       "callsign_icao": "EWG2CV",
@@ -88912,7 +88912,7 @@
     }
   },
   "EZY62TH": {
-    "time": 1798563057.8782492,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "EZY62TH",
       "callsign_icao": "EZY62TH",
@@ -97379,7 +97379,7 @@
     }
   },
   "AFR27PZ": {
-    "time": 1798572930.858572,
+    "time": 1798659943.5405266,
     "route": {
       "callsign": "AFR27PZ",
       "callsign_icao": "AFR27PZ",
@@ -160956,44 +160956,6 @@
       }
     }
   },
-  "RYR6823": {
-    "time": 1798055138.6834366,
-    "route": {
-      "callsign": "RYR6823",
-      "callsign_icao": "RYR6823",
-      "callsign_iata": "FR6823",
-      "airline": {
-        "name": "Ryanair",
-        "icao": "RYR",
-        "iata": "FR",
-        "country": "Ireland",
-        "country_iso": "IE",
-        "callsign": "RYANAIR"
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 327,
-        "iata_code": "BHX",
-        "icao_code": "EGBB",
-        "latitude": 52.4539,
-        "longitude": -1.74803,
-        "municipality": "Birmingham",
-        "name": "Birmingham International Airport"
-      },
-      "destination": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 12,
-        "iata_code": "BCN",
-        "icao_code": "LEBL",
-        "latitude": 41.2971,
-        "longitude": 2.07846,
-        "municipality": "Barcelona",
-        "name": "Josep Tarradellas Barcelona-El Prat Airport"
-      }
-    }
-  },
   "TOM503": {
     "time": 1798055436.8837323,
     "route": {
@@ -216390,6 +216352,75 @@
         "longitude": 5.63778,
         "municipality": "Stavanger",
         "name": "Stavanger Airport, Sola"
+      }
+    }
+  },
+  "CCA474": {
+    "time": 1798659943.5405266,
+    "route": {
+      "callsign": "CCA474",
+      "callsign_icao": "CCA474",
+      "callsign_iata": "CA474",
+      "airline": {
+        "name": "Air China",
+        "icao": "CCA",
+        "iata": "CA",
+        "country": "China",
+        "country_iso": "CN",
+        "callsign": "AIR CHINA"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      },
+      "destination": {
+        "country_iso_name": "CN",
+        "country_name": "China",
+        "elevation": 1440,
+        "iata_code": "TFU",
+        "icao_code": "ZUTF",
+        "latitude": 30.31252,
+        "longitude": 104.44128,
+        "municipality": "Jianyang, Chengdu",
+        "name": "Chengdu Tianfu International Airport"
+      }
+    }
+  },
+  "REV905": {
+    "time": 1798659943.5405266,
+    "route": {
+      "callsign": "REV905",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "JE",
+        "country_name": "Jersey",
+        "elevation": 277,
+        "iata_code": "JER",
+        "icao_code": "EGJJ",
+        "latitude": 49.2079,
+        "longitude": -2.19551,
+        "municipality": "Saint Helier",
+        "name": "Jersey Airport"
+      },
+      "destination": {
+        "country_iso_name": "JE",
+        "country_name": "Jersey",
+        "elevation": 277,
+        "iata_code": "JER",
+        "icao_code": "EGJJ",
+        "latitude": 49.2079,
+        "longitude": -2.19551,
+        "municipality": "Saint Helier",
+        "name": "Jersey Airport"
       }
     }
   }
