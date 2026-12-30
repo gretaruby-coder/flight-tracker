@@ -15569,7 +15569,7 @@
     }
   },
   "ELY317": {
-    "time": 1798575343.2258372,
+    "time": 1798662330.5438733,
     "route": {
       "callsign": "ELY317",
       "callsign_icao": "ELY317",
@@ -17241,7 +17241,7 @@
     }
   },
   "BAW94DL": {
-    "time": 1798572930.858572,
+    "time": 1798662330.5438733,
     "route": {
       "callsign": "BAW94DL",
       "callsign_icao": "BAW94DL",
@@ -19559,7 +19559,7 @@
     }
   },
   "TAM8085": {
-    "time": 1798492540.7531128,
+    "time": 1798662330.5438733,
     "route": {
       "callsign": "TAM8085",
       "callsign_icao": "TAM8085",
@@ -64741,7 +64741,7 @@
     }
   },
   "RYR29ML": {
-    "time": 1798486531.5555322,
+    "time": 1798662330.5438733,
     "route": {
       "callsign": "RYR29ML",
       "callsign_icao": "RYR29ML",
@@ -72835,7 +72835,7 @@
     }
   },
   "RYR75QP": {
-    "time": 1798575343.2258372,
+    "time": 1798662330.5438733,
     "route": {
       "callsign": "RYR75QP",
       "callsign_icao": "RYR75QP",
@@ -75450,7 +75450,7 @@
     }
   },
   "RYR72YY": {
-    "time": 1798407940.2890174,
+    "time": 1798662330.5438733,
     "route": {
       "callsign": "RYR72YY",
       "callsign_icao": "RYR72YY",
@@ -101977,7 +101977,7 @@
     }
   },
   "EIN69Y": {
-    "time": 1798575343.2258372,
+    "time": 1798662330.5438733,
     "route": {
       "callsign": "EIN69Y",
       "callsign_icao": "EIN69Y",
@@ -111467,7 +111467,7 @@
     }
   },
   "LGL4L": {
-    "time": 1798575639.2870073,
+    "time": 1798662330.5438733,
     "route": {
       "callsign": "LGL4L",
       "callsign_icao": "LGL4L",
@@ -138075,44 +138075,6 @@
         "longitude": 4.76389,
         "municipality": "Amsterdam",
         "name": "Amsterdam Airport Schiphol"
-      }
-    }
-  },
-  "EZS32XV": {
-    "time": 1798057241.206938,
-    "route": {
-      "callsign": "EZS32XV",
-      "callsign_icao": "EZS32XV",
-      "callsign_iata": "DS32XV",
-      "airline": {
-        "name": "Easyjet Switzerland",
-        "icao": "EZS",
-        "iata": "DS",
-        "country": "Switzerland",
-        "country_iso": "CH",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 622,
-        "iata_code": "BRS",
-        "icao_code": "EGGD",
-        "latitude": 51.3827,
-        "longitude": -2.71909,
-        "municipality": "Bristol",
-        "name": "Bristol Airport"
-      },
-      "destination": {
-        "country_iso_name": "CH",
-        "country_name": "Switzerland",
-        "elevation": 1411,
-        "iata_code": "GVA",
-        "icao_code": "LSGG",
-        "latitude": 46.2381,
-        "longitude": 6.10895,
-        "municipality": "Geneva",
-        "name": "Geneva Cointrin International Airport"
       }
     }
   },
@@ -216421,6 +216383,82 @@
         "longitude": 4.45382,
         "municipality": "Brussels",
         "name": "Brussels South Charleroi Airport"
+      }
+    }
+  },
+  "NOZ9YS": {
+    "time": 1798662330.5438733,
+    "route": {
+      "callsign": "NOZ9YS",
+      "callsign_icao": "NOZ9YS",
+      "callsign_iata": "9YS",
+      "airline": {
+        "name": "Norwegian Air Shuttle AOC AS",
+        "icao": "NOZ",
+        "iata": null,
+        "country": "Norway",
+        "country_iso": "NO",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 170,
+        "iata_code": "BGO",
+        "icao_code": "ENBR",
+        "latitude": 60.2934,
+        "longitude": 5.21814,
+        "municipality": "Bergen",
+        "name": "Bergen Airport, Flesland"
+      }
+    }
+  },
+  "EZY76UF": {
+    "time": 1798662330.5438733,
+    "route": {
+      "callsign": "EZY76UF",
+      "callsign_icao": "EZY76UF",
+      "callsign_iata": "U276UF",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "IS",
+        "country_name": "Iceland",
+        "elevation": 171,
+        "iata_code": "KEF",
+        "icao_code": "BIKF",
+        "latitude": 63.985,
+        "longitude": -22.6056,
+        "municipality": "Reykjav\u00edk",
+        "name": "Keflavik International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
       }
     }
   }
