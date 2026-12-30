@@ -13182,7 +13182,7 @@
     }
   },
   "OMA101": {
-    "time": 1798569062.2671037,
+    "time": 1798656637.4976296,
     "route": {
       "callsign": "OMA101",
       "callsign_icao": "OMA101",
@@ -24751,7 +24751,7 @@
     }
   },
   "BAW5PQ": {
-    "time": 1798491666.3095458,
+    "time": 1798656637.4976296,
     "route": {
       "callsign": "BAW5PQ",
       "callsign_icao": "BAW5PQ",
@@ -52049,7 +52049,7 @@
     }
   },
   "EZY95JB": {
-    "time": 1798462529.0582366,
+    "time": 1798656637.4976296,
     "route": {
       "callsign": "EZY95JB",
       "callsign_icao": "EZY95JB",
@@ -69491,7 +69491,7 @@
     }
   },
   "EWG8A": {
-    "time": 1798569351.1850464,
+    "time": 1798656637.4976296,
     "route": {
       "callsign": "EWG8A",
       "callsign_icao": "EWG8A",
@@ -123274,7 +123274,7 @@
     }
   },
   "EJU15WT": {
-    "time": 1798309247.479527,
+    "time": 1798656637.4976296,
     "route": {
       "callsign": "EJU15WT",
       "callsign_icao": "EJU15WT",
@@ -216383,6 +216383,82 @@
         "longitude": 11.1004,
         "municipality": "Oslo",
         "name": "Oslo Airport, Gardermoen"
+      }
+    }
+  },
+  "RYR5344": {
+    "time": 1798656637.4976296,
+    "route": {
+      "callsign": "RYR5344",
+      "callsign_icao": "RYR5344",
+      "callsign_iata": "FR5344",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "RO",
+        "country_name": "Romania",
+        "elevation": 314,
+        "iata_code": "OTP",
+        "icao_code": "LROP",
+        "latitude": 44.57111,
+        "longitude": 26.085,
+        "municipality": "Bucharest",
+        "name": "Henri Coand\u0103 International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 622,
+        "iata_code": "BRS",
+        "icao_code": "EGGD",
+        "latitude": 51.3827,
+        "longitude": -2.71909,
+        "municipality": "Bristol",
+        "name": "Bristol Airport"
+      }
+    }
+  },
+  "EXS23KV": {
+    "time": 1798656637.4976296,
+    "route": {
+      "callsign": "EXS23KV",
+      "callsign_icao": "EXS23KV",
+      "callsign_iata": "LS23KV",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 85,
+        "iata_code": "FUE",
+        "icao_code": "GCFV",
+        "latitude": 28.4527,
+        "longitude": -13.8638,
+        "municipality": "Fuerteventura Island",
+        "name": "Fuerteventura Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 306,
+        "iata_code": "EMA",
+        "icao_code": "EGNX",
+        "latitude": 52.8311,
+        "longitude": -1.32806,
+        "municipality": "Nottingham",
+        "name": "East Midlands Airport"
       }
     }
   }
