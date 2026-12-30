@@ -5869,7 +5869,7 @@
     }
   },
   "SAS505": {
-    "time": 1798472743.7412996,
+    "time": 1798645538.5823114,
     "route": {
       "callsign": "SAS505",
       "callsign_icao": "SAS505",
@@ -8484,7 +8484,7 @@
     }
   },
   "VIR355": {
-    "time": 1798476044.247136,
+    "time": 1798645538.5823114,
     "route": {
       "callsign": "VIR355",
       "callsign_icao": "VIR355",
@@ -90128,7 +90128,7 @@
     }
   },
   "RYR24BQ": {
-    "time": 1798458932.0860012,
+    "time": 1798645538.5823114,
     "route": {
       "callsign": "RYR24BQ",
       "callsign_icao": "RYR24BQ",
@@ -107819,7 +107819,7 @@
     }
   },
   "EZY14NL": {
-    "time": 1798529474.8283794,
+    "time": 1798645538.5823114,
     "route": {
       "callsign": "EZY14NL",
       "callsign_icao": "EZY14NL",
@@ -108199,7 +108199,7 @@
     }
   },
   "VLG7NB": {
-    "time": 1798388441.2942424,
+    "time": 1798645538.5823114,
     "route": {
       "callsign": "VLG7NB",
       "callsign_icao": "VLG7NB",
@@ -216390,6 +216390,82 @@
         "longitude": -1.74803,
         "municipality": "Birmingham",
         "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "NSZ5715": {
+    "time": 1798645538.5823114,
+    "route": {
+      "callsign": "NSZ5715",
+      "callsign_icao": "NSZ5715",
+      "callsign_iata": "D85715",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "TRA9T": {
+    "time": 1798645538.5823114,
+    "route": {
+      "callsign": "TRA9T",
+      "callsign_icao": "TRA9T",
+      "callsign_iata": "HV9T",
+      "airline": {
+        "name": "Transavia Holland",
+        "icao": "TRA",
+        "iata": "HV",
+        "country": "Netherlands",
+        "country_iso": "NL",
+        "callsign": "TRANSAVIA"
+      },
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": 74,
+        "iata_code": "EIN",
+        "icao_code": "EHEH",
+        "latitude": 51.4501,
+        "longitude": 5.37453,
+        "municipality": "Eindhoven",
+        "name": "Eindhoven Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 112,
+        "iata_code": "SVQ",
+        "icao_code": "LEZL",
+        "latitude": 37.418,
+        "longitude": -5.89311,
+        "municipality": "Sevilla",
+        "name": "Sevilla Airport"
       }
     }
   }
