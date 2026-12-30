@@ -7154,7 +7154,7 @@
     }
   },
   "SWR21M": {
-    "time": 1798560655.7455332,
+    "time": 1798647340.1235065,
     "route": {
       "callsign": "SWR21M",
       "callsign_icao": "SWR21M",
@@ -58091,7 +58091,7 @@
     }
   },
   "RYR69YA": {
-    "time": 1798536934.659886,
+    "time": 1798647340.1235065,
     "route": {
       "callsign": "RYR69YA",
       "callsign_icao": "RYR69YA",
@@ -69833,7 +69833,7 @@
     }
   },
   "RYR3CP": {
-    "time": 1798554043.792729,
+    "time": 1798647340.1235065,
     "route": {
       "callsign": "RYR3CP",
       "callsign_icao": "RYR3CP",
@@ -95562,7 +95562,7 @@
     }
   },
   "EZY12LE": {
-    "time": 1798473043.4845967,
+    "time": 1798647340.1235065,
     "route": {
       "callsign": "EZY12LE",
       "callsign_icao": "EZY12LE",
@@ -105345,7 +105345,7 @@
     }
   },
   "EXS6CD": {
-    "time": 1798473332.4398804,
+    "time": 1798647340.1235065,
     "route": {
       "callsign": "EXS6CD",
       "callsign_icao": "EXS6CD",
@@ -114887,7 +114887,7 @@
     }
   },
   "SWU1932": {
-    "time": 1798306847.0110042,
+    "time": 1798647340.1235065,
     "route": {
       "callsign": "SWU1932",
       "callsign_icao": "SWU1932",
@@ -135651,7 +135651,7 @@
     }
   },
   "WUK2MB": {
-    "time": 1798473043.4845967,
+    "time": 1798647340.1235065,
     "route": {
       "callsign": "WUK2MB",
       "callsign_icao": "WUK2MB",
@@ -135685,44 +135685,6 @@
         "longitude": 27.5152,
         "municipality": "Burgas",
         "name": "Burgas Airport"
-      }
-    }
-  },
-  "RRR2303": {
-    "time": 1798042242.8566313,
-    "route": {
-      "callsign": "RRR2303",
-      "callsign_icao": "RRR2303",
-      "callsign_iata": "2303",
-      "airline": {
-        "name": "Royal Air Force",
-        "icao": "RRR",
-        "iata": null,
-        "country": "United Kingdom",
-        "country_iso": "GB",
-        "callsign": "ASCOT"
-      },
-      "origin": {
-        "country_iso_name": "CY",
-        "country_name": "Cyprus",
-        "elevation": 76,
-        "iata_code": "AKT",
-        "icao_code": "LCRA",
-        "latitude": 34.5904,
-        "longitude": 32.9879,
-        "municipality": "Akrotiri",
-        "name": "RAF Akrotiri"
-      },
-      "destination": {
-        "country_iso_name": "GB",
-        "country_name": "United Kingdom",
-        "elevation": 288,
-        "iata_code": "BZZ",
-        "icao_code": "EGVN",
-        "latitude": 51.75,
-        "longitude": -1.58362,
-        "municipality": "Brize Norton",
-        "name": "RAF Brize Norton"
       }
     }
   },
@@ -160794,37 +160756,6 @@
         "longitude": -6.27007,
         "municipality": "Dublin",
         "name": "Dublin Airport"
-      }
-    }
-  },
-  "FGTFB": {
-    "time": 1798042242.8566313,
-    "route": {
-      "callsign": "FGTFB",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "DE",
-        "country_name": "Germany",
-        "elevation": 1276,
-        "iata_code": "STR",
-        "icao_code": "EDDS",
-        "latitude": 48.6899,
-        "longitude": 9.22196,
-        "municipality": "Stuttgart",
-        "name": "Stuttgart Airport"
-      },
-      "destination": {
-        "country_iso_name": "FR",
-        "country_name": "France",
-        "elevation": 659,
-        "iata_code": "LYN",
-        "icao_code": "LFLY",
-        "latitude": 45.7272,
-        "longitude": 4.94427,
-        "municipality": "Lyon/Bron",
-        "name": "Lyon-Bron Airport"
       }
     }
   },
@@ -216390,6 +216321,44 @@
         "longitude": -2.60197,
         "municipality": "Saint Peter Port",
         "name": "Guernsey Airport"
+      }
+    }
+  },
+  "SXS2JB": {
+    "time": 1798647340.1235065,
+    "route": {
+      "callsign": "SXS2JB",
+      "callsign_icao": "SXS2JB",
+      "callsign_iata": "XQ2JB",
+      "airline": {
+        "name": "SunExpress",
+        "icao": "SXS",
+        "iata": "XQ",
+        "country": "Turkey",
+        "country_iso": "TR",
+        "callsign": "SUNEXPRESS"
+      },
+      "origin": {
+        "country_iso_name": "TR",
+        "country_name": "Turkey",
+        "elevation": 2251,
+        "iata_code": "DIY",
+        "icao_code": "LTCC",
+        "latitude": 37.8939,
+        "longitude": 40.201,
+        "municipality": "Diyarbak\u0131r",
+        "name": "Diyarbak\u0131r Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 1276,
+        "iata_code": "STR",
+        "icao_code": "EDDS",
+        "latitude": 48.6899,
+        "longitude": 9.22196,
+        "municipality": "Stuttgart",
+        "name": "Stuttgart Airport"
       }
     }
   }
