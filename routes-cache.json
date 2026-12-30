@@ -8940,7 +8940,7 @@
     }
   },
   "SWR404": {
-    "time": 1798477532.7465,
+    "time": 1798649142.5648952,
     "route": {
       "callsign": "SWR404",
       "callsign_icao": "SWR404",
@@ -16671,7 +16671,7 @@
     }
   },
   "BAW9MS": {
-    "time": 1798391131.6250787,
+    "time": 1798649142.5648952,
     "route": {
       "callsign": "BAW9MS",
       "callsign_icao": "BAW9MS",
@@ -35515,7 +35515,7 @@
     }
   },
   "BAW42DB": {
-    "time": 1798473932.8946297,
+    "time": 1798649142.5648952,
     "route": {
       "callsign": "BAW42DB",
       "callsign_icao": "BAW42DB",
@@ -45755,7 +45755,7 @@
     }
   },
   "TAP1337": {
-    "time": 1798477842.2255375,
+    "time": 1798649142.5648952,
     "route": {
       "callsign": "TAP1337",
       "callsign_icao": "TAP1337",
@@ -71619,7 +71619,7 @@
     }
   },
   "RYR5VT": {
-    "time": 1798488334.15581,
+    "time": 1798649142.5648952,
     "route": {
       "callsign": "RYR5VT",
       "callsign_icao": "RYR5VT",
@@ -93776,7 +93776,7 @@
     }
   },
   "RYR874T": {
-    "time": 1798560066.426561,
+    "time": 1798649142.5648952,
     "route": {
       "callsign": "RYR874T",
       "callsign_icao": "RYR874T",
@@ -112873,7 +112873,7 @@
     }
   },
   "EXS42NY": {
-    "time": 1798475460.6196868,
+    "time": 1798649142.5648952,
     "route": {
       "callsign": "EXS42NY",
       "callsign_icao": "EXS42NY",
@@ -121485,7 +121485,7 @@
     }
   },
   "EZY54VC": {
-    "time": 1798307140.6228178,
+    "time": 1798649142.5648952,
     "route": {
       "callsign": "EZY54VC",
       "callsign_icao": "EZY54VC",
@@ -216238,6 +216238,82 @@
         "longitude": -1.74803,
         "municipality": "Birmingham",
         "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "NSZ3516": {
+    "time": 1798649142.5648952,
+    "route": {
+      "callsign": "NSZ3516",
+      "callsign_icao": "NSZ3516",
+      "callsign_iata": "D83516",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "CFE9761": {
+    "time": 1798649142.5648952,
+    "route": {
+      "callsign": "CFE9761",
+      "callsign_icao": "CFE9761",
+      "callsign_iata": "CJ9761",
+      "airline": {
+        "name": "BA CityFlyer",
+        "icao": "CFE",
+        "iata": "CJ",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "FLYER"
+      },
+      "origin": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 11,
+        "iata_code": "AVR",
+        "icao_code": "LPAR",
+        "latitude": 38.8833,
+        "longitude": -9.0301,
+        "municipality": "Vila Franca de Xira",
+        "name": "Alverca Air Base"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 19,
+        "iata_code": "LCY",
+        "icao_code": "EGLC",
+        "latitude": 51.5053,
+        "longitude": 0.05528,
+        "municipality": "London",
+        "name": "London City Airport"
       }
     }
   }
