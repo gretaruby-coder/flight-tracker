@@ -2798,7 +2798,7 @@
     }
   },
   "BAW04A": {
-    "time": 1798551056.990366,
+    "time": 1798641063.3243363,
     "route": {
       "callsign": "BAW04A",
       "callsign_icao": "BAW04A",
@@ -7534,7 +7534,7 @@
     }
   },
   "BAW71K": {
-    "time": 1798468842.4624066,
+    "time": 1798641063.3243363,
     "route": {
       "callsign": "BAW71K",
       "callsign_icao": "BAW71K",
@@ -46950,7 +46950,7 @@
     }
   },
   "CXA821": {
-    "time": 1798381850.188855,
+    "time": 1798641063.3243363,
     "route": {
       "callsign": "CXA821",
       "callsign_icao": "CXA821",
@@ -50826,7 +50826,7 @@
     }
   },
   "RYR46WU": {
-    "time": 1798481147.4713504,
+    "time": 1798641063.3243363,
     "route": {
       "callsign": "RYR46WU",
       "callsign_icao": "RYR46WU",
@@ -53220,7 +53220,7 @@
     }
   },
   "EZY107L": {
-    "time": 1798472743.7412996,
+    "time": 1798641063.3243363,
     "route": {
       "callsign": "EZY107L",
       "callsign_icao": "EZY107L",
@@ -57020,7 +57020,7 @@
     }
   },
   "EZY43RN": {
-    "time": 1798471260.1610048,
+    "time": 1798641063.3243363,
     "route": {
       "callsign": "EZY43RN",
       "callsign_icao": "EZY43RN",
@@ -95403,7 +95403,7 @@
     }
   },
   "EZY85ZD": {
-    "time": 1798466734.8260763,
+    "time": 1798641063.3243363,
     "route": {
       "callsign": "EZY85ZD",
       "callsign_icao": "EZY85ZD",
@@ -121257,7 +121257,7 @@
     }
   },
   "GCTSM": {
-    "time": 1798554656.6046007,
+    "time": 1798641063.3243363,
     "route": {
       "callsign": "GCTSM",
       "callsign_icao": null,
@@ -142500,37 +142500,6 @@
         "longitude": -6.27007,
         "municipality": "Dublin",
         "name": "Dublin Airport"
-      }
-    }
-  },
-  "N78AG": {
-    "time": 1798036255.5856016,
-    "route": {
-      "callsign": "N78AG",
-      "callsign_icao": null,
-      "callsign_iata": null,
-      "airline": null,
-      "origin": {
-        "country_iso_name": "PR",
-        "country_name": "Puerto Rico",
-        "elevation": 9,
-        "iata_code": "SJU",
-        "icao_code": "TJSJ",
-        "latitude": 18.4394,
-        "longitude": -66.0018,
-        "municipality": "San Juan",
-        "name": "Luis Munoz Marin International Airport"
-      },
-      "destination": {
-        "country_iso_name": "US",
-        "country_name": "United States",
-        "elevation": 9,
-        "iata_code": "TEB",
-        "icao_code": "KTEB",
-        "latitude": 40.8501,
-        "longitude": -74.0608,
-        "municipality": "Teterboro",
-        "name": "Teterboro Airport"
       }
     }
   },
@@ -216369,6 +216338,75 @@
         "longitude": -120.544,
         "municipality": "Yakima",
         "name": "Yakima Air Terminal McAllister Field"
+      }
+    }
+  },
+  "GSNDZ": {
+    "time": 1798641063.3243363,
+    "route": {
+      "callsign": "GSNDZ",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 29,
+        "iata_code": null,
+        "icao_code": "EGCM",
+        "latitude": 53.8343,
+        "longitude": -1.1955,
+        "municipality": "Church Fenton",
+        "name": "Leeds East Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 29,
+        "iata_code": null,
+        "icao_code": "EGCM",
+        "latitude": 53.8343,
+        "longitude": -1.1955,
+        "municipality": "Church Fenton",
+        "name": "Leeds East Airport"
+      }
+    }
+  },
+  "TOM46A": {
+    "time": 1798641063.3243363,
+    "route": {
+      "callsign": "TOM46A",
+      "callsign_icao": "TOM46A",
+      "callsign_iata": "BY46A",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 209,
+        "iata_code": "TFS",
+        "icao_code": "GCTS",
+        "latitude": 28.0445,
+        "longitude": -16.5725,
+        "municipality": "Tenerife",
+        "name": "Tenerife Sur Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
       }
     }
   }
