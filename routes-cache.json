@@ -29107,7 +29107,7 @@
     }
   },
   "ABY265": {
-    "time": 1798533057.6995063,
+    "time": 1798706132.6371312,
     "route": {
       "callsign": "ABY265",
       "callsign_icao": "ABY265",
@@ -32862,7 +32862,7 @@
     }
   },
   "BAW399": {
-    "time": 1798534533.3922596,
+    "time": 1798706132.6371312,
     "route": {
       "callsign": "BAW399",
       "callsign_icao": "BAW399",
@@ -76355,7 +76355,7 @@
     }
   },
   "EWG471": {
-    "time": 1798532141.2197394,
+    "time": 1798706132.6371312,
     "route": {
       "callsign": "EWG471",
       "callsign_icao": "EWG471",
@@ -96315,7 +96315,7 @@
     }
   },
   "EXS4W": {
-    "time": 1798532733.6814985,
+    "time": 1798706132.6371312,
     "route": {
       "callsign": "EXS4W",
       "callsign_icao": "EXS4W",
@@ -103870,7 +103870,7 @@
     }
   },
   "OCN874": {
-    "time": 1798533954.364643,
+    "time": 1798706132.6371312,
     "route": {
       "callsign": "OCN874",
       "callsign_icao": "OCN874",
@@ -106952,7 +106952,7 @@
     }
   },
   "EJU18JW": {
-    "time": 1798567268.5065787,
+    "time": 1798706132.6371312,
     "route": {
       "callsign": "EJU18JW",
       "callsign_icao": "EJU18JW",
@@ -154857,7 +154857,7 @@
     }
   },
   "DAL80": {
-    "time": 1798446038.7556298,
+    "time": 1798706132.6371312,
     "route": {
       "callsign": "DAL80",
       "callsign_icao": "DAL80",
@@ -161561,44 +161561,6 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
-      }
-    }
-  },
-  "NSZ5024": {
-    "time": 1798101073.543611,
-    "route": {
-      "callsign": "NSZ5024",
-      "callsign_icao": "NSZ5024",
-      "callsign_iata": "D85024",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 53,
-        "iata_code": "AGP",
-        "icao_code": "LEMG",
-        "latitude": 36.6749,
-        "longitude": -4.49911,
-        "municipality": "M\u00e1laga",
-        "name": "M\u00e1laga-Costa del Sol Airport"
-      },
-      "destination": {
-        "country_iso_name": "NO",
-        "country_name": "Norway",
-        "elevation": 681,
-        "iata_code": "OSL",
-        "icao_code": "ENGM",
-        "latitude": 60.1939,
-        "longitude": 11.1004,
-        "municipality": "Oslo",
-        "name": "Oslo Airport, Gardermoen"
       }
     }
   },
@@ -216725,6 +216687,75 @@
         "longitude": -4.43306,
         "municipality": "Paisley, Renfrewshire",
         "name": "Glasgow International Airport"
+      }
+    }
+  },
+  "VKG438": {
+    "time": 1798706132.6371312,
+    "route": {
+      "callsign": "VKG438",
+      "callsign_icao": "VKG438",
+      "callsign_iata": "438",
+      "airline": {
+        "name": "SunClass Airlines",
+        "icao": "VKG",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": "VIKING"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 27,
+        "iata_code": "PMI",
+        "icao_code": "LEPA",
+        "latitude": 39.5517,
+        "longitude": 2.73881,
+        "municipality": "Palma De Mallorca",
+        "name": "Palma de Mallorca Airport"
+      },
+      "destination": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
+      }
+    }
+  },
+  "JCO5": {
+    "time": 1798706132.6371312,
+    "route": {
+      "callsign": "JCO5",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 242,
+        "iata_code": "DUB",
+        "icao_code": "EIDW",
+        "latitude": 53.4213,
+        "longitude": -6.27007,
+        "municipality": "Dublin",
+        "name": "Dublin Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 526,
+        "iata_code": "LTN",
+        "icao_code": "EGGW",
+        "latitude": 51.8747,
+        "longitude": -0.36833,
+        "municipality": "London",
+        "name": "London Luton Airport"
       }
     }
   }
