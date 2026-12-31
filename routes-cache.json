@@ -1976,7 +1976,7 @@
     }
   },
   "ACA855": {
-    "time": 1798629930.874262,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "ACA855",
       "callsign_icao": "ACA855",
@@ -2874,7 +2874,7 @@
     }
   },
   "ASA100": {
-    "time": 1798630271.8056817,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "ASA100",
       "callsign_icao": "ASA100",
@@ -33318,7 +33318,7 @@
     }
   },
   "VIR7B": {
-    "time": 1798543244.3649607,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "VIR7B",
       "callsign_icao": "VIR7B",
@@ -35363,7 +35363,7 @@
     }
   },
   "AUR3LG": {
-    "time": 1798629040.587376,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "AUR3LG",
       "callsign_icao": "AUR3LG",
@@ -54557,7 +54557,7 @@
     }
   },
   "RYR733V": {
-    "time": 1798630271.8056817,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "RYR733V",
       "callsign_icao": "RYR733V",
@@ -114393,7 +114393,7 @@
     }
   },
   "WZZ2HJ": {
-    "time": 1798630271.8056817,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "WZZ2HJ",
       "callsign_icao": "WZZ2HJ",
@@ -119630,7 +119630,7 @@
     }
   },
   "EZY64CH": {
-    "time": 1798373130.8756866,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "EZY64CH",
       "callsign_icao": "EZY64CH",
@@ -141834,7 +141834,7 @@
     }
   },
   "EJU52RN": {
-    "time": 1798285840.42665,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "EJU52RN",
       "callsign_icao": "EJU52RN",
@@ -162028,7 +162028,7 @@
     }
   },
   "AIC95H": {
-    "time": 1798544135.20082,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "AIC95H",
       "callsign_icao": "AIC95H",
@@ -162104,7 +162104,7 @@
     }
   },
   "TOM718": {
-    "time": 1798112131.6829982,
+    "time": 1798716930.815053,
     "route": {
       "callsign": "TOM718",
       "callsign_icao": "TOM718",
@@ -216618,6 +216618,113 @@
         "longitude": -8.92482,
         "municipality": "Shannon",
         "name": "Shannon Airport"
+      }
+    }
+  },
+  "GTI5219": {
+    "time": 1798716930.815053,
+    "route": {
+      "callsign": "GTI5219",
+      "callsign_icao": "GTI5219",
+      "callsign_iata": "5Y5219",
+      "airline": {
+        "name": "Atlas Air",
+        "icao": "GTI",
+        "iata": "5Y",
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "GIANT"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 8,
+        "iata_code": "MIA",
+        "icao_code": "KMIA",
+        "latitude": 25.7932,
+        "longitude": -80.2906,
+        "municipality": "Miami",
+        "name": "Miami International Airport"
+      },
+      "destination": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": -11,
+        "iata_code": "AMS",
+        "icao_code": "EHAM",
+        "latitude": 52.3086,
+        "longitude": 4.76389,
+        "municipality": "Amsterdam",
+        "name": "Amsterdam Airport Schiphol"
+      }
+    }
+  },
+  "RYR626U": {
+    "time": 1798716930.815053,
+    "route": {
+      "callsign": "RYR626U",
+      "callsign_icao": "RYR626U",
+      "callsign_iata": "FR626U",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      },
+      "destination": {
+        "country_iso_name": "IE",
+        "country_name": "Ireland",
+        "elevation": 502,
+        "iata_code": "ORK",
+        "icao_code": "EICK",
+        "latitude": 51.8413,
+        "longitude": -8.49111,
+        "municipality": "Cork",
+        "name": "Cork Airport"
+      }
+    }
+  },
+  "TYW212F": {
+    "time": 1798716930.815053,
+    "route": {
+      "callsign": "TYW212F",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "NL",
+        "country_name": "Netherlands",
+        "elevation": 375,
+        "iata_code": "MST",
+        "icao_code": "EHBK",
+        "latitude": 50.9117,
+        "longitude": 5.77014,
+        "municipality": "Maastricht",
+        "name": "Maastricht Aachen Airport"
+      },
+      "destination": {
+        "country_iso_name": "GR",
+        "country_name": "Greece",
+        "elevation": 6,
+        "iata_code": "CFU",
+        "icao_code": "LGKR",
+        "latitude": 39.6019,
+        "longitude": 19.9117,
+        "municipality": "Kerkyra Island",
+        "name": "Ioannis Kapodistrias International Airport"
       }
     }
   }
