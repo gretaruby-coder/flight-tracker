@@ -4919,7 +4919,7 @@
     }
   },
   "BAW905U": {
-    "time": 1798740328.7213025,
+    "time": 1798829434.5484264,
     "route": {
       "callsign": "BAW905U",
       "callsign_icao": "BAW905U",
@@ -11814,7 +11814,7 @@
     }
   },
   "ACA859": {
-    "time": 1798741528.0977948,
+    "time": 1798829434.5484264,
     "route": {
       "callsign": "ACA859",
       "callsign_icao": "ACA859",
@@ -12688,7 +12688,7 @@
     }
   },
   "ITY220": {
-    "time": 1798741852.5786545,
+    "time": 1798829434.5484264,
     "route": {
       "callsign": "ITY220",
       "callsign_icao": "ITY220",
@@ -93966,7 +93966,7 @@
     }
   },
   "DLH7CV": {
-    "time": 1798655132.2499118,
+    "time": 1798829434.5484264,
     "route": {
       "callsign": "DLH7CV",
       "callsign_icao": "DLH7CV",
@@ -173092,7 +173092,7 @@
     }
   },
   "EIN687": {
-    "time": 1798311328.6944835,
+    "time": 1798829434.5484264,
     "route": {
       "callsign": "EIN687",
       "callsign_icao": "EIN687",
@@ -173206,7 +173206,7 @@
     }
   },
   "BAW362Y": {
-    "time": 1798311931.360584,
+    "time": 1798829434.5484264,
     "route": {
       "callsign": "BAW362Y",
       "callsign_icao": "BAW362Y",
@@ -186379,7 +186379,7 @@
     }
   },
   "EZY58XV": {
-    "time": 1798398638.44857,
+    "time": 1798829434.5484264,
     "route": {
       "callsign": "EZY58XV",
       "callsign_icao": "EZY58XV",
@@ -212204,7 +212204,7 @@
     }
   },
   "RYR7DR": {
-    "time": 1798737640.2521207,
+    "time": 1798829434.5484264,
     "route": {
       "callsign": "RYR7DR",
       "callsign_icao": "RYR7DR",
@@ -221630,6 +221630,82 @@
         "longitude": -1.32806,
         "municipality": "Nottingham",
         "name": "East Midlands Airport"
+      }
+    }
+  },
+  "NSZ8500": {
+    "time": 1798829434.5484264,
+    "route": {
+      "callsign": "NSZ8500",
+      "callsign_icao": "NSZ8500",
+      "callsign_iata": "D88500",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 179,
+        "iata_code": "HEL",
+        "icao_code": "EFHK",
+        "latitude": 60.3172,
+        "longitude": 24.9633,
+        "municipality": "Helsinki",
+        "name": "Helsinki Vantaa Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 202,
+        "iata_code": "LGW",
+        "icao_code": "EGKK",
+        "latitude": 51.1481,
+        "longitude": -0.19028,
+        "municipality": "London",
+        "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "RYR59LW": {
+    "time": 1798829434.5484264,
+    "route": {
+      "callsign": "RYR59LW",
+      "callsign_icao": "RYR59LW",
+      "callsign_iata": "FR59LW",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 39,
+        "iata_code": "SUF",
+        "icao_code": "LICA",
+        "latitude": 38.9054,
+        "longitude": 16.2423,
+        "municipality": "Lamezia Terme (CZ)",
+        "name": "Lamezia Terme Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
       }
     }
   }
