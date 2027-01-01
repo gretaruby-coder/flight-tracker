@@ -31418,7 +31418,7 @@
     }
   },
   "BAW18A": {
-    "time": 1798712728.0454943,
+    "time": 1798799447.4432037,
     "route": {
       "callsign": "BAW18A",
       "callsign_icao": "BAW18A",
@@ -61283,7 +61283,7 @@
     }
   },
   "EZY32KH": {
-    "time": 1798710638.4770079,
+    "time": 1798799447.4432037,
     "route": {
       "callsign": "EZY32KH",
       "callsign_icao": "EZY32KH",
@@ -67515,7 +67515,7 @@
     }
   },
   "EZY85GA": {
-    "time": 1798709143.3460386,
+    "time": 1798799447.4432037,
     "route": {
       "callsign": "EZY85GA",
       "callsign_icao": "EZY85GA",
@@ -218611,6 +218611,120 @@
         "longitude": 4.48444,
         "municipality": "Brussels",
         "name": "Brussels Airport"
+      }
+    }
+  },
+  "SAS7679": {
+    "time": 1798799447.4432037,
+    "route": {
+      "callsign": "SAS7679",
+      "callsign_icao": "SAS7679",
+      "callsign_iata": "SK7679",
+      "airline": {
+        "name": "Scandinavian Airlines System",
+        "icao": "SAS",
+        "iata": "SK",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": "SCANDINAVIAN"
+      },
+      "origin": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 85,
+        "iata_code": "FUE",
+        "icao_code": "GCFV",
+        "latitude": 28.4527,
+        "longitude": -13.8638,
+        "municipality": "Fuerteventura Island",
+        "name": "Fuerteventura Airport"
+      }
+    }
+  },
+  "TOM57B": {
+    "time": 1798799447.4432037,
+    "route": {
+      "callsign": "TOM57B",
+      "callsign_icao": "TOM57B",
+      "callsign_iata": "BY57B",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 306,
+        "iata_code": "EMA",
+        "icao_code": "EGNX",
+        "latitude": 52.8311,
+        "longitude": -1.32806,
+        "municipality": "Nottingham",
+        "name": "East Midlands Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 306,
+        "iata_code": "EMA",
+        "icao_code": "EGNX",
+        "latitude": 52.8311,
+        "longitude": -1.32806,
+        "municipality": "Nottingham",
+        "name": "East Midlands Airport"
+      }
+    }
+  },
+  "VKG344": {
+    "time": 1798799447.4432037,
+    "route": {
+      "callsign": "VKG344",
+      "callsign_icao": "VKG344",
+      "callsign_iata": "344",
+      "airline": {
+        "name": "SunClass Airlines",
+        "icao": "VKG",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": "VIKING"
+      },
+      "origin": {
+        "country_iso_name": "FI",
+        "country_name": "Finland",
+        "elevation": 179,
+        "iata_code": "HEL",
+        "icao_code": "EFHK",
+        "latitude": 60.3172,
+        "longitude": 24.9633,
+        "municipality": "Helsinki",
+        "name": "Helsinki Vantaa Airport"
+      },
+      "destination": {
+        "country_iso_name": "GR",
+        "country_name": "Greece",
+        "elevation": 17,
+        "iata_code": "RHO",
+        "icao_code": "LGRP",
+        "latitude": 36.4054,
+        "longitude": 28.0862,
+        "municipality": "Rhodes Island",
+        "name": "Diagoras Airport"
       }
     }
   }
