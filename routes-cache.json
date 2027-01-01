@@ -1216,7 +1216,7 @@
     }
   },
   "TAP36GS": {
-    "time": 1798720837.1630201,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "TAP36GS",
       "callsign_icao": "TAP36GS",
@@ -3817,7 +3817,7 @@
     }
   },
   "UAL4": {
-    "time": 1798720254.7663739,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "UAL4",
       "callsign_icao": "UAL4",
@@ -6401,7 +6401,7 @@
     }
   },
   "SHT9B": {
-    "time": 1798717539.8077207,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "SHT9B",
       "callsign_icao": null,
@@ -34192,7 +34192,7 @@
     }
   },
   "UAL17": {
-    "time": 1798632640.9378114,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "UAL17",
       "callsign_icao": "UAL17",
@@ -49237,7 +49237,7 @@
     }
   },
   "NOZ15U": {
-    "time": 1798716657.0316281,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "NOZ15U",
       "callsign_icao": "NOZ15U",
@@ -79008,7 +79008,7 @@
     }
   },
   "RYR60UZ": {
-    "time": 1798667141.5679288,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "RYR60UZ",
       "callsign_icao": "RYR60UZ",
@@ -82231,7 +82231,7 @@
     }
   },
   "EZY16DU": {
-    "time": 1798700461.128854,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "EZY16DU",
       "callsign_icao": "EZY16DU",
@@ -102205,7 +102205,7 @@
     }
   },
   "WUK2CA": {
-    "time": 1798647641.1287942,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "WUK2CA",
       "callsign_icao": "WUK2CA",
@@ -136718,7 +136718,7 @@
     }
   },
   "TOM469": {
-    "time": 1798203344.7672336,
+    "time": 1798807534.4457138,
     "route": {
       "callsign": "TOM469",
       "callsign_icao": "TOM469",
@@ -219941,6 +219941,82 @@
         "longitude": -74.1687,
         "municipality": "New York",
         "name": "Newark Liberty International Airport"
+      }
+    }
+  },
+  "EXS7YW": {
+    "time": 1798807534.4457138,
+    "route": {
+      "callsign": "EXS7YW",
+      "callsign_icao": "EXS7YW",
+      "callsign_iata": "LS7YW",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      },
+      "destination": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "RYR12XM": {
+    "time": 1798807534.4457138,
+    "route": {
+      "callsign": "RYR12XM",
+      "callsign_icao": "RYR12XM",
+      "callsign_iata": "FR12XM",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 782,
+        "iata_code": "BGY",
+        "icao_code": "LIME",
+        "latitude": 45.6739,
+        "longitude": 9.70417,
+        "municipality": "Milan",
+        "name": "Milan Bergamo Airport"
+      },
+      "destination": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 39,
+        "iata_code": "SUF",
+        "icao_code": "LICA",
+        "latitude": 38.9054,
+        "longitude": 16.2423,
+        "municipality": "Lamezia Terme (CZ)",
+        "name": "Lamezia Terme Airport"
       }
     }
   }
