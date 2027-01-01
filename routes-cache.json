@@ -18495,7 +18495,7 @@
     }
   },
   "SWR24C": {
-    "time": 1798666252.7617033,
+    "time": 1798839634.8849483,
     "route": {
       "callsign": "SWR24C",
       "callsign_icao": "SWR24C",
@@ -18875,7 +18875,7 @@
     }
   },
   "ICE455": {
-    "time": 1798663539.1125603,
+    "time": 1798839634.8849483,
     "route": {
       "callsign": "ICE455",
       "callsign_icao": "ICE455",
@@ -58661,7 +58661,7 @@
     }
   },
   "RYR4XL": {
-    "time": 1798569062.2671037,
+    "time": 1798839634.8849483,
     "route": {
       "callsign": "RYR4XL",
       "callsign_icao": "RYR4XL",
@@ -91610,7 +91610,7 @@
     }
   },
   "WMT9723": {
-    "time": 1798664132.0292768,
+    "time": 1798839634.8849483,
     "route": {
       "callsign": "WMT9723",
       "callsign_icao": "WMT9723",
@@ -117053,7 +117053,7 @@
     }
   },
   "EZY97GA": {
-    "time": 1798673136.113473,
+    "time": 1798839634.8849483,
     "route": {
       "callsign": "EZY97GA",
       "callsign_icao": "EZY97GA",
@@ -119516,7 +119516,7 @@
     }
   },
   "SAS534": {
-    "time": 1798406139.8455157,
+    "time": 1798839634.8849483,
     "route": {
       "callsign": "SAS534",
       "callsign_icao": "SAS534",
@@ -151078,7 +151078,7 @@
     }
   },
   "KLM701": {
-    "time": 1798666839.7587612,
+    "time": 1798839634.8849483,
     "route": {
       "callsign": "KLM701",
       "callsign_icao": "KLM701",
@@ -222718,6 +222718,82 @@
         "longitude": -0.19028,
         "municipality": "London",
         "name": "London Gatwick Airport"
+      }
+    }
+  },
+  "CPA038": {
+    "time": 1798839634.8849483,
+    "route": {
+      "callsign": "CPA38",
+      "callsign_icao": "CPA38",
+      "callsign_iata": "CX38",
+      "airline": {
+        "name": "Cathay Pacific",
+        "icao": "CPA",
+        "iata": "CX",
+        "country": "Hong Kong",
+        "country_iso": "HK",
+        "callsign": "CATHAY"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 768,
+        "iata_code": "MXP",
+        "icao_code": "LIMC",
+        "latitude": 45.6306,
+        "longitude": 8.72811,
+        "municipality": "Milan",
+        "name": "Malpensa International Airport"
+      },
+      "destination": {
+        "country_iso_name": "HK",
+        "country_name": "Hong Kong",
+        "elevation": 28,
+        "iata_code": "HKG",
+        "icao_code": "VHHH",
+        "latitude": 22.3089,
+        "longitude": 113.915,
+        "municipality": "Hong Kong",
+        "name": "Hong Kong International Airport"
+      }
+    }
+  },
+  "CLX21P": {
+    "time": 1798839634.8849483,
+    "route": {
+      "callsign": "CLX21P",
+      "callsign_icao": "CLX21P",
+      "callsign_iata": "CV21P",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 137,
+        "iata_code": "ARN",
+        "icao_code": "ESSA",
+        "latitude": 59.6519,
+        "longitude": 17.9186,
+        "municipality": "Stockholm",
+        "name": "Stockholm-Arlanda Airport"
       }
     }
   }
