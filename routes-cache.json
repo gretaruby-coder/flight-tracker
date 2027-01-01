@@ -1596,7 +1596,7 @@
     }
   },
   "DAL9": {
-    "time": 1798631440.0353882,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "DAL9",
       "callsign_icao": "DAL9",
@@ -7268,7 +7268,7 @@
     }
   },
   "IBE07AA": {
-    "time": 1798710638.4770079,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "IBE07AA",
       "callsign_icao": "IBE07AA",
@@ -30278,7 +30278,7 @@
     }
   },
   "TAP7GM": {
-    "time": 1798621841.5383892,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "TAP7GM",
       "callsign_icao": "TAP7GM",
@@ -33090,7 +33090,7 @@
     }
   },
   "EIN52X": {
-    "time": 1798711839.6193388,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "EIN52X",
       "callsign_icao": "EIN52X",
@@ -35028,7 +35028,7 @@
     }
   },
   "ICE450": {
-    "time": 1798626670.8170714,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "ICE450",
       "callsign_icao": "ICE450",
@@ -37412,7 +37412,7 @@
     }
   },
   "BAW252N": {
-    "time": 1798634444.194208,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "BAW252N",
       "callsign_icao": "BAW252N",
@@ -57711,7 +57711,7 @@
     }
   },
   "SWR4KT": {
-    "time": 1798710355.8264735,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "SWR4KT",
       "callsign_icao": "SWR4KT",
@@ -81022,7 +81022,7 @@
     }
   },
   "RYR81DE": {
-    "time": 1798701642.0253813,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "RYR81DE",
       "callsign_icao": "RYR81DE",
@@ -162408,7 +162408,7 @@
     }
   },
   "TOM052": {
-    "time": 1798193740.135994,
+    "time": 1798798254.491896,
     "route": {
       "callsign": "TOM52",
       "callsign_icao": "TOM52",
@@ -218580,6 +218580,75 @@
         "longitude": -4.97796,
         "municipality": "Fes",
         "name": "Sa\u00efss Airport"
+      }
+    }
+  },
+  "VJT929": {
+    "time": 1798798254.491896,
+    "route": {
+      "callsign": "VJT929",
+      "callsign_icao": null,
+      "callsign_iata": null,
+      "airline": null,
+      "origin": {
+        "country_iso_name": "JP",
+        "country_name": "Japan",
+        "elevation": 35,
+        "iata_code": "HND",
+        "icao_code": "RJTT",
+        "latitude": 35.5523,
+        "longitude": 139.78,
+        "municipality": "Tokyo",
+        "name": "Tokyo Haneda International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 802,
+        "iata_code": "VNY",
+        "icao_code": "KVNY",
+        "latitude": 34.2098,
+        "longitude": -118.49,
+        "municipality": "Van Nuys",
+        "name": "Van Nuys Airport"
+      }
+    }
+  },
+  "EXS26XA": {
+    "time": 1798798254.491896,
+    "route": {
+      "callsign": "EXS26XA",
+      "callsign_icao": "EXS26XA",
+      "callsign_iata": "LS26XA",
+      "airline": {
+        "name": "Jet2.com",
+        "icao": "EXS",
+        "iata": "LS",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "CHANNEX"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      },
+      "destination": {
+        "country_iso_name": "PT",
+        "country_name": "Portugal",
+        "elevation": 192,
+        "iata_code": "FNC",
+        "icao_code": "LPMA",
+        "latitude": 32.6979,
+        "longitude": -16.7745,
+        "municipality": "Funchal",
+        "name": "Madeira International Airport Cristiano Ronaldo"
       }
     }
   }
