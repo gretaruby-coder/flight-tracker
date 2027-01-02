@@ -41046,7 +41046,7 @@
     }
   },
   "CES214": {
-    "time": 1798824033.873968,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "CES214",
       "callsign_icao": "CES214",
@@ -59459,7 +59459,7 @@
     }
   },
   "EZY39VL": {
-    "time": 1798728928.0490422,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "EZY39VL",
       "callsign_icao": "EZY39VL",
@@ -67439,7 +67439,7 @@
     }
   },
   "DLH9AX": {
-    "time": 1798822860.278191,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "DLH9AX",
       "callsign_icao": "DLH9AX",
@@ -67743,7 +67743,7 @@
     }
   },
   "EZY65LB": {
-    "time": 1798823128.182317,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "EZY65LB",
       "callsign_icao": "EZY65LB",
@@ -68161,7 +68161,7 @@
     }
   },
   "DLH1CK": {
-    "time": 1798652148.7550437,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "DLH1CK",
       "callsign_icao": "DLH1CK",
@@ -82307,7 +82307,7 @@
     }
   },
   "EZY82AM": {
-    "time": 1798633536.5124772,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "EZY82AM",
       "callsign_icao": "EZY82AM",
@@ -95372,7 +95372,7 @@
     }
   },
   "EWG5BT": {
-    "time": 1798736474.8781328,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "EWG5BT",
       "callsign_icao": "EWG5BT",
@@ -99545,7 +99545,7 @@
     }
   },
   "RYR980L": {
-    "time": 1798740056.8876562,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "RYR980L",
       "callsign_icao": "RYR980L",
@@ -126141,7 +126141,7 @@
     }
   },
   "EFW10CC": {
-    "time": 1798395338.130245,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "EFW10CC",
       "callsign_icao": "EFW10CC",
@@ -138245,7 +138245,7 @@
     }
   },
   "RUK4UD": {
-    "time": 1798416656.8102438,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "RUK4UD",
       "callsign_icao": "RUK4UD",
@@ -138618,7 +138618,7 @@
     }
   },
   "EXS3FA": {
-    "time": 1798307140.6228178,
+    "time": 1798910433.9278984,
     "route": {
       "callsign": "EXS3FA",
       "callsign_icao": "EXS3FA",
@@ -160815,44 +160815,6 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
-      }
-    }
-  },
-  "NSZ2987": {
-    "time": 1798305342.6258366,
-    "route": {
-      "callsign": "NSZ2987",
-      "callsign_icao": "NSZ2987",
-      "callsign_iata": "D82987",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "MA",
-        "country_name": "Morocco",
-        "elevation": 1545,
-        "iata_code": "RAK",
-        "icao_code": "GMMX",
-        "latitude": 31.6069,
-        "longitude": -8.0363,
-        "municipality": "Marrakech",
-        "name": "Menara Airport"
-      },
-      "destination": {
-        "country_iso_name": "FI",
-        "country_name": "Finland",
-        "elevation": 179,
-        "iata_code": "HEL",
-        "icao_code": "EFHK",
-        "latitude": 60.3172,
-        "longitude": 24.9633,
-        "municipality": "Helsinki",
-        "name": "Helsinki Vantaa Airport"
       }
     }
   },
@@ -221591,6 +221553,44 @@
         "longitude": 6.10895,
         "municipality": "Geneva",
         "name": "Geneva Cointrin International Airport"
+      }
+    }
+  },
+  "DJT300": {
+    "time": 1798910433.9278984,
+    "route": {
+      "callsign": "DJT300",
+      "callsign_icao": "DJT300",
+      "callsign_iata": "300",
+      "airline": {
+        "name": "Denver Jet",
+        "icao": "DJT",
+        "iata": null,
+        "country": "United States",
+        "country_iso": "US",
+        "callsign": "DENVER JET"
+      },
+      "origin": {
+        "country_iso_name": "IT",
+        "country_name": "Italy",
+        "elevation": 768,
+        "iata_code": "MXP",
+        "icao_code": "LIMC",
+        "latitude": 45.6306,
+        "longitude": 8.72811,
+        "municipality": "Milan",
+        "name": "Malpensa International Airport"
+      },
+      "destination": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 18,
+        "iata_code": "EWR",
+        "icao_code": "KEWR",
+        "latitude": 40.6925,
+        "longitude": -74.1687,
+        "municipality": "New York",
+        "name": "Newark Liberty International Airport"
       }
     }
   }
