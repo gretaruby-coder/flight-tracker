@@ -1330,7 +1330,7 @@
     }
   },
   "SAS531": {
-    "time": 1798721727.9064627,
+    "time": 1798892726.9113214,
     "route": {
       "callsign": "SAS531",
       "callsign_icao": "SAS531",
@@ -1786,7 +1786,7 @@
     }
   },
   "AAL733": {
-    "time": 1798805129.476043,
+    "time": 1798892726.9113214,
     "route": {
       "callsign": "AAL733",
       "callsign_icao": "AAL733",
@@ -77761,7 +77761,7 @@
     }
   },
   "BAW945": {
-    "time": 1798545669.051967,
+    "time": 1798892726.9113214,
     "route": {
       "callsign": "BAW945",
       "callsign_icao": "BAW945",
@@ -150114,7 +150114,7 @@
     }
   },
   "KLC80H": {
-    "time": 1798805129.476043,
+    "time": 1798892726.9113214,
     "route": {
       "callsign": "KLC80H",
       "callsign_icao": "KLC80H",
@@ -223011,6 +223011,82 @@
         "longitude": -7.96591,
         "municipality": "Faro",
         "name": "Faro Airport"
+      }
+    }
+  },
+  "EZY37JG": {
+    "time": 1798892726.9113214,
+    "route": {
+      "callsign": "EZY37JG",
+      "callsign_icao": "EZY37JG",
+      "callsign_iata": "U237JG",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 135,
+        "iata_code": "EDI",
+        "icao_code": "EGPH",
+        "latitude": 55.95015,
+        "longitude": -3.37229,
+        "municipality": "Edinburgh",
+        "name": "Edinburgh Airport"
+      },
+      "destination": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 821,
+        "iata_code": "LYS",
+        "icao_code": "LFLL",
+        "latitude": 45.72556,
+        "longitude": 5.08111,
+        "municipality": "Lyon",
+        "name": "Lyon Saint-Exup\u00e9ry Airport"
+      }
+    }
+  },
+  "SAS7713": {
+    "time": 1798892726.9113214,
+    "route": {
+      "callsign": "SAS7713",
+      "callsign_icao": "SAS7713",
+      "callsign_iata": "SK7713",
+      "airline": {
+        "name": "Scandinavian Airlines System",
+        "icao": "SAS",
+        "iata": "SK",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": "SCANDINAVIAN"
+      },
+      "origin": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
       }
     }
   }
