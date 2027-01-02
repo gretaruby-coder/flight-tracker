@@ -41160,7 +41160,7 @@
     }
   },
   "CTN82R": {
-    "time": 1798819259.6186223,
+    "time": 1798905660.0642364,
     "route": {
       "callsign": "CTN82R",
       "callsign_icao": "CTN82R",
@@ -64703,7 +64703,7 @@
     }
   },
   "EWG6YP": {
-    "time": 1798730441.0168679,
+    "time": 1798905660.0642364,
     "route": {
       "callsign": "EWG6YP",
       "callsign_icao": "EWG6YP",
@@ -66109,7 +66109,7 @@
     }
   },
   "BAW510Y": {
-    "time": 1798731053.8994863,
+    "time": 1798905660.0642364,
     "route": {
       "callsign": "BAW510Y",
       "callsign_icao": "BAW510Y",
@@ -80110,7 +80110,7 @@
     }
   },
   "RYR5DT": {
-    "time": 1798674046.284816,
+    "time": 1798905660.0642364,
     "route": {
       "callsign": "RYR5DT",
       "callsign_icao": "RYR5DT",
@@ -90052,7 +90052,7 @@
     }
   },
   "EZY98VX": {
-    "time": 1798817126.0038369,
+    "time": 1798905660.0642364,
     "route": {
       "callsign": "EZY98VX",
       "callsign_icao": "EZY98VX",
@@ -138700,44 +138700,6 @@
       }
     }
   },
-  "NOZ85W": {
-    "time": 1798300530.727462,
-    "route": {
-      "callsign": "NOZ85W",
-      "callsign_icao": "NOZ85W",
-      "callsign_iata": "85W",
-      "airline": {
-        "name": "Norwegian Air Shuttle AOC AS",
-        "icao": "NOZ",
-        "iata": null,
-        "country": "Norway",
-        "country_iso": "NO",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "PT",
-        "country_name": "Portugal",
-        "elevation": 192,
-        "iata_code": "FNC",
-        "icao_code": "LPMA",
-        "latitude": 32.6979,
-        "longitude": -16.7745,
-        "municipality": "Funchal",
-        "name": "Madeira International Airport Cristiano Ronaldo"
-      },
-      "destination": {
-        "country_iso_name": "NO",
-        "country_name": "Norway",
-        "elevation": 681,
-        "iata_code": "OSL",
-        "icao_code": "ENGM",
-        "latitude": 60.1939,
-        "longitude": 11.1004,
-        "municipality": "Oslo",
-        "name": "Oslo Airport, Gardermoen"
-      }
-    }
-  },
   "BCS6731": {
     "time": 1798302330.4985654,
     "route": {
@@ -161161,7 +161123,7 @@
     }
   },
   "EZY8489": {
-    "time": 1798301439.8794615,
+    "time": 1798905660.0642364,
     "route": {
       "callsign": "EZY8489",
       "callsign_icao": "EZY8489",
@@ -221270,6 +221232,82 @@
         "longitude": -0.46194,
         "municipality": "London",
         "name": "London Heathrow Airport"
+      }
+    }
+  },
+  "RYR2SY": {
+    "time": 1798905660.0642364,
+    "route": {
+      "callsign": "RYR2SY",
+      "callsign_icao": "RYR2SY",
+      "callsign_iata": "FR2SY",
+      "airline": {
+        "name": "Ryanair",
+        "icao": "RYR",
+        "iata": "FR",
+        "country": "Ireland",
+        "country_iso": "IE",
+        "callsign": "RYANAIR"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 74,
+        "iata_code": "MRS",
+        "icao_code": "LFML",
+        "latitude": 43.43927,
+        "longitude": 5.22142,
+        "municipality": "Marseille",
+        "name": "Marseille Provence Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
+      }
+    }
+  },
+  "BCS188": {
+    "time": 1798905660.0642364,
+    "route": {
+      "callsign": "BCS188",
+      "callsign_icao": "BCS188",
+      "callsign_iata": "QY188",
+      "airline": {
+        "name": "European Air Transport",
+        "icao": "BCS",
+        "iata": "QY",
+        "country": "Germany",
+        "country_iso": "DE",
+        "callsign": "EUROTRANS"
+      },
+      "origin": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 465,
+        "iata_code": "LEJ",
+        "icao_code": "EDDP",
+        "latitude": 51.42389,
+        "longitude": 12.23639,
+        "municipality": "Leipzig",
+        "name": "Leipzig/Halle Airport"
+      },
+      "destination": {
+        "country_iso_name": "DE",
+        "country_name": "Germany",
+        "elevation": 302,
+        "iata_code": "CGN",
+        "icao_code": "EDDK",
+        "latitude": 50.8659,
+        "longitude": 7.14274,
+        "municipality": "Cologne",
+        "name": "Cologne Bonn Airport"
       }
     }
   }
