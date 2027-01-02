@@ -8750,7 +8750,7 @@
     }
   },
   "BAW560F": {
-    "time": 1798818354.2749355,
+    "time": 1798907728.2600927,
     "route": {
       "callsign": "BAW560F",
       "callsign_icao": "BAW560F",
@@ -46318,7 +46318,7 @@
     }
   },
   "BAW311": {
-    "time": 1798733739.5812416,
+    "time": 1798907728.2600927,
     "route": {
       "callsign": "BAW311",
       "callsign_icao": "BAW311",
@@ -54253,7 +54253,7 @@
     }
   },
   "RYR71YC": {
-    "time": 1798754460.50432,
+    "time": 1798907728.2600927,
     "route": {
       "callsign": "RYR71YC",
       "callsign_icao": "RYR71YC",
@@ -62043,7 +62043,7 @@
     }
   },
   "RYR5CC": {
-    "time": 1798747527.2654586,
+    "time": 1798907728.2600927,
     "route": {
       "callsign": "RYR5CC",
       "callsign_icao": "RYR5CC",
@@ -79768,7 +79768,7 @@
     }
   },
   "RYR9KH": {
-    "time": 1798626670.8170714,
+    "time": 1798907728.2600927,
     "route": {
       "callsign": "RYR9KH",
       "callsign_icao": "RYR9KH",
@@ -161503,7 +161503,7 @@
     }
   },
   "EZY62YG": {
-    "time": 1798305931.5563667,
+    "time": 1798907728.2600927,
     "route": {
       "callsign": "EZY62YG",
       "callsign_icao": "EZY62YG",
@@ -221200,6 +221200,158 @@
         "longitude": 27.157,
         "municipality": "\u0130zmir",
         "name": "Adnan Menderes International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 257,
+        "iata_code": "MAN",
+        "icao_code": "EGCC",
+        "latitude": 53.34938,
+        "longitude": -2.27952,
+        "municipality": "Manchester",
+        "name": "Manchester Airport"
+      }
+    }
+  },
+  "NSZ5705": {
+    "time": 1798907728.2600927,
+    "route": {
+      "callsign": "NSZ5705",
+      "callsign_icao": "NSZ5705",
+      "callsign_iata": "D85705",
+      "airline": {
+        "name": "Norwegian Air Sweden AOC",
+        "icao": "NSZ",
+        "iata": "D8",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "SE",
+        "country_name": "Sweden",
+        "elevation": 506,
+        "iata_code": "GOT",
+        "icao_code": "ESGG",
+        "latitude": 57.6628,
+        "longitude": 12.2798,
+        "municipality": "Gothenburg",
+        "name": "Gothenburg-Landvetter Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "CLX14W": {
+    "time": 1798907728.2600927,
+    "route": {
+      "callsign": "CLX14W",
+      "callsign_icao": "CLX14W",
+      "callsign_iata": "CV14W",
+      "airline": {
+        "name": "Cargolux",
+        "icao": "CLX",
+        "iata": "CV",
+        "country": "Luxembourg",
+        "country_iso": "LU",
+        "callsign": "CARGOLUX"
+      },
+      "origin": {
+        "country_iso_name": "US",
+        "country_name": "United States",
+        "elevation": 125,
+        "iata_code": "LAX",
+        "icao_code": "KLAX",
+        "latitude": 33.9425,
+        "longitude": -118.408,
+        "municipality": "Los Angeles",
+        "name": "Los Angeles International Airport"
+      },
+      "destination": {
+        "country_iso_name": "LU",
+        "country_name": "Luxembourg",
+        "elevation": 1234,
+        "iata_code": "LUX",
+        "icao_code": "ELLX",
+        "latitude": 49.62333,
+        "longitude": 6.20444,
+        "municipality": "Luxembourg",
+        "name": "Luxembourg-Findel International Airport"
+      }
+    }
+  },
+  "EZY83JX": {
+    "time": 1798907728.2600927,
+    "route": {
+      "callsign": "EZY83JX",
+      "callsign_icao": "EZY83JX",
+      "callsign_iata": "U283JX",
+      "airline": {
+        "name": "easyJet",
+        "icao": "EZY",
+        "iata": "U2",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "EASY"
+      },
+      "origin": {
+        "country_iso_name": "FR",
+        "country_name": "France",
+        "elevation": 1302,
+        "iata_code": "GNB",
+        "icao_code": "LFLS",
+        "latitude": 45.3629,
+        "longitude": 5.32937,
+        "municipality": "Saint-\u00c9tienne-de-Saint-Geoirs",
+        "name": "Grenoble-Is\u00e8re Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 327,
+        "iata_code": "BHX",
+        "icao_code": "EGBB",
+        "latitude": 52.4539,
+        "longitude": -1.74803,
+        "municipality": "Birmingham",
+        "name": "Birmingham International Airport"
+      }
+    }
+  },
+  "TOM167": {
+    "time": 1798907728.2600927,
+    "route": {
+      "callsign": "TOM167",
+      "callsign_icao": "TOM167",
+      "callsign_iata": "BY167",
+      "airline": {
+        "name": "TUI Airways",
+        "icao": "TOM",
+        "iata": "BY",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "TOMJET"
+      },
+      "origin": {
+        "country_iso_name": "IN",
+        "country_name": "India",
+        "elevation": 552,
+        "iata_code": "GOX",
+        "icao_code": "VOGA",
+        "latitude": 15.74426,
+        "longitude": 73.86063,
+        "municipality": "Mopa",
+        "name": "Mopa International Airport"
       },
       "destination": {
         "country_iso_name": "GB",
