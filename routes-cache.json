@@ -9548,7 +9548,7 @@
     }
   },
   "BAW717": {
-    "time": 1798822860.278191,
+    "time": 1798909263.5220277,
     "route": {
       "callsign": "BAW717",
       "callsign_icao": "BAW717",
@@ -10004,7 +10004,7 @@
     }
   },
   "ASA101": {
-    "time": 1798816537.1879106,
+    "time": 1798909263.5220277,
     "route": {
       "callsign": "ASA101",
       "callsign_icao": "ASA101",
@@ -33850,7 +33850,7 @@
     }
   },
   "BAW903": {
-    "time": 1798563333.7548957,
+    "time": 1798909263.5220277,
     "route": {
       "callsign": "BAW903",
       "callsign_icao": "BAW903",
@@ -45337,7 +45337,7 @@
     }
   },
   "UAE1CL": {
-    "time": 1798815926.6561882,
+    "time": 1798909263.5220277,
     "route": {
       "callsign": "UAE1CL",
       "callsign_icao": "UAE1CL",
@@ -61625,7 +61625,7 @@
     }
   },
   "AFR1669": {
-    "time": 1798806649.638661,
+    "time": 1798909263.5220277,
     "route": {
       "callsign": "AFR1669",
       "callsign_icao": "AFR1669",
@@ -66489,7 +66489,7 @@
     }
   },
   "EZY32FE": {
-    "time": 1798821936.308342,
+    "time": 1798909263.5220277,
     "route": {
       "callsign": "EZY32FE",
       "callsign_icao": "EZY32FE",
@@ -160704,44 +160704,6 @@
       }
     }
   },
-  "NSZ5362": {
-    "time": 1798304133.346021,
-    "route": {
-      "callsign": "NSZ5362",
-      "callsign_icao": "NSZ5362",
-      "callsign_iata": "D85362",
-      "airline": {
-        "name": "Norwegian Air Sweden AOC",
-        "icao": "NSZ",
-        "iata": "D8",
-        "country": "Sweden",
-        "country_iso": "SE",
-        "callsign": null
-      },
-      "origin": {
-        "country_iso_name": "ES",
-        "country_name": "Spain",
-        "elevation": 142,
-        "iata_code": "ALC",
-        "icao_code": "LEAL",
-        "latitude": 38.2822,
-        "longitude": -0.55816,
-        "municipality": "Alicante",
-        "name": "Alicante-Elche Miguel Hern\u00e1ndez Airport"
-      },
-      "destination": {
-        "country_iso_name": "SE",
-        "country_name": "Sweden",
-        "elevation": 140,
-        "iata_code": "NYO",
-        "icao_code": "ESKN",
-        "latitude": 58.7886,
-        "longitude": 16.9122,
-        "municipality": "Stockholm",
-        "name": "Stockholm Skavsta Airport"
-      }
-    }
-  },
   "TOM31G": {
     "time": 1798892448.8557048,
     "route": {
@@ -160895,7 +160857,7 @@
     }
   },
   "EZY3171": {
-    "time": 1798304734.552285,
+    "time": 1798909263.5220277,
     "route": {
       "callsign": "EZY3171",
       "callsign_icao": "EZY3171",
@@ -221363,6 +221325,82 @@
         "longitude": -16.5725,
         "municipality": "Tenerife",
         "name": "Tenerife Sur Airport"
+      }
+    }
+  },
+  "SAS82P": {
+    "time": 1798909263.5220277,
+    "route": {
+      "callsign": "SAS82P",
+      "callsign_icao": "SAS82P",
+      "callsign_iata": "SK82P",
+      "airline": {
+        "name": "Scandinavian Airlines System",
+        "icao": "SAS",
+        "iata": "SK",
+        "country": "Sweden",
+        "country_iso": "SE",
+        "callsign": "SCANDINAVIAN"
+      },
+      "origin": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      },
+      "destination": {
+        "country_iso_name": "NO",
+        "country_name": "Norway",
+        "elevation": 57,
+        "iata_code": "KRS",
+        "icao_code": "ENCN",
+        "latitude": 58.2042,
+        "longitude": 8.08537,
+        "municipality": "Kjevik",
+        "name": "Kristiansand Airport, Kjevik"
+      }
+    }
+  },
+  "CFE2282": {
+    "time": 1798909263.5220277,
+    "route": {
+      "callsign": "CFE2282",
+      "callsign_icao": "CFE2282",
+      "callsign_iata": "CJ2282",
+      "airline": {
+        "name": "BA CityFlyer",
+        "icao": "CFE",
+        "iata": "CJ",
+        "country": "United Kingdom",
+        "country_iso": "GB",
+        "callsign": "FLYER"
+      },
+      "origin": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1411,
+        "iata_code": "GVA",
+        "icao_code": "LSGG",
+        "latitude": 46.2381,
+        "longitude": 6.10895,
+        "municipality": "Geneva",
+        "name": "Geneva Cointrin International Airport"
+      },
+      "destination": {
+        "country_iso_name": "GB",
+        "country_name": "United Kingdom",
+        "elevation": 348,
+        "iata_code": "STN",
+        "icao_code": "EGSS",
+        "latitude": 51.885,
+        "longitude": 0.235,
+        "municipality": "London",
+        "name": "London Stansted Airport"
       }
     }
   }
