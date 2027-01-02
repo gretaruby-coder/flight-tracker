@@ -34572,7 +34572,7 @@
     }
   },
   "UAL5": {
-    "time": 1798710638.4770079,
+    "time": 1798884053.4594605,
     "route": {
       "callsign": "UAL5",
       "callsign_icao": "UAL5",
@@ -49997,7 +49997,7 @@
     }
   },
   "BAW665": {
-    "time": 1798796736.2675655,
+    "time": 1798884053.4594605,
     "route": {
       "callsign": "BAW665",
       "callsign_icao": "BAW665",
@@ -77039,7 +77039,7 @@
     }
   },
   "KLM1077": {
-    "time": 1798711531.8565319,
+    "time": 1798884053.4594605,
     "route": {
       "callsign": "KLM1077",
       "callsign_icao": "KLM1077",
@@ -89520,7 +89520,7 @@
     }
   },
   "EZY38WE": {
-    "time": 1798794646.2881973,
+    "time": 1798884053.4594605,
     "route": {
       "callsign": "EZY38WE",
       "callsign_icao": "EZY38WE",
@@ -112949,7 +112949,7 @@
     }
   },
   "BAW534": {
-    "time": 1798462529.0582366,
+    "time": 1798884053.4594605,
     "route": {
       "callsign": "BAW534",
       "callsign_icao": "BAW534",
@@ -137509,7 +137509,7 @@
     }
   },
   "EZY8457": {
-    "time": 1798371638.4566085,
+    "time": 1798884053.4594605,
     "route": {
       "callsign": "EZY8457",
       "callsign_icao": "EZY8457",
@@ -161762,7 +161762,7 @@
     }
   },
   "EFW9ST": {
-    "time": 1798280140.516122,
+    "time": 1798884053.4594605,
     "route": {
       "callsign": "EFW9ST",
       "callsign_icao": "EFW9ST",
@@ -195010,7 +195010,7 @@
     }
   },
   "NSZ2876": {
-    "time": 1798710926.6645482,
+    "time": 1798884053.4594605,
     "route": {
       "callsign": "NSZ2876",
       "callsign_icao": "NSZ2876",
@@ -223775,6 +223775,82 @@
         "longitude": 29.2394,
         "municipality": "Kuusamo",
         "name": "Kuusamo Airport"
+      }
+    }
+  },
+  "JTD237": {
+    "time": 1798884053.4594605,
+    "route": {
+      "callsign": "JTD237",
+      "callsign_icao": "JTD237",
+      "callsign_iata": "237",
+      "airline": {
+        "name": "Jet Time",
+        "icao": "JTD",
+        "iata": null,
+        "country": "Denmark",
+        "country_iso": "DK",
+        "callsign": null
+      },
+      "origin": {
+        "country_iso_name": "DK",
+        "country_name": "Denmark",
+        "elevation": 17,
+        "iata_code": "CPH",
+        "icao_code": "EKCH",
+        "latitude": 55.6179,
+        "longitude": 12.656,
+        "municipality": "Copenhagen",
+        "name": "Copenhagen Kastrup Airport"
+      },
+      "destination": {
+        "country_iso_name": "ES",
+        "country_name": "Spain",
+        "elevation": 78,
+        "iata_code": "LPA",
+        "icao_code": "GCLP",
+        "latitude": 27.9319,
+        "longitude": -15.3866,
+        "municipality": "Gran Canaria Island",
+        "name": "Gran Canaria Airport"
+      }
+    }
+  },
+  "ICE12C": {
+    "time": 1798884053.4594605,
+    "route": {
+      "callsign": "ICE12C",
+      "callsign_icao": "ICE12C",
+      "callsign_iata": "FI12C",
+      "airline": {
+        "name": "Icelandair",
+        "icao": "ICE",
+        "iata": "FI",
+        "country": "Iceland",
+        "country_iso": "IS",
+        "callsign": "ICEAIR"
+      },
+      "origin": {
+        "country_iso_name": "IS",
+        "country_name": "Iceland",
+        "elevation": 171,
+        "iata_code": "KEF",
+        "icao_code": "BIKF",
+        "latitude": 63.985,
+        "longitude": -22.6056,
+        "municipality": "Reykjav\u00edk",
+        "name": "Keflavik International Airport"
+      },
+      "destination": {
+        "country_iso_name": "CH",
+        "country_name": "Switzerland",
+        "elevation": 1417,
+        "iata_code": "ZRH",
+        "icao_code": "LSZH",
+        "latitude": 47.45806,
+        "longitude": 8.54806,
+        "municipality": "Zurich",
+        "name": "Z\u00fcrich Airport"
       }
     }
   }
